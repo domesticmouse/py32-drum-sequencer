@@ -7,3 +7,7 @@ __pycache__/
 *.kicad_prl
 *.lck
 
+# Generated analyzer reports & SKiDL REPL logs
+analysis/*.json
+skidl_REPL.*
+
