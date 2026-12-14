@@ -2,7 +2,7 @@
   (version "D")
   (design
     (source "k8_seq.py")
-    (date "12/14/2026 08:52 PM")
+    (date "12/14/2026 09:39 PM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
@@ -43,43 +43,6 @@
           (value ""))))
     (sheet
       (number 2)
-      (name "/midi_sync/")
-      (tstamps "/78bc3245-6afd-5d9c-be15-18456568110f/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "k8_seq.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
-      (number 3)
       (name "/usb_swd/")
       (tstamps "/a0ffcf06-2ebf-5887-a382-342dbac36ab3/")
       (title_block
@@ -116,9 +79,9 @@
           (number "9")
           (value ""))))
     (sheet
-      (number 4)
-      (name "/")
-      (tstamps "/")
+      (number 3)
+      (name "/ui/")
+      (tstamps "/98b0ebcc-96a1-50a1-b1b8-ea0a7eac2ef4/")
       (title_block
         (title)
         (company)
@@ -153,7 +116,7 @@
           (number "9")
           (value ""))))
     (sheet
-      (number 5)
+      (number 4)
       (name "/pwr/")
       (tstamps "/036a58f4-21f9-5068-9b49-a4e63c279ef9/")
       (title_block
@@ -190,9 +153,46 @@
           (number "9")
           (value ""))))
     (sheet
+      (number 5)
+      (name "/midi_sync/")
+      (tstamps "/78bc3245-6afd-5d9c-be15-18456568110f/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "k8_seq.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
       (number 6)
-      (name "/ui/")
-      (tstamps "/98b0ebcc-96a1-50a1-b1b8-ea0a7eac2ef4/")
+      (name "/")
+      (tstamps "/")
       (title_block
         (title)
         (company)
@@ -248,7 +248,7 @@
         (field
           (name "SKiDL Tag") "c_bulk_p")
         (field
-          (name "SKiDL Line") "k8_seq.py:370"))
+          (name "SKiDL Line") "k8_seq.py:300"))
       (libsource
         (lib "Device")
         (part "C_Polarized"))
@@ -278,7 +278,7 @@
         (field
           (name "SKiDL Tag") "c_buck_out")
         (field
-          (name "SKiDL Line") "k8_seq.py:445"))
+          (name "SKiDL Line") "k8_seq.py:375"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -308,7 +308,7 @@
         (field
           (name "SKiDL Tag") "c_buck_out_hf")
         (field
-          (name "SKiDL Line") "k8_seq.py:446"))
+          (name "SKiDL Line") "k8_seq.py:376"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -338,7 +338,7 @@
         (field
           (name "SKiDL Tag") "c_ldo_in")
         (field
-          (name "SKiDL Line") "k8_seq.py:497"))
+          (name "SKiDL Line") "k8_seq.py:427"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -368,7 +368,7 @@
         (field
           (name "SKiDL Tag") "c_ldo_out_1u")
         (field
-          (name "SKiDL Line") "k8_seq.py:498"))
+          (name "SKiDL Line") "k8_seq.py:428"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -398,7 +398,7 @@
         (field
           (name "SKiDL Tag") "c_ldo_out_10u")
         (field
-          (name "SKiDL Line") "k8_seq.py:499"))
+          (name "SKiDL Line") "k8_seq.py:429"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -428,7 +428,7 @@
         (field
           (name "SKiDL Tag") "c_3v3_bulk")
         (field
-          (name "SKiDL Line") "k8_seq.py:500"))
+          (name "SKiDL Line") "k8_seq.py:430"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -458,7 +458,7 @@
         (field
           (name "SKiDL Tag") "c_usb_sh_10n")
         (field
-          (name "SKiDL Line") "k8_seq.py:555"))
+          (name "SKiDL Line") "k8_seq.py:485"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -488,7 +488,7 @@
         (field
           (name "SKiDL Tag") "c_ch340_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:604"))
+          (name "SKiDL Line") "k8_seq.py:532"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -518,7 +518,7 @@
         (field
           (name "SKiDL Tag") "c_op1_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:686"))
+          (name "SKiDL Line") "k8_seq.py:614"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -548,7 +548,7 @@
         (field
           (name "SKiDL Tag") "c_op1_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:686"))
+          (name "SKiDL Line") "k8_seq.py:614"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -578,7 +578,7 @@
         (field
           (name "SKiDL Tag") "c_bulk_n")
         (field
-          (name "SKiDL Line") "k8_seq.py:381"))
+          (name "SKiDL Line") "k8_seq.py:311"))
       (libsource
         (lib "Device")
         (part "C_Polarized"))
@@ -608,7 +608,7 @@
         (field
           (name "SKiDL Tag") "c_op2_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:686"))
+          (name "SKiDL Line") "k8_seq.py:614"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -638,7 +638,7 @@
         (field
           (name "SKiDL Tag") "c_op2_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:686"))
+          (name "SKiDL Line") "k8_seq.py:614"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -668,7 +668,7 @@
         (field
           (name "SKiDL Tag") "c_op3_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:686"))
+          (name "SKiDL Line") "k8_seq.py:614"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -698,7 +698,7 @@
         (field
           (name "SKiDL Tag") "c_op3_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:686"))
+          (name "SKiDL Line") "k8_seq.py:614"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -728,7 +728,7 @@
         (field
           (name "SKiDL Tag") "bd_acc_c1")
         (field
-          (name "SKiDL Line") "k8_seq.py:735"))
+          (name "SKiDL Line") "k8_seq.py:663"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -758,7 +758,7 @@
         (field
           (name "SKiDL Tag") "bd_acc_c2")
         (field
-          (name "SKiDL Line") "k8_seq.py:737"))
+          (name "SKiDL Line") "k8_seq.py:665"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -788,7 +788,7 @@
         (field
           (name "SKiDL Tag") "sd_acc_c1")
         (field
-          (name "SKiDL Line") "k8_seq.py:735"))
+          (name "SKiDL Line") "k8_seq.py:663"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -818,7 +818,7 @@
         (field
           (name "SKiDL Tag") "sd_acc_c2")
         (field
-          (name "SKiDL Line") "k8_seq.py:737"))
+          (name "SKiDL Line") "k8_seq.py:665"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -848,7 +848,7 @@
         (field
           (name "SKiDL Tag") "fm_acc_c1")
         (field
-          (name "SKiDL Line") "k8_seq.py:735"))
+          (name "SKiDL Line") "k8_seq.py:663"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -878,7 +878,7 @@
         (field
           (name "SKiDL Tag") "fm_acc_c2")
         (field
-          (name "SKiDL Line") "k8_seq.py:737"))
+          (name "SKiDL Line") "k8_seq.py:665"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -908,7 +908,7 @@
         (field
           (name "SKiDL Tag") "c_ana_bulk")
         (field
-          (name "SKiDL Line") "k8_seq.py:404"))
+          (name "SKiDL Line") "k8_seq.py:334"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -938,7 +938,7 @@
         (field
           (name "SKiDL Tag") "hh_acc_c1")
         (field
-          (name "SKiDL Line") "k8_seq.py:735"))
+          (name "SKiDL Line") "k8_seq.py:663"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -968,7 +968,7 @@
         (field
           (name "SKiDL Tag") "hh_acc_c2")
         (field
-          (name "SKiDL Line") "k8_seq.py:737"))
+          (name "SKiDL Line") "k8_seq.py:665"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -998,7 +998,7 @@
         (field
           (name "SKiDL Tag") "c_cv_aa")
         (field
-          (name "SKiDL Line") "k8_seq.py:765"))
+          (name "SKiDL Line") "k8_seq.py:693"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1028,7 +1028,7 @@
         (field
           (name "SKiDL Tag") "c_74hc14_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:803"))
+          (name "SKiDL Line") "k8_seq.py:731"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1058,7 +1058,7 @@
         (field
           (name "SKiDL Tag") "c_opto_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:907"))
+          (name "SKiDL Line") "k8_seq.py:837"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1088,7 +1088,7 @@
         (field
           (name "SKiDL Tag") "c_595_1_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:945"))
+          (name "SKiDL Line") "k8_seq.py:875"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1118,7 +1118,7 @@
         (field
           (name "SKiDL Tag") "c_595_2_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:945"))
+          (name "SKiDL Line") "k8_seq.py:875"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1148,7 +1148,7 @@
         (field
           (name "SKiDL Tag") "c_595_3_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:945"))
+          (name "SKiDL Line") "k8_seq.py:875"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1178,7 +1178,7 @@
         (field
           (name "SKiDL Tag") "c_595_4_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:945"))
+          (name "SKiDL Line") "k8_seq.py:875"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1208,7 +1208,7 @@
         (field
           (name "SKiDL Tag") "c_595_5_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:945"))
+          (name "SKiDL Line") "k8_seq.py:875"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1238,7 +1238,7 @@
         (field
           (name "SKiDL Tag") "c_ana_bulk")
         (field
-          (name "SKiDL Line") "k8_seq.py:404"))
+          (name "SKiDL Line") "k8_seq.py:334"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1268,7 +1268,7 @@
         (field
           (name "SKiDL Tag") "c_595_6_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:945"))
+          (name "SKiDL Line") "k8_seq.py:875"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1298,7 +1298,7 @@
         (field
           (name "SKiDL Tag") "c_595_7_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:945"))
+          (name "SKiDL Line") "k8_seq.py:875"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1328,7 +1328,7 @@
         (field
           (name "SKiDL Tag") "c_165_1_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:1023"))
+          (name "SKiDL Line") "k8_seq.py:953"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1358,7 +1358,7 @@
         (field
           (name "SKiDL Tag") "c_165_2_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:1023"))
+          (name "SKiDL Line") "k8_seq.py:953"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1388,7 +1388,7 @@
         (field
           (name "SKiDL Tag") "c_165_3_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:1023"))
+          (name "SKiDL Line") "k8_seq.py:953"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1418,7 +1418,7 @@
         (field
           (name "SKiDL Tag") "c_165_4_dec")
         (field
-          (name "SKiDL Line") "k8_seq.py:1023"))
+          (name "SKiDL Line") "k8_seq.py:953"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1448,7 +1448,7 @@
         (field
           (name "SKiDL Tag") "c_enc_deb")
         (field
-          (name "SKiDL Line") "k8_seq.py:1090"))
+          (name "SKiDL Line") "k8_seq.py:1020"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1478,7 +1478,7 @@
         (field
           (name "SKiDL Tag") "c_enc_deb")
         (field
-          (name "SKiDL Line") "k8_seq.py:1090"))
+          (name "SKiDL Line") "k8_seq.py:1020"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1508,7 +1508,7 @@
         (field
           (name "SKiDL Tag") "c_pot_tempo")
         (field
-          (name "SKiDL Line") "k8_seq.py:1107"))
+          (name "SKiDL Line") "k8_seq.py:1037"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1538,7 +1538,7 @@
         (field
           (name "SKiDL Tag") "c_pot_swing")
         (field
-          (name "SKiDL Line") "k8_seq.py:1107"))
+          (name "SKiDL Line") "k8_seq.py:1037"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1568,7 +1568,7 @@
         (field
           (name "SKiDL Tag") "c_buck_in")
         (field
-          (name "SKiDL Line") "k8_seq.py:442"))
+          (name "SKiDL Line") "k8_seq.py:372"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1598,7 +1598,7 @@
         (field
           (name "SKiDL Tag") "c_pot_prob")
         (field
-          (name "SKiDL Line") "k8_seq.py:1107"))
+          (name "SKiDL Line") "k8_seq.py:1037"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1628,7 +1628,7 @@
         (field
           (name "SKiDL Tag") "c_mcu_vdd")
         (field
-          (name "SKiDL Line") "k8_seq.py:1196"))
+          (name "SKiDL Line") "k8_seq.py:1126"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1658,7 +1658,7 @@
         (field
           (name "SKiDL Tag") "c_mcu_vdd")
         (field
-          (name "SKiDL Line") "k8_seq.py:1196"))
+          (name "SKiDL Line") "k8_seq.py:1126"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1688,7 +1688,7 @@
         (field
           (name "SKiDL Tag") "c_mcu_vdd")
         (field
-          (name "SKiDL Line") "k8_seq.py:1196"))
+          (name "SKiDL Line") "k8_seq.py:1126"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1718,7 +1718,7 @@
         (field
           (name "SKiDL Tag") "c_mcu_vdda")
         (field
-          (name "SKiDL Line") "k8_seq.py:1197"))
+          (name "SKiDL Line") "k8_seq.py:1127"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1748,7 +1748,7 @@
         (field
           (name "SKiDL Tag") "c_mcu_nrst")
         (field
-          (name "SKiDL Line") "k8_seq.py:1198"))
+          (name "SKiDL Line") "k8_seq.py:1128"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1778,7 +1778,7 @@
         (field
           (name "SKiDL Tag") "c_hse_load")
         (field
-          (name "SKiDL Line") "k8_seq.py:1216"))
+          (name "SKiDL Line") "k8_seq.py:1146"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1808,7 +1808,7 @@
         (field
           (name "SKiDL Tag") "c_hse_load")
         (field
-          (name "SKiDL Line") "k8_seq.py:1216"))
+          (name "SKiDL Line") "k8_seq.py:1146"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1838,7 +1838,7 @@
         (field
           (name "SKiDL Tag") "c_buck_in")
         (field
-          (name "SKiDL Line") "k8_seq.py:442"))
+          (name "SKiDL Line") "k8_seq.py:372"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1868,7 +1868,7 @@
         (field
           (name "SKiDL Tag") "c_buck_in_hf")
         (field
-          (name "SKiDL Line") "k8_seq.py:443"))
+          (name "SKiDL Line") "k8_seq.py:373"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1898,7 +1898,7 @@
         (field
           (name "SKiDL Tag") "c_buck_boot")
         (field
-          (name "SKiDL Line") "k8_seq.py:444"))
+          (name "SKiDL Line") "k8_seq.py:374"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1928,7 +1928,7 @@
         (field
           (name "SKiDL Tag") "c_buck_out")
         (field
-          (name "SKiDL Line") "k8_seq.py:445"))
+          (name "SKiDL Line") "k8_seq.py:375"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1958,7 +1958,7 @@
         (field
           (name "SKiDL Tag") "d_rev_p")
         (field
-          (name "SKiDL Line") "k8_seq.py:362"))
+          (name "SKiDL Line") "k8_seq.py:292"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
@@ -1992,7 +1992,7 @@
         (field
           (name "SKiDL Tag") "led_sd")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2026,7 +2026,7 @@
         (field
           (name "SKiDL Tag") "led_fm")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2060,7 +2060,7 @@
         (field
           (name "SKiDL Tag") "led_hh")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2094,7 +2094,7 @@
         (field
           (name "SKiDL Tag") "led_s01")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2128,7 +2128,7 @@
         (field
           (name "SKiDL Tag") "led_s02")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2162,7 +2162,7 @@
         (field
           (name "SKiDL Tag") "led_s03")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2196,7 +2196,7 @@
         (field
           (name "SKiDL Tag") "led_s04")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2230,7 +2230,7 @@
         (field
           (name "SKiDL Tag") "led_s05")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2264,7 +2264,7 @@
         (field
           (name "SKiDL Tag") "led_s06")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2298,7 +2298,7 @@
         (field
           (name "SKiDL Tag") "led_s07")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2328,7 +2328,7 @@
         (field
           (name "SKiDL Tag") "d_rev_n")
         (field
-          (name "SKiDL Line") "k8_seq.py:363"))
+          (name "SKiDL Line") "k8_seq.py:293"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
@@ -2362,7 +2362,7 @@
         (field
           (name "SKiDL Tag") "led_s08")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2396,7 +2396,7 @@
         (field
           (name "SKiDL Tag") "led_s09")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2430,7 +2430,7 @@
         (field
           (name "SKiDL Tag") "led_s10")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2464,7 +2464,7 @@
         (field
           (name "SKiDL Tag") "led_s11")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2498,7 +2498,7 @@
         (field
           (name "SKiDL Tag") "led_s12")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2532,7 +2532,7 @@
         (field
           (name "SKiDL Tag") "led_s13")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2566,7 +2566,7 @@
         (field
           (name "SKiDL Tag") "led_s14")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2600,7 +2600,7 @@
         (field
           (name "SKiDL Tag") "led_s15")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2634,7 +2634,7 @@
         (field
           (name "SKiDL Tag") "led_s16")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2668,7 +2668,7 @@
         (field
           (name "SKiDL Tag") "led_play")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2698,7 +2698,7 @@
         (field
           (name "SKiDL Tag") "d_or_buck")
         (field
-          (name "SKiDL Line") "k8_seq.py:472"))
+          (name "SKiDL Line") "k8_seq.py:402"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
@@ -2732,7 +2732,7 @@
         (field
           (name "SKiDL Tag") "led_mute")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2766,7 +2766,7 @@
         (field
           (name "SKiDL Tag") "led_roll")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2800,7 +2800,7 @@
         (field
           (name "SKiDL Tag") "led_acc")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2830,7 +2830,7 @@
         (field
           (name "SKiDL Tag") "d_or_usb")
         (field
-          (name "SKiDL Line") "k8_seq.py:473"))
+          (name "SKiDL Line") "k8_seq.py:403"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
@@ -2860,7 +2860,7 @@
         (field
           (name "SKiDL Tag") "d_cv_clamp")
         (field
-          (name "SKiDL Line") "k8_seq.py:764"))
+          (name "SKiDL Line") "k8_seq.py:692"))
       (libsource
         (lib "Diode")
         (part "BAT54S"))
@@ -2890,7 +2890,7 @@
         (field
           (name "SKiDL Tag") "d_clk_in_clamp")
         (field
-          (name "SKiDL Line") "k8_seq.py:827"))
+          (name "SKiDL Line") "k8_seq.py:755"))
       (libsource
         (lib "Diode")
         (part "BAT54S"))
@@ -2920,7 +2920,7 @@
         (field
           (name "SKiDL Tag") "d_rst_in_clamp")
         (field
-          (name "SKiDL Line") "k8_seq.py:827"))
+          (name "SKiDL Line") "k8_seq.py:755"))
       (libsource
         (lib "Diode")
         (part "BAT54S"))
@@ -2950,7 +2950,7 @@
         (field
           (name "SKiDL Tag") "d_midi_rev")
         (field
-          (name "SKiDL Line") "k8_seq.py:878"))
+          (name "SKiDL Line") "k8_seq.py:808"))
       (libsource
         (lib "Device")
         (part "D"))
@@ -2984,7 +2984,7 @@
         (field
           (name "SKiDL Tag") "led_bd")
         (field
-          (name "SKiDL Line") "k8_seq.py:974"))
+          (name "SKiDL Line") "k8_seq.py:904"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2996,7 +2996,7 @@
     (comp
       (ref "DS1")
       (value "ESD-036UR3BW-CCS1")
-      (description "")
+      (description "Oasis 3-Digit 0.36in Common-Cathode 7-Segment LED Display (Tayda A-376)")
       (footprint "K8_SEQ:K8_Display_7Seg_3Digit_0.36in_A376")
       (fields
         (field
@@ -3008,7 +3008,7 @@
         (field
           (name "Notes") "Mount in 2x6-pin A-1605 machined SIP socket (~4.2mm)")
         (field
-          (name "Description"))
+          (name "Description") "Oasis 3-Digit 0.36in Common-Cathode 7-Segment LED Display (Tayda A-376)")
         (field
           (name "Footprint") "K8_SEQ:K8_Display_7Seg_3Digit_0.36in_A376")
         (field
@@ -3016,9 +3016,9 @@
         (field
           (name "SKiDL Tag") "ds_param")
         (field
-          (name "SKiDL Line") "k8_seq.py:300"))
+          (name "SKiDL Line") "k8_seq.py:233"))
       (libsource
-        (lib "NO_LIB")
+        (lib "K8_SEQ")
         (part "ESD-036UR3BW-CCS1"))
       (sheetpath
         (names "/ui/")
@@ -3046,7 +3046,7 @@
         (field
           (name "SKiDL Tag") "f_vbus")
         (field
-          (name "SKiDL Line") "k8_seq.py:459"))
+          (name "SKiDL Line") "k8_seq.py:389"))
       (libsource
         (lib "Device")
         (part "Polyfuse"))
@@ -3076,7 +3076,7 @@
         (field
           (name "SKiDL Tag") "fb_pwr")
         (field
-          (name "SKiDL Line") "k8_seq.py:398"))
+          (name "SKiDL Line") "k8_seq.py:328"))
       (libsource
         (lib "Device")
         (part "FerriteBead"))
@@ -3106,7 +3106,7 @@
         (field
           (name "SKiDL Tag") "fb_pwr")
         (field
-          (name "SKiDL Line") "k8_seq.py:398"))
+          (name "SKiDL Line") "k8_seq.py:328"))
       (libsource
         (lib "Device")
         (part "FerriteBead"))
@@ -3136,7 +3136,7 @@
         (field
           (name "SKiDL Tag") "fb_pwr")
         (field
-          (name "SKiDL Line") "k8_seq.py:398"))
+          (name "SKiDL Line") "k8_seq.py:328"))
       (libsource
         (lib "Device")
         (part "FerriteBead"))
@@ -3168,7 +3168,7 @@
         (field
           (name "SKiDL Tag") "mh_bumper_1")
         (field
-          (name "SKiDL Line") "k8_seq.py:1272"))
+          (name "SKiDL Line") "k8_seq.py:1202"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
@@ -3200,7 +3200,7 @@
         (field
           (name "SKiDL Tag") "mh_bumper_2")
         (field
-          (name "SKiDL Line") "k8_seq.py:1272"))
+          (name "SKiDL Line") "k8_seq.py:1202"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
@@ -3232,7 +3232,7 @@
         (field
           (name "SKiDL Tag") "j_pwr")
         (field
-          (name "SKiDL Line") "k8_seq.py:331"))
+          (name "SKiDL Line") "k8_seq.py:261"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -3264,7 +3264,7 @@
         (field
           (name "SKiDL Tag") "j_sd_acc")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3296,7 +3296,7 @@
         (field
           (name "SKiDL Tag") "j_fm_acc")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3328,7 +3328,7 @@
         (field
           (name "SKiDL Tag") "j_hh_acc")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3360,7 +3360,7 @@
         (field
           (name "SKiDL Tag") "j_cv_in")
         (field
-          (name "SKiDL Line") "k8_seq.py:744"))
+          (name "SKiDL Line") "k8_seq.py:672"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3392,7 +3392,7 @@
         (field
           (name "SKiDL Tag") "j_clk_in")
         (field
-          (name "SKiDL Line") "k8_seq.py:815"))
+          (name "SKiDL Line") "k8_seq.py:743"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3424,7 +3424,7 @@
         (field
           (name "SKiDL Tag") "j_rst_in")
         (field
-          (name "SKiDL Line") "k8_seq.py:815"))
+          (name "SKiDL Line") "k8_seq.py:743"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3456,7 +3456,7 @@
         (field
           (name "SKiDL Tag") "j_midi_out")
         (field
-          (name "SKiDL Line") "k8_seq.py:852"))
+          (name "SKiDL Line") "k8_seq.py:780"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack3_SwitchTR"))
@@ -3490,7 +3490,7 @@
         (field
           (name "SKiDL Tag") "j_midi_in")
         (field
-          (name "SKiDL Line") "k8_seq.py:863"))
+          (name "SKiDL Line") "k8_seq.py:791"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack3_SwitchTR"))
@@ -3522,7 +3522,7 @@
         (field
           (name "SKiDL Tag") "j_usb")
         (field
-          (name "SKiDL Line") "k8_seq.py:524"))
+          (name "SKiDL Line") "k8_seq.py:454"))
       (libsource
         (lib "Connector")
         (part "USB_C_Receptacle_USB2.0_16P"))
@@ -3554,7 +3554,7 @@
         (field
           (name "SKiDL Tag") "j_swd")
         (field
-          (name "SKiDL Line") "k8_seq.py:615"))
+          (name "SKiDL Line") "k8_seq.py:543"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x05"))
@@ -3586,7 +3586,7 @@
         (field
           (name "SKiDL Tag") "j_bd_trig")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3618,7 +3618,7 @@
         (field
           (name "SKiDL Tag") "j_sd_trig")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3650,7 +3650,7 @@
         (field
           (name "SKiDL Tag") "j_fm_trig")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3682,7 +3682,7 @@
         (field
           (name "SKiDL Tag") "j_hh_trig")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3714,7 +3714,7 @@
         (field
           (name "SKiDL Tag") "j_clk_out")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3746,7 +3746,7 @@
         (field
           (name "SKiDL Tag") "j_bd_acc")
         (field
-          (name "SKiDL Line") "k8_seq.py:716"))
+          (name "SKiDL Line") "k8_seq.py:644"))
       (libsource
         (lib "Connector_Audio")
         (part "AudioJack2_SwitchT"))
@@ -3776,7 +3776,7 @@
         (field
           (name "SKiDL Tag") "l_buck")
         (field
-          (name "SKiDL Line") "k8_seq.py:420"))
+          (name "SKiDL Line") "k8_seq.py:350"))
       (libsource
         (lib "Device")
         (part "L"))
@@ -3806,7 +3806,7 @@
         (field
           (name "SKiDL Tag") "q_dig1")
         (field
-          (name "SKiDL Line") "k8_seq.py:998"))
+          (name "SKiDL Line") "k8_seq.py:928"))
       (libsource
         (lib "Transistor_BJT")
         (part "MMBT3904"))
@@ -3836,7 +3836,7 @@
         (field
           (name "SKiDL Tag") "q_dig2")
         (field
-          (name "SKiDL Line") "k8_seq.py:998"))
+          (name "SKiDL Line") "k8_seq.py:928"))
       (libsource
         (lib "Transistor_BJT")
         (part "MMBT3904"))
@@ -3866,7 +3866,7 @@
         (field
           (name "SKiDL Tag") "q_dig3")
         (field
-          (name "SKiDL Line") "k8_seq.py:998"))
+          (name "SKiDL Line") "k8_seq.py:928"))
       (libsource
         (lib "Transistor_BJT")
         (part "MMBT3904"))
@@ -3896,7 +3896,7 @@
         (field
           (name "SKiDL Tag") "r_buck_fb_top")
         (field
-          (name "SKiDL Line") "k8_seq.py:454"))
+          (name "SKiDL Line") "k8_seq.py:384"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3926,7 +3926,7 @@
         (field
           (name "SKiDL Tag") "bd_trig_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3956,7 +3956,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s08_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3986,7 +3986,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s09_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4016,7 +4016,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s10_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4046,7 +4046,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s11_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4076,7 +4076,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s12_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4106,7 +4106,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s13_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4136,7 +4136,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s14_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4166,7 +4166,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s15_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4196,7 +4196,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s16_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4226,7 +4226,7 @@
         (field
           (name "SKiDL Tag") "r_sw_play_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4256,7 +4256,7 @@
         (field
           (name "SKiDL Tag") "bd_trig_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4286,7 +4286,7 @@
         (field
           (name "SKiDL Tag") "r_sw_mute_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4316,7 +4316,7 @@
         (field
           (name "SKiDL Tag") "r_sw_roll_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4346,7 +4346,7 @@
         (field
           (name "SKiDL Tag") "r_sw_acc_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4376,7 +4376,7 @@
         (field
           (name "SKiDL Tag") "r_sw_enc_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1050"))
+          (name "SKiDL Line") "k8_seq.py:980"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4406,7 +4406,7 @@
         (field
           (name "SKiDL Tag") "r_sw_mode_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1055"))
+          (name "SKiDL Line") "k8_seq.py:985"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4436,7 +4436,7 @@
         (field
           (name "SKiDL Tag") "r_enc_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1089"))
+          (name "SKiDL Line") "k8_seq.py:1019"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4466,7 +4466,7 @@
         (field
           (name "SKiDL Tag") "r_enc_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1089"))
+          (name "SKiDL Line") "k8_seq.py:1019"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4496,7 +4496,7 @@
         (field
           (name "SKiDL Tag") "sd_trig_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4526,7 +4526,7 @@
         (field
           (name "SKiDL Tag") "sd_trig_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4556,7 +4556,7 @@
         (field
           (name "SKiDL Tag") "sd_trig_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4586,7 +4586,7 @@
         (field
           (name "SKiDL Tag") "fm_trig_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4616,7 +4616,7 @@
         (field
           (name "SKiDL Tag") "fm_trig_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4646,7 +4646,7 @@
         (field
           (name "SKiDL Tag") "fm_trig_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4676,7 +4676,7 @@
         (field
           (name "SKiDL Tag") "hh_trig_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4706,7 +4706,7 @@
         (field
           (name "SKiDL Tag") "hh_trig_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4736,7 +4736,7 @@
         (field
           (name "SKiDL Tag") "r_buck_fb_bot")
         (field
-          (name "SKiDL Line") "k8_seq.py:455"))
+          (name "SKiDL Line") "k8_seq.py:385"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4766,7 +4766,7 @@
         (field
           (name "SKiDL Tag") "hh_trig_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4796,7 +4796,7 @@
         (field
           (name "SKiDL Tag") "clk_out_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4826,7 +4826,7 @@
         (field
           (name "SKiDL Tag") "clk_out_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4856,7 +4856,7 @@
         (field
           (name "SKiDL Tag") "clk_out_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4886,7 +4886,7 @@
         (field
           (name "SKiDL Tag") "bd_acc_r1")
         (field
-          (name "SKiDL Line") "k8_seq.py:734"))
+          (name "SKiDL Line") "k8_seq.py:662"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4916,7 +4916,7 @@
         (field
           (name "SKiDL Tag") "bd_acc_r2")
         (field
-          (name "SKiDL Line") "k8_seq.py:736"))
+          (name "SKiDL Line") "k8_seq.py:664"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4946,7 +4946,7 @@
         (field
           (name "SKiDL Tag") "bd_acc_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4976,7 +4976,7 @@
         (field
           (name "SKiDL Tag") "bd_acc_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5006,7 +5006,7 @@
         (field
           (name "SKiDL Tag") "bd_acc_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5036,7 +5036,7 @@
         (field
           (name "SKiDL Tag") "sd_acc_r1")
         (field
-          (name "SKiDL Line") "k8_seq.py:734"))
+          (name "SKiDL Line") "k8_seq.py:662"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5066,7 +5066,7 @@
         (field
           (name "SKiDL Tag") "r_usb_cc")
         (field
-          (name "SKiDL Line") "k8_seq.py:549"))
+          (name "SKiDL Line") "k8_seq.py:479"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5096,7 +5096,7 @@
         (field
           (name "SKiDL Tag") "sd_acc_r2")
         (field
-          (name "SKiDL Line") "k8_seq.py:736"))
+          (name "SKiDL Line") "k8_seq.py:664"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5126,7 +5126,7 @@
         (field
           (name "SKiDL Tag") "sd_acc_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5156,7 +5156,7 @@
         (field
           (name "SKiDL Tag") "sd_acc_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5186,7 +5186,7 @@
         (field
           (name "SKiDL Tag") "sd_acc_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5216,7 +5216,7 @@
         (field
           (name "SKiDL Tag") "fm_acc_r1")
         (field
-          (name "SKiDL Line") "k8_seq.py:734"))
+          (name "SKiDL Line") "k8_seq.py:662"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5246,7 +5246,7 @@
         (field
           (name "SKiDL Tag") "fm_acc_r2")
         (field
-          (name "SKiDL Line") "k8_seq.py:736"))
+          (name "SKiDL Line") "k8_seq.py:664"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5276,7 +5276,7 @@
         (field
           (name "SKiDL Tag") "fm_acc_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5306,7 +5306,7 @@
         (field
           (name "SKiDL Tag") "fm_acc_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5336,7 +5336,7 @@
         (field
           (name "SKiDL Tag") "fm_acc_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5366,7 +5366,7 @@
         (field
           (name "SKiDL Tag") "hh_acc_r1")
         (field
-          (name "SKiDL Line") "k8_seq.py:734"))
+          (name "SKiDL Line") "k8_seq.py:662"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5396,7 +5396,7 @@
         (field
           (name "SKiDL Tag") "r_usb_cc")
         (field
-          (name "SKiDL Line") "k8_seq.py:549"))
+          (name "SKiDL Line") "k8_seq.py:479"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5426,7 +5426,7 @@
         (field
           (name "SKiDL Tag") "hh_acc_r2")
         (field
-          (name "SKiDL Line") "k8_seq.py:736"))
+          (name "SKiDL Line") "k8_seq.py:664"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5456,7 +5456,7 @@
         (field
           (name "SKiDL Tag") "hh_acc_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5486,7 +5486,7 @@
         (field
           (name "SKiDL Tag") "hh_acc_rf")
         (field
-          (name "SKiDL Line") "k8_seq.py:711"))
+          (name "SKiDL Line") "k8_seq.py:639"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5516,7 +5516,7 @@
         (field
           (name "SKiDL Tag") "hh_acc_rout")
         (field
-          (name "SKiDL Line") "k8_seq.py:712"))
+          (name "SKiDL Line") "k8_seq.py:640"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5546,7 +5546,7 @@
         (field
           (name "SKiDL Tag") "r_cv_top")
         (field
-          (name "SKiDL Line") "k8_seq.py:754"))
+          (name "SKiDL Line") "k8_seq.py:682"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5576,7 +5576,7 @@
         (field
           (name "SKiDL Tag") "r_cv_bot")
         (field
-          (name "SKiDL Line") "k8_seq.py:755"))
+          (name "SKiDL Line") "k8_seq.py:683"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5606,7 +5606,7 @@
         (field
           (name "SKiDL Tag") "r_cv_ser")
         (field
-          (name "SKiDL Line") "k8_seq.py:763"))
+          (name "SKiDL Line") "k8_seq.py:691"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5636,7 +5636,7 @@
         (field
           (name "SKiDL Tag") "r_clk_in_pd")
         (field
-          (name "SKiDL Line") "k8_seq.py:825"))
+          (name "SKiDL Line") "k8_seq.py:753"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5666,7 +5666,7 @@
         (field
           (name "SKiDL Tag") "r_clk_in_ser")
         (field
-          (name "SKiDL Line") "k8_seq.py:826"))
+          (name "SKiDL Line") "k8_seq.py:754"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5696,7 +5696,7 @@
         (field
           (name "SKiDL Tag") "r_rst_in_pd")
         (field
-          (name "SKiDL Line") "k8_seq.py:825"))
+          (name "SKiDL Line") "k8_seq.py:753"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5726,7 +5726,7 @@
         (field
           (name "SKiDL Tag") "r_usb_sh_1m")
         (field
-          (name "SKiDL Line") "k8_seq.py:554"))
+          (name "SKiDL Line") "k8_seq.py:484"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5756,7 +5756,7 @@
         (field
           (name "SKiDL Tag") "r_rst_in_ser")
         (field
-          (name "SKiDL Line") "k8_seq.py:826"))
+          (name "SKiDL Line") "k8_seq.py:754"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5786,7 +5786,7 @@
         (field
           (name "SKiDL Tag") "r_midi_out_ring")
         (field
-          (name "SKiDL Line") "k8_seq.py:854"))
+          (name "SKiDL Line") "k8_seq.py:782"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5816,7 +5816,7 @@
         (field
           (name "SKiDL Tag") "r_midi_out_tip")
         (field
-          (name "SKiDL Line") "k8_seq.py:855"))
+          (name "SKiDL Line") "k8_seq.py:783"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5846,7 +5846,7 @@
         (field
           (name "SKiDL Tag") "r_midi_in_220")
         (field
-          (name "SKiDL Line") "k8_seq.py:889"))
+          (name "SKiDL Line") "k8_seq.py:819"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5876,7 +5876,7 @@
         (field
           (name "SKiDL Tag") "r_led_bd")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5906,7 +5906,7 @@
         (field
           (name "SKiDL Tag") "r_led_sd")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5936,7 +5936,7 @@
         (field
           (name "SKiDL Tag") "r_led_fm")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5966,7 +5966,7 @@
         (field
           (name "SKiDL Tag") "r_led_hh")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5996,7 +5996,7 @@
         (field
           (name "SKiDL Tag") "r_led_s01")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6026,7 +6026,7 @@
         (field
           (name "SKiDL Tag") "r_led_s02")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6052,7 +6052,7 @@
         (field
           (name "SKiDL Tag") "r_usb_sh_0r")
         (field
-          (name "SKiDL Line") "k8_seq.py:556"))
+          (name "SKiDL Line") "k8_seq.py:486"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6086,7 +6086,7 @@
         (field
           (name "SKiDL Tag") "r_led_s03")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6116,7 +6116,7 @@
         (field
           (name "SKiDL Tag") "r_led_s04")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6146,7 +6146,7 @@
         (field
           (name "SKiDL Tag") "r_led_s05")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6176,7 +6176,7 @@
         (field
           (name "SKiDL Tag") "r_led_s06")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6206,7 +6206,7 @@
         (field
           (name "SKiDL Tag") "r_led_s07")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6236,7 +6236,7 @@
         (field
           (name "SKiDL Tag") "r_led_s08")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6266,7 +6266,7 @@
         (field
           (name "SKiDL Tag") "r_led_s09")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6296,7 +6296,7 @@
         (field
           (name "SKiDL Tag") "r_led_s10")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6326,7 +6326,7 @@
         (field
           (name "SKiDL Tag") "r_led_s11")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6356,7 +6356,7 @@
         (field
           (name "SKiDL Tag") "r_led_s12")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6386,7 +6386,7 @@
         (field
           (name "SKiDL Tag") "r_ch340_rts")
         (field
-          (name "SKiDL Line") "k8_seq.py:608"))
+          (name "SKiDL Line") "k8_seq.py:536"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6416,7 +6416,7 @@
         (field
           (name "SKiDL Tag") "r_led_s13")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6446,7 +6446,7 @@
         (field
           (name "SKiDL Tag") "r_led_s14")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6476,7 +6476,7 @@
         (field
           (name "SKiDL Tag") "r_led_s15")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6506,7 +6506,7 @@
         (field
           (name "SKiDL Tag") "r_led_s16")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6536,7 +6536,7 @@
         (field
           (name "SKiDL Tag") "r_led_play")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6566,7 +6566,7 @@
         (field
           (name "SKiDL Tag") "r_led_mute")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6596,7 +6596,7 @@
         (field
           (name "SKiDL Tag") "r_led_roll")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6626,7 +6626,7 @@
         (field
           (name "SKiDL Tag") "r_led_acc")
         (field
-          (name "SKiDL Line") "k8_seq.py:973"))
+          (name "SKiDL Line") "k8_seq.py:903"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6656,7 +6656,7 @@
         (field
           (name "SKiDL Tag") "r_seg_a")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6686,7 +6686,7 @@
         (field
           (name "SKiDL Tag") "r_seg_b")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6716,7 +6716,7 @@
         (field
           (name "SKiDL Tag") "r_boot0_pd")
         (field
-          (name "SKiDL Line") "k8_seq.py:609"))
+          (name "SKiDL Line") "k8_seq.py:537"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6746,7 +6746,7 @@
         (field
           (name "SKiDL Tag") "r_seg_c")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6776,7 +6776,7 @@
         (field
           (name "SKiDL Tag") "r_seg_d")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6806,7 +6806,7 @@
         (field
           (name "SKiDL Tag") "r_seg_e")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6836,7 +6836,7 @@
         (field
           (name "SKiDL Tag") "r_seg_f")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6866,7 +6866,7 @@
         (field
           (name "SKiDL Tag") "r_seg_g")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6896,7 +6896,7 @@
         (field
           (name "SKiDL Tag") "r_seg_dp")
         (field
-          (name "SKiDL Line") "k8_seq.py:992"))
+          (name "SKiDL Line") "k8_seq.py:922"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6926,7 +6926,7 @@
         (field
           (name "SKiDL Tag") "r_dig1_b")
         (field
-          (name "SKiDL Line") "k8_seq.py:999"))
+          (name "SKiDL Line") "k8_seq.py:929"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6956,7 +6956,7 @@
         (field
           (name "SKiDL Tag") "r_dig2_b")
         (field
-          (name "SKiDL Line") "k8_seq.py:999"))
+          (name "SKiDL Line") "k8_seq.py:929"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -6986,7 +6986,7 @@
         (field
           (name "SKiDL Tag") "r_dig3_b")
         (field
-          (name "SKiDL Line") "k8_seq.py:999"))
+          (name "SKiDL Line") "k8_seq.py:929"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7016,7 +7016,7 @@
         (field
           (name "SKiDL Tag") "r_sw_bd_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7046,7 +7046,7 @@
         (field
           (name "SKiDL Tag") "bd_trig_rg")
         (field
-          (name "SKiDL Line") "k8_seq.py:710"))
+          (name "SKiDL Line") "k8_seq.py:638"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7076,7 +7076,7 @@
         (field
           (name "SKiDL Tag") "r_sw_sd_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7106,7 +7106,7 @@
         (field
           (name "SKiDL Tag") "r_sw_fm_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7136,7 +7136,7 @@
         (field
           (name "SKiDL Tag") "r_sw_hh_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7166,7 +7166,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s01_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7196,7 +7196,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s02_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7226,7 +7226,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s03_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7256,7 +7256,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s04_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7286,7 +7286,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s05_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7316,7 +7316,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s06_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7346,7 +7346,7 @@
         (field
           (name "SKiDL Tag") "r_sw_s07_pu")
         (field
-          (name "SKiDL Line") "k8_seq.py:1041"))
+          (name "SKiDL Line") "k8_seq.py:971"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -7378,7 +7378,7 @@
         (field
           (name "SKiDL Tag") "pot_tempo")
         (field
-          (name "SKiDL Line") "k8_seq.py:1102"))
+          (name "SKiDL Line") "k8_seq.py:1032"))
       (libsource
         (lib "Device")
         (part "R_Potentiometer"))
@@ -7410,7 +7410,7 @@
         (field
           (name "SKiDL Tag") "pot_swing")
         (field
-          (name "SKiDL Line") "k8_seq.py:1102"))
+          (name "SKiDL Line") "k8_seq.py:1032"))
       (libsource
         (lib "Device")
         (part "R_Potentiometer"))
@@ -7442,7 +7442,7 @@
         (field
           (name "SKiDL Tag") "pot_prob")
         (field
-          (name "SKiDL Line") "k8_seq.py:1102"))
+          (name "SKiDL Line") "k8_seq.py:1032"))
       (libsource
         (lib "Device")
         (part "R_Potentiometer"))
@@ -7474,7 +7474,7 @@
         (field
           (name "SKiDL Tag") "sw_rst")
         (field
-          (name "SKiDL Line") "k8_seq.py:633"))
+          (name "SKiDL Line") "k8_seq.py:561"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7506,7 +7506,7 @@
         (field
           (name "SKiDL Tag") "sw_s04")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7538,7 +7538,7 @@
         (field
           (name "SKiDL Tag") "sw_s05")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7570,7 +7570,7 @@
         (field
           (name "SKiDL Tag") "sw_s06")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7602,7 +7602,7 @@
         (field
           (name "SKiDL Tag") "sw_s07")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7634,7 +7634,7 @@
         (field
           (name "SKiDL Tag") "sw_s08")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7666,7 +7666,7 @@
         (field
           (name "SKiDL Tag") "sw_s09")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7698,7 +7698,7 @@
         (field
           (name "SKiDL Tag") "sw_s10")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7730,7 +7730,7 @@
         (field
           (name "SKiDL Tag") "sw_s11")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7762,7 +7762,7 @@
         (field
           (name "SKiDL Tag") "sw_s12")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7794,7 +7794,7 @@
         (field
           (name "SKiDL Tag") "sw_s13")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7826,7 +7826,7 @@
         (field
           (name "SKiDL Tag") "sw_boot")
         (field
-          (name "SKiDL Line") "k8_seq.py:646"))
+          (name "SKiDL Line") "k8_seq.py:574"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7858,7 +7858,7 @@
         (field
           (name "SKiDL Tag") "sw_s14")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7890,7 +7890,7 @@
         (field
           (name "SKiDL Tag") "sw_s15")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7922,7 +7922,7 @@
         (field
           (name "SKiDL Tag") "sw_s16")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7954,7 +7954,7 @@
         (field
           (name "SKiDL Tag") "sw_play")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -7986,7 +7986,7 @@
         (field
           (name "SKiDL Tag") "sw_mute")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8018,7 +8018,7 @@
         (field
           (name "SKiDL Tag") "sw_roll")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8050,7 +8050,7 @@
         (field
           (name "SKiDL Tag") "sw_acc")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8082,7 +8082,7 @@
         (field
           (name "SKiDL Tag") "sw_edit_perf")
         (field
-          (name "SKiDL Line") "k8_seq.py:1056"))
+          (name "SKiDL Line") "k8_seq.py:986"))
       (libsource
         (lib "Switch")
         (part "SW_SPDT"))
@@ -8114,7 +8114,7 @@
         (field
           (name "SKiDL Tag") "enc_param")
         (field
-          (name "SKiDL Line") "k8_seq.py:1077"))
+          (name "SKiDL Line") "k8_seq.py:1007"))
       (libsource
         (lib "Device")
         (part "RotaryEncoder_Switch"))
@@ -8146,7 +8146,7 @@
         (field
           (name "SKiDL Tag") "sw_bd")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8178,7 +8178,7 @@
         (field
           (name "SKiDL Tag") "sw_sd")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8210,7 +8210,7 @@
         (field
           (name "SKiDL Tag") "sw_fm")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8242,7 +8242,7 @@
         (field
           (name "SKiDL Tag") "sw_hh")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8274,7 +8274,7 @@
         (field
           (name "SKiDL Tag") "sw_s01")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8306,7 +8306,7 @@
         (field
           (name "SKiDL Tag") "sw_s02")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8338,7 +8338,7 @@
         (field
           (name "SKiDL Tag") "sw_s03")
         (field
-          (name "SKiDL Line") "k8_seq.py:1042"))
+          (name "SKiDL Line") "k8_seq.py:972"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -8368,7 +8368,7 @@
         (field
           (name "SKiDL Tag") "u_buck")
         (field
-          (name "SKiDL Line") "k8_seq.py:409"))
+          (name "SKiDL Line") "k8_seq.py:339"))
       (libsource
         (lib "Regulator_Switching")
         (part "TPS54302"))
@@ -8398,7 +8398,7 @@
         (field
           (name "SKiDL Tag") "u_595_1")
         (field
-          (name "SKiDL Line") "k8_seq.py:929"))
+          (name "SKiDL Line") "k8_seq.py:859"))
       (libsource
         (lib "74xx")
         (part "74HC595"))
@@ -8428,7 +8428,7 @@
         (field
           (name "SKiDL Tag") "u_595_2")
         (field
-          (name "SKiDL Line") "k8_seq.py:929"))
+          (name "SKiDL Line") "k8_seq.py:859"))
       (libsource
         (lib "74xx")
         (part "74HC595"))
@@ -8458,7 +8458,7 @@
         (field
           (name "SKiDL Tag") "u_595_3")
         (field
-          (name "SKiDL Line") "k8_seq.py:929"))
+          (name "SKiDL Line") "k8_seq.py:859"))
       (libsource
         (lib "74xx")
         (part "74HC595"))
@@ -8488,7 +8488,7 @@
         (field
           (name "SKiDL Tag") "u_595_4")
         (field
-          (name "SKiDL Line") "k8_seq.py:929"))
+          (name "SKiDL Line") "k8_seq.py:859"))
       (libsource
         (lib "74xx")
         (part "74HC595"))
@@ -8518,7 +8518,7 @@
         (field
           (name "SKiDL Tag") "u_595_5")
         (field
-          (name "SKiDL Line") "k8_seq.py:929"))
+          (name "SKiDL Line") "k8_seq.py:859"))
       (libsource
         (lib "74xx")
         (part "74HC595"))
@@ -8548,7 +8548,7 @@
         (field
           (name "SKiDL Tag") "u_595_6")
         (field
-          (name "SKiDL Line") "k8_seq.py:929"))
+          (name "SKiDL Line") "k8_seq.py:859"))
       (libsource
         (lib "74xx")
         (part "74HC595"))
@@ -8578,7 +8578,7 @@
         (field
           (name "SKiDL Tag") "u_595_7")
         (field
-          (name "SKiDL Line") "k8_seq.py:929"))
+          (name "SKiDL Line") "k8_seq.py:859"))
       (libsource
         (lib "74xx")
         (part "74HC595"))
@@ -8608,7 +8608,7 @@
         (field
           (name "SKiDL Tag") "u_165_1")
         (field
-          (name "SKiDL Line") "k8_seq.py:1007"))
+          (name "SKiDL Line") "k8_seq.py:937"))
       (libsource
         (lib "74xx")
         (part "74HC165"))
@@ -8638,7 +8638,7 @@
         (field
           (name "SKiDL Tag") "u_165_2")
         (field
-          (name "SKiDL Line") "k8_seq.py:1007"))
+          (name "SKiDL Line") "k8_seq.py:937"))
       (libsource
         (lib "74xx")
         (part "74HC165"))
@@ -8668,7 +8668,7 @@
         (field
           (name "SKiDL Tag") "u_165_3")
         (field
-          (name "SKiDL Line") "k8_seq.py:1007"))
+          (name "SKiDL Line") "k8_seq.py:937"))
       (libsource
         (lib "74xx")
         (part "74HC165"))
@@ -8698,7 +8698,7 @@
         (field
           (name "SKiDL Tag") "u_ldo")
         (field
-          (name "SKiDL Line") "k8_seq.py:480"))
+          (name "SKiDL Line") "k8_seq.py:410"))
       (libsource
         (lib "Regulator_Linear")
         (part "ME6211C33M5"))
@@ -8728,7 +8728,7 @@
         (field
           (name "SKiDL Tag") "u_165_4")
         (field
-          (name "SKiDL Line") "k8_seq.py:1007"))
+          (name "SKiDL Line") "k8_seq.py:937"))
       (libsource
         (lib "74xx")
         (part "74HC165"))
@@ -8740,7 +8740,7 @@
     (comp
       (ref "U21")
       (value "PY32F040C1BT6")
-      (description "")
+      (description "Puya PY32F040C1BT6 ARM Cortex-M0+ 72MHz 128KB Flash 16KB RAM LQFP-48")
       (footprint "Package_QFP:LQFP-48_7x7mm_P0.5mm")
       (fields
         (field
@@ -8750,7 +8750,7 @@
         (field
           (name "JLCPCB_Class") "Extended")
         (field
-          (name "Description"))
+          (name "Description") "Puya PY32F040C1BT6 ARM Cortex-M0+ 72MHz 128KB Flash 16KB RAM LQFP-48")
         (field
           (name "Footprint") "Package_QFP:LQFP-48_7x7mm_P0.5mm")
         (field
@@ -8758,9 +8758,9 @@
         (field
           (name "SKiDL Tag") "u_mcu")
         (field
-          (name "SKiDL Line") "k8_seq.py:268"))
+          (name "SKiDL Line") "k8_seq.py:218"))
       (libsource
-        (lib "NO_LIB")
+        (lib "K8_SEQ")
         (part "PY32F040C1BT6"))
       (sheetpath
         (names "/")
@@ -8788,7 +8788,7 @@
         (field
           (name "SKiDL Tag") "u_esd")
         (field
-          (name "SKiDL Line") "k8_seq.py:564"))
+          (name "SKiDL Line") "k8_seq.py:494"))
       (libsource
         (lib "Power_Protection")
         (part "USBLC6-2SC6"))
@@ -8800,7 +8800,7 @@
     (comp
       (ref "U4")
       (value "CH340X")
-      (description "USB serial converter, 5V-tolerant IO, UART, MSOP-10")
+      (description "WCH CH340X USB-UART bridge in 3.3V mode (V3 tied to VCC as power_in per datasheet)")
       (footprint "Package_SO:MSOP-10_3x3mm_P0.5mm")
       (fields
         (field
@@ -8810,18 +8810,18 @@
         (field
           (name "JLCPCB_Class") "Extended")
         (field
-          (name "Description") "USB serial converter, 5V-tolerant IO, UART, MSOP-10")
+          (name "Description") "WCH CH340X USB-UART bridge in 3.3V mode (V3 tied to VCC as power_in per datasheet)")
         (field
           (name "Footprint") "Package_SO:MSOP-10_3x3mm_P0.5mm")
         (field
-          (name "Datasheet") "https://cdn.sparkfun.com/assets/5/0/a/8/5/CH340DS1.PDF")
+          (name "Datasheet"))
         (field
           (name "SKiDL Tag") "u_ch340")
         (field
-          (name "SKiDL Line") "k8_seq.py:582"))
+          (name "SKiDL Line") "k8_seq.py:512"))
       (libsource
-        (lib "Interface_USB")
-        (part "CH340X"))
+        (lib "K8_SEQ")
+        (part "CH340X_3V3"))
       (sheetpath
         (names "/usb_swd/")
         (tstamps "/a0ffcf06-2ebf-5887-a382-342dbac36ab3/"))
@@ -8848,7 +8848,7 @@
         (field
           (name "SKiDL Tag") "u_op1")
         (field
-          (name "SKiDL Line") "k8_seq.py:674"))
+          (name "SKiDL Line") "k8_seq.py:602"))
       (libsource
         (lib "Amplifier_Operational")
         (part "TL074"))
@@ -8878,7 +8878,7 @@
         (field
           (name "SKiDL Tag") "u_op2")
         (field
-          (name "SKiDL Line") "k8_seq.py:674"))
+          (name "SKiDL Line") "k8_seq.py:602"))
       (libsource
         (lib "Amplifier_Operational")
         (part "TL074"))
@@ -8908,7 +8908,7 @@
         (field
           (name "SKiDL Tag") "u_op3")
         (field
-          (name "SKiDL Line") "k8_seq.py:674"))
+          (name "SKiDL Line") "k8_seq.py:602"))
       (libsource
         (lib "Amplifier_Operational")
         (part "TL074"))
@@ -8938,7 +8938,7 @@
         (field
           (name "SKiDL Tag") "u_74hc14")
         (field
-          (name "SKiDL Line") "k8_seq.py:791"))
+          (name "SKiDL Line") "k8_seq.py:719"))
       (libsource
         (lib "74xx")
         (part "74HC14"))
@@ -8968,7 +8968,7 @@
         (field
           (name "SKiDL Tag") "u_midi_opto")
         (field
-          (name "SKiDL Line") "k8_seq.py:867"))
+          (name "SKiDL Line") "k8_seq.py:797"))
       (libsource
         (lib "Isolator")
         (part "TLP2310"))
@@ -8998,7 +8998,7 @@
         (field
           (name "SKiDL Tag") "y_hse")
         (field
-          (name "SKiDL Line") "k8_seq.py:1203"))
+          (name "SKiDL Line") "k8_seq.py:1133"))
       (libsource
         (lib "Device")
         (part "Crystal"))

@@ -36,20 +36,19 @@ if os.path.isdir(_KICAD_FP):
 from skidl import (
     ERC,
     KICAD,
-    NETLIST,
     POWER,
     TEMPLATE,
     Net,
     Part,
-    Pin,
-    SkidlPart,
     erc_assert,
     footprint_search_paths,
     generate_netlist,
     generate_xml,
+    lib_search_paths,
     subcircuit,
 )
 
+lib_search_paths[KICAD].append(str(SCRIPT_DIR))
 footprint_search_paths[KICAD].append(str(SCRIPT_DIR / "K8_SEQ.pretty"))
 
 # ---------------------------------------------------------------------------
@@ -214,67 +213,14 @@ POT_10K.fields["JLCPCB_Class"] = "Manual THT"
 
 
 def make_py32f040(tag: str = "u_mcu") -> Part:
-    """Create the PY32F040C1BT6 (LQFP-48) MCU using datasheet-verified pin numbers."""
-    pin_defs: list[tuple[int, str, object]] = [
-        (1, "PF9", Pin.types.BIDIR),
-        (2, "PC13", Pin.types.BIDIR),
-        (3, "PC14", Pin.types.BIDIR),
-        (4, "PC15", Pin.types.BIDIR),
-        (5, "PF0_OSC_IN", Pin.types.BIDIR),
-        (6, "PF1_OSC_OUT", Pin.types.BIDIR),
-        (7, "PF2_NRST", Pin.types.BIDIR),
-        (8, "VSSA", Pin.types.PWRIN),
-        (9, "VCCA", Pin.types.PWRIN),
-        (10, "PA0", Pin.types.BIDIR),
-        (11, "PA1", Pin.types.BIDIR),
-        (12, "PA2", Pin.types.BIDIR),
-        (13, "PA3", Pin.types.BIDIR),
-        (14, "PA4", Pin.types.BIDIR),
-        (15, "PA5", Pin.types.BIDIR),
-        (16, "PA6", Pin.types.BIDIR),
-        (17, "PA7", Pin.types.BIDIR),
-        (18, "PB0", Pin.types.BIDIR),
-        (19, "PB1", Pin.types.BIDIR),
-        (20, "PB2", Pin.types.BIDIR),
-        (21, "PB10", Pin.types.BIDIR),
-        (22, "PB11", Pin.types.BIDIR),
-        (23, "VSS_1", Pin.types.PWRIN),
-        (24, "VCC_1", Pin.types.PWRIN),
-        (25, "PB12", Pin.types.BIDIR),
-        (26, "PB13", Pin.types.BIDIR),
-        (27, "PB14", Pin.types.BIDIR),
-        (28, "PB15", Pin.types.BIDIR),
-        (29, "PA8", Pin.types.BIDIR),
-        (30, "PA9", Pin.types.BIDIR),
-        (31, "PA10", Pin.types.BIDIR),
-        (32, "PA11", Pin.types.BIDIR),
-        (33, "PA12", Pin.types.BIDIR),
-        (34, "PA13_SWDIO", Pin.types.BIDIR),
-        (35, "PF5", Pin.types.BIDIR),
-        (36, "PF6", Pin.types.BIDIR),
-        (37, "PA14_SWCLK", Pin.types.BIDIR),
-        (38, "PA15", Pin.types.BIDIR),
-        (39, "PB3", Pin.types.BIDIR),
-        (40, "PB4", Pin.types.BIDIR),
-        (41, "PB5", Pin.types.BIDIR),
-        (42, "PB6", Pin.types.BIDIR),
-        (43, "PB7", Pin.types.BIDIR),
-        (44, "PF8_BOOT0", Pin.types.INPUT),
-        (45, "PB8", Pin.types.BIDIR),
-        (46, "PB9", Pin.types.BIDIR),
-        (47, "VSS_2", Pin.types.PWRIN),
-        (48, "VCC_2", Pin.types.PWRIN),
-    ]
-    mcu = SkidlPart(
-        name="PY32F040C1BT6",
-        ref_prefix="U",
+    """Create the PY32F040C1BT6 (LQFP-48) MCU from the project K8_SEQ library."""
+    mcu = Part(
+        "K8_SEQ",
+        "PY32F040C1BT6",
         value="PY32F040C1BT6",
-        dest=NETLIST,
         footprint="Package_QFP:LQFP-48_7x7mm_P0.5mm",
         tag=tag,
     )
-    for num, name, ptype in pin_defs:
-        mcu += Pin(num=str(num), name=name, func=ptype)
     mcu.fields["LCSC"] = "C42442610"
     mcu.fields["MPN"] = "PY32F040C1BT6"
     mcu.fields["JLCPCB_Class"] = "Extended"
@@ -283,30 +229,13 @@ def make_py32f040(tag: str = "u_mcu") -> Part:
 
 def make_7seg_3digit(tag: str = "ds_7seg") -> Part:
     """Create the Oasis ESD-036UR3BW-CCS1 (Tayda A-376) 3-digit CC 7-seg LED."""
-    pin_defs = [
-        (1, "E"),
-        (2, "D"),
-        (3, "DP"),
-        (4, "C"),
-        (5, "G"),
-        (6, "NC"),
-        (7, "B"),
-        (8, "CC3"),
-        (9, "CC2"),
-        (10, "F"),
-        (11, "A"),
-        (12, "CC1"),
-    ]
-    disp = SkidlPart(
-        name="ESD-036UR3BW-CCS1",
-        ref_prefix="DS",
+    disp = Part(
+        "K8_SEQ",
+        "ESD-036UR3BW-CCS1",
         value="ESD-036UR3BW-CCS1",
-        dest=NETLIST,
         footprint="K8_SEQ:K8_Display_7Seg_3Digit_0.36in_A376",
         tag=tag,
     )
-    for num, name in pin_defs:
-        disp += Pin(num=str(num), name=name, func=Pin.types.PASSIVE)
     disp.fields["Tayda_SKU"] = "A-376"
     disp.fields["MPN"] = "ESD-036UR3BW-CCS1"
     disp.fields["JLCPCB_Class"] = "Manual THT"
@@ -578,10 +507,10 @@ def usb_isp_and_swd(
     u_esd[2] += gnd
     u_esd[5] += vbus_raw
 
-    # CH340X USB-to-UART bridge (zero-transistor one-click ISP).
+    # CH340X USB-to-UART bridge (3.3V mode, zero-transistor one-click ISP).
     u_ch340 = Part(
-        "Interface_USB",
-        "CH340X",
+        "K8_SEQ",
+        "CH340X_3V3",
         value="CH340X",
         footprint="Package_SO:MSOP-10_3x3mm_P0.5mm",
         tag="u_ch340",
@@ -595,8 +524,6 @@ def usb_isp_and_swd(
     u_ch340[3] += gnd  # GND
     u_ch340[5] += gnd  # ~CTS tied low
     u_ch340[7] += vdd_3v3  # VCC (3.3V operation)
-    # In 3.3V mode, CH340X datasheet requires tying V3 to VCC (acts as power input).
-    u_ch340[10].func = Pin.types.PWRIN
     u_ch340[10] += vdd_3v3  # V3 tied to VCC at 3.3V
     u_ch340[8] += usart1_rx  # CH340 TXD -> MCU PA10 RX
     u_ch340[9] += usart1_tx  # CH340 RXD <- MCU PA9 TX
