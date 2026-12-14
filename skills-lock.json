@@ -7,6 +7,13 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "bjm-voice": {
+      "commit": "4d86aebc8a9e1a253461ee2e894091a8b3cc9db8",
+      "computedHash": "b2e273fb70c037ea7c17f2f9c1b9530effba5f37108233b800d0b5e3584d8ac3",
+      "skillPath": "skills/bjm-voice/SKILL.md",
+      "source": "domesticmouse/skills",
+      "sourceType": "github"
+    },
     "bom": {
       "commit": "6b9767e19979cdef91631573753b1547efdbeab9",
       "computedHash": "089b7196adb5b1db7573cff4b25a980fd0c471fcd485abec051758d5bdf767cf",
