@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PROTOTYPE — 34 HP Live Techno Drum Sequencer Panel UX</title>
   <!--
-    THROWAWAY UI PROTOTYPE (Issue #5: Explore playable live techno drum sequencer UX and 34 HP SVG panel mockups)
-    Plan: Three structurally different 34 HP (172.72 mm × 128.5 mm) Eurorack panel concepts,
-    switchable via ?variant=A|B|C with a floating bottom bar and keyboard arrows.
+    THROWAWAY UI PROTOTYPE (Issue #5 & Issue #10: 34 HP Live Techno Drum Sequencer UX & 12-Jack Top-Row Spacing)
+    Plan: Compare 3 structural layouts for the 12-jack C1-7SEG top bay (12A uniform 13.5 mm, 12B grouped 12.7/14.5/17.5 mm,
+    and 11+1 keeping 14.5 mm top row with CV IN at bottom-left) in locked K8-SEQ Matte Black + ENIG Gold + White styling,
+    while keeping prior Issue #5 variants accessible via ?variant=.
     All mechanical dimensions use verified Tayda Electronics THT parts from docs/research/tayda-tht-controls.md.
   -->
   <style>
@@ -256,10 +257,11 @@
 <body>
   <div class="prototype-banner">
     <div>
-      <strong>PROTOTYPE (THROWAWAY)</strong> — Issue #5: 34 HP Live Techno Drum Sequencer UX &amp; Panel Layout Concepts
+      <strong>PROTOTYPE (THROWAWAY)</strong> — Issue #10: Verify 12-Jack Top-Row Spacing (with CV IN) on K8-SEQ 34 HP Panel
     </div>
     <div class="toolbar">
       <button id="toggleKeepout" class="btn" type="button">Show Tayda PCB Keepouts &amp; Pitches</button>
+      <button id="togglePlugs" class="btn" type="button">Show Patch Plugs (Ø 9.5 mm)</button>
       <button id="toggleScale" class="btn" type="button">Scale: Fit</button>
       <button id="togglePlay" class="btn" type="button">▶ Preview Playhead</button>
     </div>
@@ -327,8 +329,9 @@
 
     // In-memory prototype state (no persistence)
     const state = {
-      variant: "C1-7SEG",
+      variant: "C1-7SEG-12A",
       showKeepout: false,
+      showPlugs: false,
       trueScale: false,
       playing: false,
       playhead: 0,
@@ -360,6 +363,103 @@
     // Variant Metadata
     // =========================================================================
     const VARIANTS = {
+      "C1-7SEG-12A": {
+        key: "C1-7SEG-12A",
+        name: "K8-SEQ · Uniform 12-Jack Top Row (13.5 mm Pitch)",
+        shortLabel: "12A (Uniform 12-Jack Top Row · 13.5 mm)",
+        summary: "All 12 Eurorack jacks (CLK IN, RST/RUN, CLK OUT, CV IN + 8 Voice Trig/Acc) sit in a single uniform top row at 13.5 mm pitch — 0.8 mm wider than Doepfer's 12.7 mm standard — with ENIG Gold voice brackets and full K8-SEQ Brutalist styling.",
+        workflow: [
+          "Every Eurorack patch cable (Sync, CV IN, and all 8 Trigger/Accent outs) exits the top edge — zero cables ever drape across the controls or wrists.",
+          "Uniform 13.5 mm pitch gives 4.5 mm clearance between 9.0 mm jack bodies and 4.0 mm finger gap between chunky Ø 9.5 mm patch plugs.",
+          "Visual grouping comes from bare-white Inputs, solid white Trigger/Clock pills, ENIG Gold Accent pills, and chamfered gold BD/SD/FM/HH voice brackets.",
+          "TRS-A MIDI IN (bottom-left) and MIDI OUT (bottom-right) flank the centered K8-SEQ ENIG Gold title slab and 4-voice pulse emblem."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 grid + 4 voice + 4 wing)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 wing)", 24],
+          ["3-Digit 0.36\" 7-Seg LED", "Common-Cathode Red (22.5 × 14.0 mm cutout)", 1],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, PROB)", 3],
+          ["11 mm Push-Encoder", "A-6331 (PARAM: Pattern / Len / Ratchet / CV)", 1],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (PERF / EDIT)", 1],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (Top 12-jack row @ 13.5 mm)", 12],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (Bottom-L IN, Bottom-R OUT)", 2],
+        ],
+        pros: [
+          "Cleanest visual rhythm and widest uniform finger clearance (13.5 mm, wider than Doepfer 12.7 mm).",
+          "Generous 12.11 mm edge margins keep outer jacks well clear of M3 washers and side rails.",
+          "All 12 Eurorack cables route straight up/right to the Konstruct-8 drum voices."
+        ],
+        cons: [
+          "1.0 mm tighter than the original 11-jack 14.5 mm row (still very comfortable with Ø 8–9.5 mm plugs).",
+          "Equal spacing means Sync/CV and Voice groups are distinguished visually (brackets/pills) rather than by physical gap.",
+          "Top row shifts down 1.0 mm (Y=23.0) to give gold voice brackets clean clearance below M3 washers."
+        ],
+        hint: "Interactive: Toggle 'Show Patch Plugs (Ø 9.5 mm)' and 'Show Tayda PCB Keepouts' to inspect live patching room & rail clearances at 1:1 scale."
+      },
+      "C1-7SEG-12B": {
+        key: "C1-7SEG-12B",
+        name: "K8-SEQ · Grouped 12-Jack Top Row (12.7 / 14.5 / 17.5 mm)",
+        shortLabel: "12B (Grouped 12-Jack Top Row · Tactile Breaks)",
+        summary: "Keeps all 12 Eurorack jacks on the top row, but trades 0.8 mm of intra-pair pitch (12.7 mm Doepfer standard) for tactile physical gaps: a 17.5 mm break between SYNC/CV and VOICES plus 14.5 mm breaks between BD, SD, FM, and HH pairs.",
+        workflow: [
+          "Blind-patching in a dark club: fingers immediately feel the 17.5 mm Sync/Voice gap and the 14.5 mm gaps separating each drum voice pair.",
+          "Within each pair (e.g. BD T / BD A) and across Sync/CV, pitch is 12.7 mm (exact Doepfer 0.5\" Eurorack standard, 3.7 mm body clearance).",
+          "A subtle vertical ENIG Gold divider tick marks the Sync/CV → Voices boundary between CV IN and BD T.",
+          "All middle/lower controls, 7-seg window, and bottom MIDI/title slab stay identical to 12A."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 grid + 4 voice + 4 wing)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 wing)", 24],
+          ["3-Digit 0.36\" 7-Seg LED", "Common-Cathode Red (22.5 × 14.0 mm cutout)", 1],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, PROB)", 3],
+          ["11 mm Push-Encoder", "A-6331 (PARAM: Pattern / Len / Ratchet / CV)", 1],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (PERF / EDIT)", 1],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (Top 12-jack grouped row)", 12],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (Bottom-L IN, Bottom-R OUT)", 2],
+        ],
+        pros: [
+          "Instant visual and tactile separation between SYNC/CV and each voice pair (BD | SD | FM | HH).",
+          "Zero Eurorack cables on the bottom edge; all 12 patch cables exit the top.",
+          "Intra-group 12.7 mm pitch matches Doepfer's classic 0.5\" standard (3.2 mm gap between Ø 9.5 mm plugs)."
+        ],
+        cons: [
+          "Slightly tighter intra-group spacing (12.7 mm vs 13.5 mm in 12A) — noticeably snugger with chunky moulded plugs.",
+          "Edge margins shrink slightly from 12.11 mm to 11.41 mm (still clear of M3 slots and 2.2 mm rails).",
+          "Asymmetric X-coordinates require careful label-pill widths (10.2 mm vs 10.8 mm) so adjacent pills keep >= 2.5 mm air."
+        ],
+        hint: "Interactive: Toggle 'Show Patch Plugs (Ø 9.5 mm)' and compare 12A (←) vs 12B vs 11+1 (→) using Left/Right arrow keys."
+      },
+      "C1-7SEG-11+1": {
+        key: "C1-7SEG-11+1",
+        name: "K8-SEQ · 11-Jack Top Row (14.5 mm) + Bottom-Left CV IN",
+        shortLabel: "11+1 (11-Jack Top @ 14.5 mm + Bottom CV IN)",
+        summary: "Alternative placement comparison: preserves the ultra-spacious 14.5 mm pitch of the original 11-jack top row (CLK IN, RST/RUN, CLK OUT + 8 Voice jacks) by moving CV IN to the bottom-left beside MIDI IN.",
+        workflow: [
+          "Top row stays at 14.5 mm uniform pitch (5.5 mm body clearance, 5.0 mm plug gap) with all 8 voice jacks and 3 clock/reset jacks.",
+          "CV IN sits at bottom-left (X=30.0, Y=110.5) right beside MIDI IN (X=14.0), leaving the center open for the K8-SEQ title slab.",
+          "Trade-off test: saves 1.0 mm of pitch on the top row, but puts one Eurorack CV cable at the bottom-left edge near your left wrist."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 grid + 4 voice + 4 wing)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 wing)", 24],
+          ["3-Digit 0.36\" 7-Seg LED", "Common-Cathode Red (22.5 × 14.0 mm cutout)", 1],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, PROB)", 3],
+          ["11 mm Push-Encoder", "A-6331 (PARAM: Pattern / Len / Ratchet / CV)", 1],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (PERF / EDIT)", 1],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (11 top @ 14.5 mm + 1 bottom CV IN)", 12],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (Bottom-L IN, Bottom-R OUT)", 2],
+        ],
+        pros: [
+          "Maximum 14.5 mm top-row patching comfort — unchanged from Issue #5's C1-7SEG.",
+          "Clean 3-jack Sync block + 8-jack Voice block across the top."
+        ],
+        cons: [
+          "Breaks the 'all Eurorack cables on top' rule — a CV cable from an LFO/envelope above must drape across the left side of the panel or wrist zone.",
+          "Breaks bottom-row symmetry (2 jacks on bottom-left vs 1 MIDI OUT on bottom-right).",
+          "Puts a 0–5 V mono TS CV jack right next to a 3.5 mm TRS MIDI IN jack (risk of mis-patching in the dark)."
+        ],
+        hint: "Interactive: Compare 11+1 against 12A and 12B with Patch Plugs enabled — notice how bottom-left CV IN sits next to MIDI IN."
+      },
       A: {
         key: "A",
         name: "TR-909 / Acid Performance Desk",
@@ -595,27 +695,55 @@
     }
 
     function drawJack(x, y, label, opts = {}) {
-      const { isStereo = false, isOutput = false, isAccent = false, sub = "" } = opts;
+      const { isStereo = false, isOutput = false, isAccent = false, sub = "", brutalist = false, pillW = 10.6 } = opts;
       const bodyW = isStereo ? 10.0 : 9.0;
       const bodyH = isStereo ? 12.0 : 11.0;
-      const bgFill = isOutput ? (isAccent ? "#b48a3e" : "#d8dee9") : "none";
-      const textFill = isOutput ? "#111317" : "#d8dee9";
+      const bgFill = isOutput ? (isAccent ? "#d8b154" : "#f4f5f7") : "none";
+      const textFill = isOutput ? "#111317" : "#f4f5f7";
       const keepout = state.showKeepout
         ? `<rect x="${x - bodyW/2}" y="${y - bodyH/2}" width="${bodyW}" height="${bodyH}" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="0.25" stroke-dasharray="1,0.8"/>`
         : "";
+      const plug = state.showPlugs
+        ? `<g opacity="0.88">
+             <circle cx="${x}" cy="${y}" r="4.75" fill="rgba(245,158,11,0.20)" stroke="#f59e0b" stroke-width="0.4" stroke-dasharray="1.2,0.8"/>
+             <circle cx="${x}" cy="${y}" r="2.2" fill="#f59e0b" opacity="0.55"/>
+           </g>`
+        : "";
+      const hw = pillW / 2;
+      let labelEl = "";
+      if (label) {
+        if (brutalist) {
+          if (isOutput) {
+            // Chamfered inverted pill (white for Trig/Clk/MIDI, ENIG gold for Acc)
+            const c = 0.8;
+            const x0 = x - hw, x1 = x + hw, y0 = y - 9.4, y1 = y - 6.0;
+            const pts = `${x0+c},${y0} ${x1-c},${y0} ${x1},${y0+c} ${x1},${y1-c} ${x1-c},${y1} ${x0+c},${y1} ${x0},${y1-c} ${x0},${y0+c}`;
+            labelEl = `<polygon points="${pts}" fill="${bgFill}"/>
+              <text x="${x}" y="${y - 6.9}" text-anchor="middle" font-size="2.25" font-weight="800" fill="${textFill}" font-family="'DIN Condensed', 'Arial Narrow', monospace">${label}</text>`;
+          } else {
+            // Bare white silkscreen on matte black (no box/pill)
+            labelEl = `<text x="${x}" y="${y - 6.9}" text-anchor="middle" font-size="2.25" font-weight="800" fill="#f4f5f7" font-family="'DIN Condensed', 'Arial Narrow', monospace">${label}</text>`;
+          }
+        } else {
+          labelEl = `
+            ${isOutput
+              ? `<rect x="${x - 5.4}" y="${y - 9.8}" width="10.8" height="3.6" rx="0.6" fill="${bgFill}"/>`
+              : `<rect x="${x - 5.4}" y="${y - 9.8}" width="10.8" height="3.6" rx="0.6" fill="none" stroke="#64748b" stroke-width="0.3"/>`
+            }
+            <text x="${x}" y="${y - 7.1}" text-anchor="middle" font-size="2.35" font-weight="700" fill="${textFill}" font-family="monospace">${label}</text>
+          `;
+        }
+      }
       return `
         <g>
           ${keepout}
-          ${isOutput
-            ? `<rect x="${x - 5.4}" y="${y - 9.8}" width="10.8" height="3.6" rx="0.6" fill="${bgFill}"/>`
-            : `<rect x="${x - 5.4}" y="${y - 9.8}" width="10.8" height="3.6" rx="0.6" fill="none" stroke="#64748b" stroke-width="0.3"/>`
-          }
-          <text x="${x}" y="${y - 7.1}" text-anchor="middle" font-size="2.35" font-weight="700" fill="${textFill}" font-family="monospace">${label}</text>
+          ${labelEl}
           ${sub ? `<text x="${x}" y="${y + 7.2}" text-anchor="middle" font-size="2.0" fill="#94a3b8" font-family="monospace">${sub}</text>` : ""}
           <!-- M6x0.5 Hex/Knurled Nut (OD 7.8 mm) -->
           <circle cx="${x}" cy="${y}" r="4.1" fill="#2a303a" stroke="${isStereo ? '#34d399' : '#94a3b8'}" stroke-width="0.45"/>
           <circle cx="${x}" cy="${y}" r="3.1" fill="#181b20" stroke="#cbd5e1" stroke-width="0.35"/>
           <circle cx="${x}" cy="${y}" r="1.85" fill="#050608"/>
+          ${plug}
         </g>
       `;
     }
@@ -1252,13 +1380,268 @@
     }
 
     // =========================================================================
+    // K8-SEQ Brutalist 12-Jack Comparison Variants (Issue #10 + Issue #9 Style)
+    //   mode = "12A"  (Uniform 12-jack top row @ 13.5 mm)
+    //   mode = "12B"  (Grouped 12-jack top row @ 12.7 / 14.5 / 17.5 mm)
+    //   mode = "11+1" (11-jack top row @ 14.5 mm + bottom-left CV IN)
+    // =========================================================================
+    function drawBrutalistVoiceBracket(xLeft, xRight, yTop, label) {
+      const mid = (xLeft + xRight) / 2;
+      const c = 1.0;
+      const yBot = yTop + 2.4;
+      return `
+        <g>
+          <polyline points="${xLeft},${yBot} ${xLeft},${yTop + c} ${xLeft + c},${yTop} ${mid - 3.0},${yTop}" fill="none" stroke="#d8b154" stroke-width="0.45"/>
+          <polyline points="${mid + 3.0},${yTop} ${xRight - c},${yTop} ${xRight},${yTop + c} ${xRight},${yBot}" fill="none" stroke="#d8b154" stroke-width="0.45"/>
+          <text x="${mid}" y="${yTop + 1.1}" text-anchor="middle" font-size="2.5" font-weight="800" fill="#d8b154" font-family="'DIN Condensed', 'Arial Narrow', monospace">${label}</text>
+        </g>
+      `;
+    }
+
+    function renderVariantC1_7Seg_12(mode) {
+      let g = "";
+      const yJack = 23.0;
+      let jacks = [];
+      let keepoutCaption = "";
+
+      if (mode === "12A") {
+        // 12 jacks uniform @ 13.5 mm, centered on 172.72 mm -> startX = 12.11 mm
+        const defs = [
+          { label: "CLK IN",  isOutput: false },
+          { label: "RST/RUN", isOutput: false },
+          { label: "CLK OUT", isOutput: true },
+          { label: "CV IN",   isOutput: false },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+        ];
+        jacks = defs.map((d, i) => ({ ...d, x: 12.11 + i * 13.5, pillW: 10.6 }));
+        // Gold voice brackets over BD (4,5), SD (6,7), FM (8,9), HH (10,11)
+        const vLabels = ["BD", "SD", "FM", "HH"];
+        vLabels.forEach((vl, vi) => {
+          const jL = jacks[4 + vi * 2].x - 5.2;
+          const jR = jacks[5 + vi * 2].x + 5.2;
+          g += drawBrutalistVoiceBracket(jL, jR, 10.2, vl);
+        });
+        // Subtle white SYNC/CV bracket over 0..3
+        g += `<polyline points="${jacks[0].x - 5.2},12.6 ${jacks[0].x - 5.2},11.0 ${jacks[0].x - 4.2},10.2 ${jacks[1].x + 2.0},10.2" fill="none" stroke="#64748b" stroke-width="0.35"/>`;
+        g += `<polyline points="${jacks[2].x - 2.0},10.2 ${jacks[3].x + 4.2},10.2 ${jacks[3].x + 5.2},11.0 ${jacks[3].x + 5.2},12.6" fill="none" stroke="#64748b" stroke-width="0.35"/>`;
+        g += `<text x="${(jacks[0].x + jacks[3].x)/2}" y="11.3" text-anchor="middle" font-size="2.2" font-weight="700" fill="#94a3b8" font-family="'DIN Condensed', monospace">SYNC / CV</text>`;
+        keepoutCaption = "12A UNIFORM: 13.5 mm pitch · 12.11 mm edge margin · 4.5 mm body gap · 4.0 mm Ø9.5 plug gap";
+      } else if (mode === "12B") {
+        // Grouped 12 jacks: 12.7 mm intra-group, 17.5 mm Sync->Voices break, 14.5 mm inter-voice break
+        const xs = [
+          11.41, 24.11, 36.81, 49.51, // SYNC / CV (12.7 mm)
+          67.01, 79.71,               // BD (+17.5 mm break, 12.7 mm pair)
+          94.21, 106.91,              // SD (+14.5 mm)
+          121.41, 134.11,             // FM (+14.5 mm)
+          148.61, 161.31              // HH (+14.5 mm)
+        ];
+        const defs = [
+          { label: "CLK IN",  isOutput: false },
+          { label: "RST/RUN", isOutput: false },
+          { label: "CLK OUT", isOutput: true },
+          { label: "CV IN",   isOutput: false },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+        ];
+        jacks = defs.map((d, i) => ({ ...d, x: xs[i], pillW: 10.0 }));
+        const vLabels = ["BD", "SD", "FM", "HH"];
+        vLabels.forEach((vl, vi) => {
+          const jL = jacks[4 + vi * 2].x - 4.9;
+          const jR = jacks[5 + vi * 2].x + 4.9;
+          g += drawBrutalistVoiceBracket(jL, jR, 10.2, vl);
+        });
+        // Vertical gold divider between CV IN and BD T
+        const divX = (jacks[3].x + jacks[4].x) / 2;
+        g += `<line x1="${divX}" y1="10.4" x2="${divX}" y2="28.6" stroke="#d8b154" stroke-width="0.45" stroke-opacity="0.75"/>`;
+        g += `<text x="${(jacks[0].x + jacks[3].x)/2}" y="11.3" text-anchor="middle" font-size="2.2" font-weight="700" fill="#94a3b8" font-family="'DIN Condensed', monospace">SYNC / CV</text>`;
+        keepoutCaption = "12B GROUPED: 12.7 mm pair · 14.5 mm inter-voice · 17.5 mm Sync/Voice gap · 11.41 mm edge margin";
+      } else {
+        // 11+1: 11 jacks uniform @ 14.5 mm + CV IN at bottom-left
+        const defs = [
+          { label: "CLK IN",  isOutput: false },
+          { label: "RST/RUN", isOutput: false },
+          { label: "CLK OUT", isOutput: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+          { label: "TRIG",    isOutput: true },
+          { label: "ACC",     isOutput: true, isAccent: true },
+        ];
+        jacks = defs.map((d, i) => ({ ...d, x: 13.86 + i * 14.5, pillW: 11.0 }));
+        const vLabels = ["BD", "SD", "FM", "HH"];
+        vLabels.forEach((vl, vi) => {
+          const jL = jacks[3 + vi * 2].x - 5.4;
+          const jR = jacks[4 + vi * 2].x + 5.4;
+          g += drawBrutalistVoiceBracket(jL, jR, 10.2, vl);
+        });
+        g += `<text x="${(jacks[0].x + jacks[2].x)/2}" y="11.3" text-anchor="middle" font-size="2.2" font-weight="700" fill="#94a3b8" font-family="'DIN Condensed', monospace">SYNC</text>`;
+        keepoutCaption = "11+1 ALT: 14.5 mm top pitch (11 jacks) + CV IN relocated to bottom-left next to MIDI IN";
+      }
+
+      jacks.forEach(s => {
+        g += drawJack(s.x, yJack, s.label, { ...s, brutalist: true });
+      });
+
+      // Full-width 0.55 mm ENIG Gold bus bar below top jack row
+      g += `<line x1="4.0" y1="30.2" x2="${W - 4.0}" y2="30.2" stroke="#d8b154" stroke-width="0.55"/>`;
+
+      // Middle Control Bar: 4 Voice keys (11.5 mm pitch) + PERF/EDIT toggle + 3 Pots (17.5 mm) + Encoder + 3-Digit 7-Seg
+      VOICE_SHORT.forEach((v, i) => {
+        const bx = 11.5 + i * 11.5;
+        const sel = state.selectedVoice === i;
+        g += drawButton(bx, 43.2, v, {
+          ledState: state.mutes[i] ? "red" : (sel ? "amber" : "green"),
+          ledOffsetY: -6.0,
+          active: sel,
+          capColor: sel ? "#3b3019" : "#272d38",
+          action: `selectVoice:${i}`
+        });
+      });
+
+      g += `<text x="57.5" y="35.4" text-anchor="middle" font-size="2.0" font-weight="800" fill="#d8b154" font-family="'DIN Alternate', monospace">PERF</text>`;
+      g += drawToggle(57.5, 42.0, "EDIT", state.cPerfMode === "EDIT" ? 0 : 1, false, "cToggleEdit");
+
+      g += drawPot(72.5, 42.2, "TEMPO", { knobD: 12.7, angle: -15 });
+      g += drawPot(90.0, 42.2, "SWING", { knobD: 12.7, angle: -45 });
+      g += drawPot(107.5, 42.2, "PROB", { knobD: 12.7, angle: -70 });
+      g += drawPot(127.0, 42.2, "PARAM", { knobD: 14.5, isEncoder: true });
+
+      // 3-Digit 0.36" 7-Segment LED Display (22.5 mm × 14.0 mm) open cutout w/ chamfered ENIG Gold bezel
+      const seg = SEG_PREVIEWS[state.segPreviewIdx];
+      const segKeepout = state.showKeepout
+        ? `<rect x="141.2" y="34.7" width="23.1" height="14.6" fill="none" stroke="#ef4444" stroke-width="0.3" stroke-dasharray="1,0.8"/>`
+        : "";
+      g += `
+        <g class="clickable" data-action="cycleSeg">
+          ${segKeepout}
+          <polygon points="142.3,34.4 163.2,34.4 164.6,35.8 164.6,48.2 163.2,49.6 142.3,49.6 140.9,48.2 140.9,35.8" fill="none" stroke="#d8b154" stroke-width="0.6"/>
+          <rect x="141.5" y="35.0" width="22.5" height="14.0" rx="0.5" fill="#0d0405" stroke="#334155" stroke-width="0.35"/>
+          <rect class="hover-ring" x="140.6" y="34.1" width="24.3" height="15.8" rx="1.2" fill="none" stroke="transparent" stroke-width="0.5"/>
+          <text x="152.75" y="45.4" text-anchor="middle" font-size="10.2" font-weight="700" fill="#3a0d10" font-family="ui-monospace, 'Courier New', monospace" letter-spacing="0.8">888</text>
+          <text x="152.75" y="45.4" text-anchor="middle" font-size="10.2" font-weight="700" fill="#ff2e3b" font-family="ui-monospace, 'Courier New', monospace" letter-spacing="0.8">${seg.text}</text>
+          <text x="152.75" y="52.8" text-anchor="middle" font-size="2.1" font-weight="700" fill="#d8b154" font-family="monospace">${seg.sub}</text>
+        </g>
+      `;
+
+      // Lower 2×8 Step Grid + Performance Wing (Brutalist ENIG Gold downbeats + divider)
+      const topY = 56.8;
+      const row1Y = topY + 12.0;
+      const row2Y = topY + 32.5;
+      g += `<rect x="6.5" y="${topY}" width="121.0" height="44.5" rx="1.0" fill="#16191f" stroke="#2c333f" stroke-width="0.35"/>`;
+      // Quarter-bar gold divider ticks (between col 3 & 4)
+      const qDivX = 15.0 + 3.5 * 14.6;
+      g += `<line x1="${qDivX}" y1="${topY + 4.5}" x2="${qDivX}" y2="${topY + 41.5}" stroke="#d8b154" stroke-width="0.35" stroke-dasharray="1.4,1.4" stroke-opacity="0.55"/>`;
+
+      const pat = state.patterns[state.selectedVoice];
+      for (let i = 0; i < 16; i++) {
+        const row = Math.floor(i / 8);
+        const col = i % 8;
+        const sx = 15.0 + col * 14.6;
+        const sy = row === 0 ? row1Y : row2Y;
+        const val = pat[i];
+        const isHead = state.playing && state.playhead === i;
+        const led = isHead ? "amber" : (val === 2 ? "red" : (val === 1 ? "green" : "off"));
+        const isDownbeat = (col % 4 === 0);
+        // Gold halo bezel around LED
+        g += `<circle cx="${sx}" cy="${sy - 6.0}" r="2.25" fill="none" stroke="#d8b154" stroke-width="0.35" stroke-opacity="0.7"/>`;
+        g += drawButton(sx, sy, "", {
+          ledState: led,
+          ledOffsetY: -6.0,
+          capColor: isDownbeat ? "#3b2c1a" : "#272d38",
+          action: `step:${i}`
+        });
+        if (isDownbeat) {
+          g += `<rect x="${sx - 3.0}" y="${sy + 4.6}" width="6.0" height="3.0" rx="0.5" fill="#d8b154"/>`;
+          g += `<text x="${sx}" y="${sy + 6.9}" text-anchor="middle" font-size="2.2" font-weight="800" fill="#111317" font-family="monospace">${i + 1}</text>`;
+        } else {
+          g += `<text x="${sx}" y="${sy + 6.9}" text-anchor="middle" font-size="2.2" font-weight="700" fill="#e2e8f0" font-family="monospace">${i + 1}</text>`;
+        }
+      }
+
+      // 0.50 mm vertical ENIG Gold divider bar + Performance Wing corner brackets
+      g += `<line x1="129.5" y1="${topY}" x2="129.5" y2="${topY + 44.5}" stroke="#d8b154" stroke-width="0.55"/>`;
+      g += `<rect x="131.5" y="${topY}" width="35.0" height="44.5" rx="1.0" fill="#181c22" stroke="#d8b154" stroke-opacity="0.6" stroke-width="0.45"/>`;
+      g += `<text x="149.0" y="${topY + 3.6}" text-anchor="middle" font-size="2.2" font-weight="800" fill="#d8b154" font-family="'DIN Condensed', monospace">PERF WING</text>`;
+      const wing = [
+        { lbl: "PLAY", x: 141.0, y: row1Y, led: state.playing ? "green" : "off", action: "togglePlay" },
+        { lbl: "MUTE", x: 157.0, y: row1Y, led: state.cPerfMode === "MUTE" ? "red" : "off", action: "cMode:MUTE" },
+        { lbl: "ROLL", x: 141.0, y: row2Y, led: state.cPerfMode === "ROLL" ? "amber" : "off", action: "cMode:ROLL" },
+        { lbl: "ACC",  x: 157.0, y: row2Y, led: state.cPerfMode === "ACC" ? "red" : "off", action: "cMode:ACC" },
+      ];
+      wing.forEach(w => {
+        g += `<circle cx="${w.x}" cy="${w.y - 6.0}" r="2.25" fill="none" stroke="#d8b154" stroke-width="0.35" stroke-opacity="0.7"/>`;
+        g += drawButton(w.x, w.y, w.lbl, {
+          ledState: w.led,
+          ledOffsetY: -6.0,
+          active: state.cPerfMode === w.lbl,
+          capColor: "#2e3542",
+          action: w.action
+        });
+      });
+
+      // Bottom Row: MIDI IN (left) + K8-SEQ ENIG Gold Title Slab (center) + MIDI OUT (right)
+      g += drawJack(14.0, 110.5, "", { isOutput: false, isStereo: true });
+      if (mode === "11+1") {
+        // Relocated CV IN next to MIDI IN on bottom-left
+        g += `<text x="14.0" y="104.8" text-anchor="middle" font-size="2.1" font-weight="800" fill="#f4f5f7" font-family="'DIN Condensed', monospace">MIDI IN</text>`;
+        g += `<text x="14.0" y="116.8" text-anchor="middle" font-size="1.8" fill="#94a3b8" font-family="monospace">TRS-A</text>`;
+        g += drawJack(30.0, 110.5, "", { isOutput: false });
+        g += `<text x="30.0" y="104.8" text-anchor="middle" font-size="2.1" font-weight="800" fill="#f4f5f7" font-family="'DIN Condensed', monospace">CV IN</text>`;
+        g += `<text x="30.0" y="116.8" text-anchor="middle" font-size="1.8" fill="#d8b154" font-family="monospace">0–5V</text>`;
+      } else {
+        g += `<text x="20.6" y="109.6" font-size="2.5" font-weight="800" fill="#f4f5f7" font-family="'DIN Condensed', monospace">MIDI IN</text>`;
+        g += `<text x="20.6" y="112.6" font-size="1.9" fill="#94a3b8" font-family="monospace">TRS-A</text>`;
+      }
+
+      // Centered K8-SEQ chamfered ENIG Gold Title Slab + 4-voice pulse emblem
+      const slabX = W / 2;
+      g += `<polygon points="${slabX - 24},105.6 ${slabX + 24},105.6 ${slabX + 25.5},107.1 ${slabX + 25.5},112.3 ${slabX + 24},113.8 ${slabX - 24},113.8 ${slabX - 25.5},112.3 ${slabX - 25.5},107.1" fill="#d8b154"/>`;
+      g += `<text x="${slabX - 5.5}" y="111.5" text-anchor="middle" font-size="4.4" font-weight="900" fill="#111317" font-family="'DIN Condensed', 'Arial Narrow', monospace" letter-spacing="0.6">K8-SEQ</text>`;
+      // Minimal 4-voice step-pulse emblem inside right side of slab
+      [0, 1, 2, 3].forEach(idx => {
+        const ex = slabX + 9.5 + idx * 3.4;
+        const eh = [4.4, 2.8, 3.8, 2.0][idx];
+        g += `<rect x="${ex}" y="${112.0 - eh}" width="1.9" height="${eh}" fill="#111317"/>`;
+      });
+      g += `<text x="${slabX}" y="117.4" text-anchor="middle" font-size="1.9" font-weight="700" fill="#94a3b8" font-family="Menlo, monospace">DM // R1.0</text>`;
+
+      // Bottom-Right MIDI OUT (white inverted pill)
+      g += drawJack(158.7, 110.5, "", { isOutput: true, isStereo: true });
+      g += `<polygon points="136.6,106.8 152.0,106.8 152.8,107.6 152.8,109.8 152.0,110.6 136.6,110.6 135.8,109.8 135.8,107.6" fill="#f4f5f7"/>`;
+      g += `<text x="144.3" y="109.6" text-anchor="middle" font-size="2.3" font-weight="800" fill="#111317" font-family="'DIN Condensed', monospace">MIDI OUT</text>`;
+      g += `<text x="152.2" y="113.2" text-anchor="end" font-size="1.9" fill="#94a3b8" font-family="monospace">TRS-A</text>`;
+
+      if (state.showKeepout) {
+        g += `<text x="${W/2}" y="29.3" text-anchor="middle" font-size="2.05" fill="#38bdf8" font-family="monospace">${keepoutCaption}</text>`;
+      }
+
+      return svgFrame(g);
+    }
+
+    // =========================================================================
     // Rendering & Wiring
     // =========================================================================
-    const ORDER = ["C1-7SEG", "C1", "C2", "C", "A", "B"];
+    const ORDER = ["C1-7SEG-12A", "C1-7SEG-12B", "C1-7SEG-11+1", "C1-7SEG", "C1", "C2", "C", "A", "B"];
 
     function getVariantFromURL() {
       const p = new URLSearchParams(window.location.search).get("variant");
-      return ORDER.includes(p) ? p : "C1-7SEG";
+      return ORDER.includes(p) ? p : "C1-7SEG-12A";
     }
 
     function setVariant(v) {
@@ -1290,6 +1673,9 @@
         v.cons.map(c => `<li>${c}</li>`).join("");
 
       const svgWrap = document.getElementById("svgWrap");
+      if (state.variant === "C1-7SEG-12A") svgWrap.innerHTML = renderVariantC1_7Seg_12("12A");
+      if (state.variant === "C1-7SEG-12B") svgWrap.innerHTML = renderVariantC1_7Seg_12("12B");
+      if (state.variant === "C1-7SEG-11+1") svgWrap.innerHTML = renderVariantC1_7Seg_12("11+1");
       if (state.variant === "A") svgWrap.innerHTML = renderVariantA();
       if (state.variant === "B") svgWrap.innerHTML = renderVariantB();
       if (state.variant === "C") svgWrap.innerHTML = renderVariantC();
@@ -1375,6 +1761,11 @@
     document.getElementById("toggleKeepout").addEventListener("click", (e) => {
       state.showKeepout = !state.showKeepout;
       e.target.classList.toggle("active", state.showKeepout);
+      render();
+    });
+    document.getElementById("togglePlugs").addEventListener("click", (e) => {
+      state.showPlugs = !state.showPlugs;
+      e.target.classList.toggle("active", state.showPlugs);
       render();
     });
     document.getElementById("toggleScale").addEventListener("click", (e) => {
