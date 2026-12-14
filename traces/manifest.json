@@ -1,0 +1,1091 @@
+{
+  "project": "py32_drum_sequencer",
+  "excluded_sessions": [
+    {
+      "session_id": "antigravity:9ebdc51f-3964-42d7-beca-bb3002dc9b86",
+      "reason": "Excluded per user request (Install AgentsView And Antigravity MCP)"
+    }
+  ],
+  "summary": {
+    "total_sessions": 18,
+    "parent_sessions": 14,
+    "subagent_sessions": 4,
+    "total_visible_messages": 208,
+    "total_user_messages": 83,
+    "total_output_tokens": 781239
+  },
+  "sessions": [
+    {
+      "slug": "01-install-project-hardware-and-workflow-skills",
+      "session_id": "antigravity:b01a2cb6-fec0-4e69-8770-6a999b18373f",
+      "display_name": "Install Project Hardware and Workflow Skills",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T02:44:47.906433Z",
+      "ended_at": "2026-12-14T03:28:33Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 18,
+      "user_message_count": 9,
+      "stored_message_count": 58,
+      "total_output_tokens": 10668,
+      "peak_context_tokens": 70109,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 30,
+            "observed": 30,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 2,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 9,
+            "observed": 9,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 3,
+            "observed": 3,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/01-install-project-hardware-and-workflow-skills.jsonl",
+      "transcript_file": "transcripts/01-install-project-hardware-and-workflow-skills.md"
+    },
+    {
+      "slug": "02-setup-matt-pocock-skills",
+      "session_id": "antigravity:cb69deb2-58fc-4aa7-8927-abe03fa70bf4",
+      "display_name": "Setup Matt Pocock Skills",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T02:53:34.969115Z",
+      "ended_at": "2026-12-14T03:28:42Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 10,
+      "user_message_count": 4,
+      "stored_message_count": 20,
+      "total_output_tokens": 8777,
+      "peak_context_tokens": 47796,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 11,
+            "observed": 11,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 4,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 3,
+            "observed": 3,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 4,
+            "observed": 4,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/02-setup-matt-pocock-skills.jsonl",
+      "transcript_file": "transcripts/02-setup-matt-pocock-skills.md"
+    },
+    {
+      "slug": "03-eurorack-drum-sequencer-design",
+      "session_id": "antigravity:b414d56d-e53e-4d02-b8af-641394b5195e",
+      "display_name": "Eurorack Drum Sequencer Design",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T03:33:13.945642Z",
+      "ended_at": "2026-12-14T04:08:28Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 15,
+      "user_message_count": 6,
+      "stored_message_count": 32,
+      "total_output_tokens": 21879,
+      "peak_context_tokens": 67146,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 1236744,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 9,
+            "observed": 9,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 6,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 4,
+            "observed": 4,
+            "errored": 0,
+            "timed": 3,
+            "duration_ms": 1236744
+          },
+          {
+            "category": "Tool",
+            "calls": 6,
+            "observed": 6,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/03-eurorack-drum-sequencer-design.jsonl",
+      "transcript_file": "transcripts/03-eurorack-drum-sequencer-design.md"
+    },
+    {
+      "slug": "03a-subagent-konstruct-8-drum-voice-researcher",
+      "session_id": "antigravity:db795dfe-9630-43ed-92e9-788c94e7c3d6",
+      "display_name": "03a-subagent-konstruct-8-drum-voice-researcher",
+      "is_subagent": true,
+      "parent_session_id": "antigravity:b414d56d-e53e-4d02-b8af-641394b5195e",
+      "parent_slug": "03-eurorack-drum-sequencer-design",
+      "started_at": "2026-12-14T03:44:20.611021Z",
+      "ended_at": "2026-12-14T04:03:17.697771Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 2,
+      "user_message_count": 0,
+      "stored_message_count": 30,
+      "total_output_tokens": 27929,
+      "peak_context_tokens": 225310,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 23,
+            "observed": 23,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 17,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/03a-subagent-konstruct-8-drum-voice-researcher.jsonl",
+      "transcript_file": "transcripts/03a-subagent-konstruct-8-drum-voice-researcher.md"
+    },
+    {
+      "slug": "03b-subagent-py32-mcu-usb-c-researcher",
+      "session_id": "antigravity:486cf891-1aa3-4226-941a-5ac5803d438a",
+      "display_name": "03b-subagent-py32-mcu-usb-c-researcher",
+      "is_subagent": true,
+      "parent_session_id": "antigravity:b414d56d-e53e-4d02-b8af-641394b5195e",
+      "parent_slug": "03-eurorack-drum-sequencer-design",
+      "started_at": "2026-12-14T03:44:20.725804Z",
+      "ended_at": "2026-12-14T04:04:57.355335Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 1,
+      "user_message_count": 0,
+      "stored_message_count": 29,
+      "total_output_tokens": 27898,
+      "peak_context_tokens": 241831,
+      "health_grade": "A",
+      "health_score": 97,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 26,
+            "observed": 26,
+            "errored": 1,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 8,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 28,
+            "observed": 28,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/03b-subagent-py32-mcu-usb-c-researcher.jsonl",
+      "transcript_file": "transcripts/03b-subagent-py32-mcu-usb-c-researcher.md"
+    },
+    {
+      "slug": "03c-subagent-tayda-tht-parts-researcher",
+      "session_id": "antigravity:61a05ef0-3bc4-4c74-8c1a-9e3c3326c236",
+      "display_name": "03c-subagent-tayda-tht-parts-researcher",
+      "is_subagent": true,
+      "parent_session_id": "antigravity:b414d56d-e53e-4d02-b8af-641394b5195e",
+      "parent_slug": "03-eurorack-drum-sequencer-design",
+      "started_at": "2026-12-14T03:44:20.849947Z",
+      "ended_at": "2026-12-14T03:49:45.860781Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 1,
+      "user_message_count": 0,
+      "stored_message_count": 19,
+      "total_output_tokens": 17808,
+      "peak_context_tokens": 87468,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 12,
+            "observed": 12,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 2,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 26,
+            "observed": 26,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/03c-subagent-tayda-tht-parts-researcher.jsonl",
+      "transcript_file": "transcripts/03c-subagent-tayda-tht-parts-researcher.md"
+    },
+    {
+      "slug": "04-34-hp-panel-ux-prototype",
+      "session_id": "antigravity:5c4704c0-a6d4-4ea4-a51d-db10ef44632d",
+      "display_name": "34 HP Panel UX Prototype",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T04:08:32.79978Z",
+      "ended_at": "2026-12-14T05:06:36Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 16,
+      "user_message_count": 8,
+      "stored_message_count": 42,
+      "total_output_tokens": 50527,
+      "peak_context_tokens": 103208,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 20,
+            "observed": 20,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Edit",
+            "calls": 2,
+            "observed": 2,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 6,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/04-34-hp-panel-ux-prototype.jsonl",
+      "transcript_file": "transcripts/04-34-hp-panel-ux-prototype.md"
+    },
+    {
+      "slug": "05-wayfinder-midi-and-analog-sync-io",
+      "session_id": "antigravity:d23532a6-5873-4f1e-b28c-5ea84bff48d1",
+      "display_name": "Wayfinder: MIDI & Analog Sync I/O",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T05:06:38.510709Z",
+      "ended_at": "2026-12-14T05:24:46Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 8,
+      "user_message_count": 4,
+      "stored_message_count": 24,
+      "total_output_tokens": 17102,
+      "peak_context_tokens": 68395,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 22,
+            "observed": 22,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 7,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 4,
+            "observed": 4,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/05-wayfinder-midi-and-analog-sync-io.jsonl",
+      "transcript_file": "transcripts/05-wayfinder-midi-and-analog-sync-io.md"
+    },
+    {
+      "slug": "06-trigger-accent-and-midi-electrical-interfaces",
+      "session_id": "antigravity:2caec3f5-ca50-484a-b706-b1675ce53150",
+      "display_name": "Trigger, Accent, and MIDI Electrical Interfaces",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T05:21:53.040956Z",
+      "ended_at": "2026-12-14T05:41:30Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 22,
+      "user_message_count": 11,
+      "stored_message_count": 49,
+      "total_output_tokens": 32719,
+      "peak_context_tokens": 104534,
+      "health_grade": "A",
+      "health_score": 94,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 27,
+            "observed": 27,
+            "errored": 2,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 8,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 2,
+            "observed": 2,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/06-trigger-accent-and-midi-electrical-interfaces.jsonl",
+      "transcript_file": "transcripts/06-trigger-accent-and-midi-electrical-interfaces.md"
+    },
+    {
+      "slug": "07-select-py32f040-mcu-and-io-expansion",
+      "session_id": "antigravity:752d3df6-6d0c-4e03-acba-d2ff642ec04d",
+      "display_name": "Select PY32F040 MCU and I/O Expansion",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T05:41:33.509204Z",
+      "ended_at": "2026-12-14T06:00:09Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 6,
+      "user_message_count": 3,
+      "stored_message_count": 28,
+      "total_output_tokens": 24830,
+      "peak_context_tokens": 100165,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 19,
+            "observed": 19,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 9,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 13,
+            "observed": 13,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/07-select-py32f040-mcu-and-io-expansion.jsonl",
+      "transcript_file": "transcripts/07-select-py32f040-mcu-and-io-expansion.md"
+    },
+    {
+      "slug": "08-wayfinder-front-panel-aesthetic-and-finish",
+      "session_id": "antigravity:be19d97b-f83b-4448-85b7-f3836f29f33b",
+      "display_name": "Wayfinder: Front Panel Aesthetic & Finish",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T05:57:37.50336Z",
+      "ended_at": "2026-12-14T06:18:38Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 8,
+      "user_message_count": 4,
+      "stored_message_count": 27,
+      "total_output_tokens": 13942,
+      "peak_context_tokens": 73553,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 22,
+            "observed": 22,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 8,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/08-wayfinder-front-panel-aesthetic-and-finish.jsonl",
+      "transcript_file": "transcripts/08-wayfinder-front-panel-aesthetic-and-finish.md"
+    },
+    {
+      "slug": "09-wayfinder-12-jack-34hp-panel-prototype",
+      "session_id": "antigravity:2591632b-945b-4811-a61a-a3dd517f98f8",
+      "display_name": "Wayfinder 12-Jack 34HP Panel Prototype",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T06:19:51.719076Z",
+      "ended_at": "2026-12-14T07:48:53Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 8,
+      "user_message_count": 4,
+      "stored_message_count": 34,
+      "total_output_tokens": 27273,
+      "peak_context_tokens": 116885,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 22,
+            "observed": 22,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Edit",
+            "calls": 2,
+            "observed": 2,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 9,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/09-wayfinder-12-jack-34hp-panel-prototype.jsonl",
+      "transcript_file": "transcripts/09-wayfinder-12-jack-34hp-panel-prototype.md"
+    },
+    {
+      "slug": "10-34-hp-pcb-mechanical-architecture",
+      "session_id": "antigravity:47f87031-45a8-4501-8daf-e92cb4716910",
+      "display_name": "34 HP PCB Mechanical Architecture",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T06:51:08.2304Z",
+      "ended_at": "2026-12-14T07:11:50Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 8,
+      "user_message_count": 4,
+      "stored_message_count": 27,
+      "total_output_tokens": 19731,
+      "peak_context_tokens": 83278,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 17,
+            "observed": 17,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 8,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 2,
+            "observed": 2,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/10-34-hp-pcb-mechanical-architecture.jsonl",
+      "transcript_file": "transcripts/10-34-hp-pcb-mechanical-architecture.md"
+    },
+    {
+      "slug": "11-eurorack-power-supply-and-rail-budget",
+      "session_id": "antigravity:a74f4054-bf5e-469e-ba94-01250741e40b",
+      "display_name": "Eurorack Power Supply & Rail Budget",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T07:12:06.072592Z",
+      "ended_at": "2026-12-14T07:48:58Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 6,
+      "user_message_count": 3,
+      "stored_message_count": 28,
+      "total_output_tokens": 22776,
+      "peak_context_tokens": 91704,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 34,
+            "observed": 34,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 8,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/11-eurorack-power-supply-and-rail-budget.jsonl",
+      "transcript_file": "transcripts/11-eurorack-power-supply-and-rail-budget.md"
+    },
+    {
+      "slug": "12-py32f040-firmware-and-timing-architecture",
+      "session_id": "antigravity:c5c52ba7-eaf5-4d72-a7e7-907164706988",
+      "display_name": "PY32F040 Firmware & Timing Architecture",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T07:49:09.747073Z",
+      "ended_at": "2026-12-14T08:08:16Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 8,
+      "user_message_count": 4,
+      "stored_message_count": 29,
+      "total_output_tokens": 22512,
+      "peak_context_tokens": 91249,
+      "health_grade": "A",
+      "health_score": 100,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 21,
+            "observed": 21,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 7,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 2,
+            "observed": 2,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 3,
+            "observed": 3,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/12-py32f040-firmware-and-timing-architecture.jsonl",
+      "transcript_file": "transcripts/12-py32f040-firmware-and-timing-architecture.md"
+    },
+    {
+      "slug": "13-lock-k8-seq-bom-footprints-and-panel-drills",
+      "session_id": "antigravity:447ecdc4-b6b2-4696-94d3-178a100f4425",
+      "display_name": "Lock K8-SEQ BOM, Footprints, and Panel Drills",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T08:08:23.337559Z",
+      "ended_at": "2026-12-14T10:52:41Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 15,
+      "user_message_count": 7,
+      "stored_message_count": 96,
+      "total_output_tokens": 126564,
+      "peak_context_tokens": 291390,
+      "health_grade": "B",
+      "health_score": 87,
+      "tool_summary": {
+        "duration_ms": 2907126,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 64,
+            "observed": 64,
+            "errored": 3,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Edit",
+            "calls": 13,
+            "observed": 13,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 22,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 1,
+            "duration_ms": 2907126
+          },
+          {
+            "category": "Tool",
+            "calls": 22,
+            "observed": 22,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 10,
+            "observed": 10,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/13-lock-k8-seq-bom-footprints-and-panel-drills.jsonl",
+      "transcript_file": "transcripts/13-lock-k8-seq-bom-footprints-and-panel-drills.md"
+    },
+    {
+      "slug": "13a-subagent-bom-footprints-helper",
+      "session_id": "antigravity:bdc03716-e4c3-4b50-81f9-06c6fcf9afa5",
+      "display_name": "13a-subagent-bom-footprints-helper",
+      "is_subagent": true,
+      "parent_session_id": "antigravity:447ecdc4-b6b2-4696-94d3-178a100f4425",
+      "parent_slug": "13-lock-k8-seq-bom-footprints-and-panel-drills",
+      "started_at": "2026-12-14T08:09:43.281488Z",
+      "ended_at": "2026-12-14T08:58:10.407529Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 1,
+      "user_message_count": 0,
+      "stored_message_count": 29,
+      "total_output_tokens": 47350,
+      "peak_context_tokens": 188291,
+      "health_grade": "A",
+      "health_score": 97,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 21,
+            "observed": 21,
+            "errored": 1,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 10,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 4,
+            "observed": 4,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 22,
+            "observed": 22,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 1,
+            "observed": 1,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/13a-subagent-bom-footprints-helper.jsonl",
+      "transcript_file": "transcripts/13a-subagent-bom-footprints-helper.md"
+    },
+    {
+      "slug": "14-k8-seq-pcb-layout-and-routing",
+      "session_id": "antigravity:603398f3-ea19-40d2-8253-fd13ad163e47",
+      "display_name": "K8-SEQ PCB Layout and Routing",
+      "is_subagent": false,
+      "parent_session_id": null,
+      "parent_slug": null,
+      "started_at": "2026-12-14T10:50:38.648081Z",
+      "ended_at": "2026-12-14T19:21:55Z",
+      "models": [
+        "gemini-4-neon"
+      ],
+      "visible_message_count": 55,
+      "user_message_count": 12,
+      "stored_message_count": 221,
+      "total_output_tokens": 260954,
+      "peak_context_tokens": 508982,
+      "health_grade": "B",
+      "health_score": 79,
+      "tool_summary": {
+        "duration_ms": 0,
+        "categories": [
+          {
+            "category": "Bash",
+            "calls": 110,
+            "observed": 110,
+            "errored": 7,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Edit",
+            "calls": 38,
+            "observed": 38,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Read",
+            "calls": 34,
+            "observed": 0,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Task",
+            "calls": 21,
+            "observed": 21,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Tool",
+            "calls": 48,
+            "observed": 48,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          },
+          {
+            "category": "Write",
+            "calls": 2,
+            "observed": 2,
+            "errored": 0,
+            "timed": 0,
+            "duration_ms": 0
+          }
+        ],
+        "skills": []
+      },
+      "raw_file": "raw/14-k8-seq-pcb-layout-and-routing.jsonl",
+      "transcript_file": "transcripts/14-k8-seq-pcb-layout-and-routing.md"
+    }
+  ]
+}
