@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROTOTYPE — 34 HP Live Techno Drum Sequencer Panel UX</title>
+  <!--
+    THROWAWAY UI PROTOTYPE (Issue #5: Explore playable live techno drum sequencer UX and 34 HP SVG panel mockups)
+    Plan: Three structurally different 34 HP (172.72 mm × 128.5 mm) Eurorack panel concepts,
+    switchable via ?variant=A|B|C with a floating bottom bar and keyboard arrows.
+    All mechanical dimensions use verified Tayda Electronics THT parts from docs/research/tayda-tht-controls.md.
+  -->
+  <style>
+    :root {
+      --bg: #0e1013;
+      --surface: #171a20;
+      --surface-2: #1f242c;
+      --border: #2c333f;
+      --text: #e6ebf2;
+      --muted: #8f9bb0;
+      --accent: #f59e0b;
+      --green: #22c55e;
+      --red: #ef4444;
+      --amber: #f59e0b;
+      --cyan: #38bdf8;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 24px 96px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.45;
+    }
+
+    .prototype-banner {
+      max-width: 1220px;
+      margin: 0 auto 18px;
+      padding: 10px 16px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .prototype-banner strong { color: var(--accent); letter-spacing: 0.04em; }
+
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn:hover { background: #29303b; border-color: #465163; }
+    .btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--cyan);
+      color: #bae6fd;
+    }
+
+    .layout {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 980px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+
+    .stage {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .stage-header {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .stage-header h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .stage-header .dims {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .svg-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      padding: 12px 0;
+      overflow-x: auto;
+    }
+    .svg-wrap svg {
+      width: 100%;
+      max-width: 720px;
+      height: auto;
+      filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.65));
+      user-select: none;
+    }
+
+    .interactive-hint {
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .state-strip {
+      width: 100%;
+      background: #101318;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: #cbd5e1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: space-between;
+    }
+    .state-strip span b { color: var(--accent); font-weight: 600; }
+
+    .info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+    }
+    .card p { margin: 0 0 8px; font-size: 13.5px; }
+    .card ul { margin: 0; padding-left: 18px; font-size: 13px; }
+    .card li { margin-bottom: 5px; }
+
+    .inv-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    .inv-table th, .inv-table td {
+      text-align: left;
+      padding: 5px 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .inv-table th { color: var(--muted); font-weight: 600; }
+    .inv-table td.num {
+      text-align: right;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .pros-cons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .pros h3 { color: var(--green); margin: 0 0 6px; font-size: 12px; text-transform: uppercase; }
+    .cons h3 { color: var(--red); margin: 0 0 6px; font-size: 12px; text-transform: uppercase; }
+    .pros ul, .cons ul { padding-left: 16px; font-size: 12.5px; }
+
+    /* Floating Prototype Switcher (per prototype/UI.md) */
+    .switcher {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0b0d11;
+      border: 1px solid rgba(245, 158, 11, 0.65);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75);
+      border-radius: 999px;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 1000;
+    }
+    .switcher button {
+      background: #1f242c;
+      color: #fff;
+      border: 1px solid #394252;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .switcher button:hover { background: #333c4b; border-color: var(--accent); }
+    .switcher .label {
+      min-width: 260px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #f8fafc;
+      padding: 0 6px;
+    }
+    .switcher .label small {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    /* SVG clickable affordances */
+    .clickable { cursor: pointer; }
+    .clickable:hover .hover-ring { stroke: #38bdf8; stroke-opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="prototype-banner">
+    <div>
+      <strong>PROTOTYPE (THROWAWAY)</strong> — Issue #5: 34 HP Live Techno Drum Sequencer UX &amp; Panel Layout Concepts
+    </div>
+    <div class="toolbar">
+      <button id="toggleKeepout" class="btn" type="button">Show Tayda PCB Keepouts &amp; Pitches</button>
+      <button id="toggleScale" class="btn" type="button">Scale: Fit</button>
+      <button id="togglePlay" class="btn" type="button">▶ Preview Playhead</button>
+    </div>
+  </div>
+
+  <div class="layout">
+    <div class="stage">
+      <div class="stage-header">
+        <h1 id="variantTitle">Loading...</h1>
+        <span class="dims">34 HP × 3U · 172.72 mm × 128.50 mm · 10.0 mm PCB Datum</span>
+      </div>
+      <div class="svg-wrap" id="svgWrap"></div>
+      <div class="interactive-hint" id="interactiveHint"></div>
+      <div class="state-strip" id="stateStrip"></div>
+    </div>
+
+    <div class="info-panel">
+      <div class="card">
+        <h2>Play Style &amp; Live Performance Workflow</h2>
+        <p id="variantSummary"></p>
+        <ul id="variantWorkflow"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Control &amp; Indicator Inventory (Tayda THT)</h2>
+        <table class="inv-table">
+          <thead>
+            <tr><th>Component</th><th>Tayda SKU / Spec</th><th style="text-align:right">Qty</th></tr>
+          </thead>
+          <tbody id="inventoryBody"></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Ergonomics &amp; Trade-Offs</h2>
+        <div class="pros-cons">
+          <div class="pros">
+            <h3>Strengths</h3>
+            <ul id="prosList"></ul>
+          </div>
+          <div class="cons">
+            <h3>Trade-Offs</h3>
+            <ul id="consList"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="switcher" role="region" aria-label="Prototype Variant Switcher">
+    <button id="prevBtn" type="button" title="Previous variant (Left Arrow)">←</button>
+    <div class="label" id="switcherLabel">A</div>
+    <button id="nextBtn" type="button" title="Next variant (Right Arrow)">→</button>
+  </div>
+
+  <script>
+    // =========================================================================
+    // Shared Panel Geometry (mm) — 1 SVG unit = 1 mm
+    // =========================================================================
+    const W = 172.72;
+    const H = 128.5;
+    const VOICES = ["KICK", "SNARE", "FM", "HAT"];
+    const VOICE_SHORT = ["BD", "SD", "FM", "HH"];
+    const VOICE_COLORS = ["#f59e0b", "#38bdf8", "#a78bfa", "#34d399"];
+
+    // In-memory prototype state (no persistence)
+    const state = {
+      variant: "C1-7SEG",
+      showKeepout: false,
+      trueScale: false,
+      playing: false,
+      playhead: 0,
+      selectedVoice: 0,
+      // 0 = off, 1 = trigger (green), 2 = accent (red)
+      patterns: [
+        [2,0,0,0, 1,0,0,0, 2,0,0,0, 1,0,1,0], // Kick: 4-on-the-floor + pickup
+        [0,0,0,0, 2,0,0,0, 0,0,0,0, 2,0,0,1], // Snare: 2 & 4 + ghost
+        [0,0,1,0, 0,1,0,0, 0,0,2,0, 0,1,0,1], // FM: hypnotic offbeat
+        [1,0,2,0, 1,0,2,0, 1,0,2,1, 1,0,2,0], // Hat: classic offbeat accent
+      ],
+      mutes: [false, false, false, false],
+      // Variant B toggle states: 0=MUTE, 1=RUN, 2=ROLL
+      bModes: [1, 1, 1, 1],
+      // Variant C performance hold/mode
+      cPerfMode: "EDIT",
+      // 7-segment preview readout cycle
+      segPreviewIdx: 0,
+    };
+    const SEG_PREVIEWS = [
+      { text: "134", sub: "BPM" },
+      { text: "P01", sub: "PATTERN" },
+      { text: "L12", sub: "LEN (POLY)" },
+      { text: "S54", sub: "SWING %" },
+      { text: "r03", sub: "RATCHET" },
+    ];
+
+    // =========================================================================
+    // Variant Metadata
+    // =========================================================================
+    const VARIANTS = {
+      A: {
+        key: "A",
+        name: "TR-909 / Acid Performance Desk",
+        shortLabel: "A (TR-909 Single 16-Step + OLED)",
+        summary: "Classic Detroit/Berlin 16-step x0x bar with dedicated hardware toggle mutes per voice, 4 macro knobs, and a compact 0.96\" OLED for exact BPM, pattern, and step length.",
+        workflow: [
+          "Tap BD/SD/FM/HH select keys to view & edit a voice's 16-step bar; tap steps to cycle Off → Trig (Green) → Accent (Red).",
+          "Flick the 4 sub-mini hardware toggles (top-center) for instant zero-look club mutes.",
+          "Hold ROLL/FILL + tap a voice key for instant 1/16 or 1/32 ratcheting buildups.",
+          "Twist TEMPO, SWING, ACCENT LVL, and PROB/FILL knobs live with visual feedback on the 0.96\" OLED."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 step + 8 ctrl)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 status)", 24],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, ACC, PROB)", 4],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (4× dedicated voice MUTE)", 4],
+          ["0.96\" I2C OLED Display", "SSD1306 128×64 (BPM / Pattern / Len)", 1],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (8× T/A + 3× Sync)", 11],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (MIDI IN / OUT)", 2],
+        ],
+        pros: [
+          "Instant 909/808 muscle memory — all 16 steps read left-to-right in one glance.",
+          "Dedicated hardware toggle switches give unmistakable tactile mute state in the dark.",
+          "OLED eliminates cryptic blink-code menus for BPM, swing %, and polymetric length."
+        ],
+        cons: [
+          "9.8 mm horizontal step pitch is tight with 7.4 mm caps (2.4 mm edge gap) — requires deliberate finger placement.",
+          "Only one voice's 16-step pattern is shown on the step LEDs at a time.",
+          "OLED adds display cutout, I2C bus, and slight power/noise consideration."
+        ],
+        hint: "Interactive: Click any step button (1–16) to cycle Off → Trig (Green) → Accent (Red). Click BD/SD/FM/HH to switch voice, or flip the 4 MUTE toggles."
+      },
+      B: {
+        key: "B",
+        name: "4-Lane Euclidean & Polymetric Jam Matrix",
+        shortLabel: "B (4-Lane Knob-Per-Voice, LED-Only)",
+        summary: "Hypnotic/minimal/industrial live techno instrument with 4 identical vertical voice channels, one-knob-per-function rhythm sculpting, 3-way MUTE/RUN/ROLL toggles, and zero OLED.",
+        workflow: [
+          "Sculpt all 4 voices simultaneously with two hands: DENSITY (Euclidean hits/fills) and ROTATE/ACC (phase offset & accent density) per channel.",
+          "Flick each voice's 3-way sub-mini toggle: Down = MUTE, Center = RUN, Up = LATCHED ROLL/FILL.",
+          "Tap each channel's large PUNCH-IN button to fire manual triggers or hold + turn knob to set polymetric step length (1–16).",
+          "Use the Master CHAOS/FILL knob for one-hand transition buildups before dropping the kick back in."
+        ],
+        inventory: [
+          ["9 mm Vertical Potentiometer", "A-5589 (8× voice + SWING + CHAOS)", 10],
+          ["11 mm Push-Encoder", "A-6331 (TEMPO / BANK / LENGTH)", 1],
+          ["Sub-Mini Toggle (ON-OFF-ON)", "A-5290 (4× MUTE / RUN / ROLL)", 4],
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596 (4× Punch + 4× Master)", 8],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (4×4 step/bar + 4× trig/acc + 4× sync)", 24],
+          ["Display", "None — 100% LED-only instrument", 0],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (8× T/A + 3× Sync)", 11],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (MIDI IN / OUT)", 2],
+        ],
+        pros: [
+          "True knob-per-function live playability — zero voice-switching required.",
+          "Generous 20–32 mm spacing everywhere; unbeatable ergonomics in a dark live set.",
+          "Each voice's TRIG & ACC jacks sit directly underneath its own channel strip."
+        ],
+        cons: [
+          "Cannot visually see or directly toggle arbitrary individual steps in a 16-step grid.",
+          "10 pots require an analog multiplexer (e.g. CD74HC4067) on the PY32 ADC.",
+          "Alpha EC11 encoder (6.5 mm body) needs leg-lift/riser to match 10.0 mm datum."
+        ],
+        hint: "Interactive: Click each voice's 3-way MUTE/RUN/ROLL toggle or PUNCH button to test the channel-strip workflow."
+      },
+      C: {
+        key: "C",
+        name: "Dual-Row 2×8 Live Grid + Performance Wing",
+        shortLabel: "C (2×8 Spacious Grid + Perf Wing)",
+        summary: "Ergonomic hybrid of programmed 16-step sequencing and finger-drumming live performance: splits 16 steps into a roomy 2×8 matrix (14.5 mm pitch!) with a dedicated right-hand performance wing and LED-bar feedback (no OLED).",
+        workflow: [
+          "Program 16 steps comfortably on a spacious 2×8 grid (steps 1–8 top, 9–16 bottom) with 7.1 mm finger gaps between 7.4 mm caps.",
+          "Right hand lives on the 4-key Performance Wing: hold MUTE + tap voices, hold ROLL + tap voices for live ratchets, or hold ACCENT to paint accents.",
+          "Turn the Push-Encoder to adjust Pattern, Voice Length (polymeter), or Ratchet division — the 16 step LEDs temporarily act as a crisp bar-graph meter (no OLED needed).",
+          "Keep TEMPO, SWING, and PROB/FILL on dedicated 9 mm pots for immediate hands-on feel."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 grid + 4 voice + 4 wing)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 wing)", 24],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, PROB/FILL)", 3],
+          ["11 mm Push-Encoder", "A-6331 (PATTERN / LEN / RATCHET)", 1],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (PERF / EDIT lock switch)", 1],
+          ["Display", "None — 16-step LEDs double as value bar", 0],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (8× T/A + 3× Sync)", 11],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (MIDI IN / OUT)", 2],
+        ],
+        pros: [
+          "14.5 mm step-button pitch gives real live finger-drumming room with standard Tayda 7.4 mm caps.",
+          "Clear left-hand (grid/voices) + right-hand (PLAY/MUTE/ROLL/ACCENT) performance ergonomics.",
+          "Full 16-step programmability + polymetric lengths without needing an OLED cutout."
+        ],
+        cons: [
+          "Splitting 16 steps into 2 rows of 8 is less traditional than a single 16-step bar.",
+          "Requires combo presses (e.g. MUTE + voice) instead of dedicated per-voice mute toggles.",
+          "Alpha EC11 encoder (6.5 mm body) needs leg-lift/riser to match 10.0 mm datum."
+        ],
+        hint: "Interactive: Click any step in the 2×8 grid to cycle Off → Trig → Accent, click BD/SD/FM/HH to select voice, or click PLAY/MUTE/ROLL/ACCENT on the right wing."
+      },
+      C1: {
+        key: "C1",
+        name: "2×8 Live Grid · Top Eurorack Bay + Split Bottom MIDI",
+        shortLabel: "C1 (Top Jack Row + Split Bottom MIDI)",
+        summary: "Refined Variant C for the bottom-left slot of the DIY EDU Drum Synth case: all 11 Eurorack jacks run across the top (cables route cleanly up/right to the drum voices), controls sit in the ergonomic middle/lower zone, and TRS-A MIDI In/Out split to bottom-left and bottom-right.",
+        workflow: [
+          "Patch all 8 Trigger/Accent + 3 Sync cables straight up/right from the top 11-jack bay (14.5 mm pitch!) — zero cables ever cross the knobs or step grid.",
+          "MIDI IN exits bottom-left and MIDI OUT exits bottom-right to external gear, leaving the center bottom edge completely open for your wrists.",
+          "Program 16 steps on the spacious 2×8 grid (14.6 mm pitch); right hand operates PLAY / MUTE / ROLL / ACC on the Performance Wing.",
+          "Push-Encoder adjusts Pattern / Step Length (polymeter) / Ratchet using the 16 step LEDs as a bar meter (LED-only)."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 grid + 4 voice + 4 wing)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 wing)", 24],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, PROB/FILL)", 3],
+          ["11 mm Push-Encoder", "A-6331 (PATTERN / LEN / RATCHET)", 1],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (PERF / EDIT lock switch)", 1],
+          ["Display", "None — 16-step LEDs double as value bar", 0],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (Top row: 8× T/A + 3× Sync)", 11],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (Bottom-L IN, Bottom-R OUT)", 2],
+        ],
+        pros: [
+          "14.5 mm pitch across the top 11 Eurorack jacks — super comfortable to repatch live.",
+          "Zero cables drape over the controls; wrists rest cleanly at the bottom edge.",
+          "Clean horizontal visual hierarchy: Patch Bay (top) → Voices/Knobs → 2×8 Grid + Perf Wing → MIDI (bottom corners)."
+        ],
+        cons: [
+          "MIDI IN and OUT on opposite corners means two separate cable exits if chaining both.",
+          "Alpha EC11 encoder (6.5 mm body) needs leg-lift/riser to match 10.0 mm datum.",
+          "Voice mutes use MUTE + voice combo (unless swapped for dedicated toggles)."
+        ],
+        hint: "Interactive: Click steps in the 2×8 grid, switch voices (BD/SD/FM/HH), or toggle PLAY / MUTE / ROLL / ACC."
+      },
+      "C1-7SEG": {
+        key: "C1-7SEG",
+        name: "2×8 Live Grid · Top Bay + Split MIDI + 3-Digit 7-Seg",
+        shortLabel: "C1-7SEG (C1 + 3-Digit 0.36\" 7-Segment LED)",
+        summary: "Variant C1 enhanced with a classic red/amber 3-digit 0.36\" 7-segment LED display (22.5 × 14.0 mm) right next to the PARAM encoder — unobstructed while playing, instant TR-909/Drumatix readability for BPM (134), Pattern (P01), Track Length (L12), Swing (S54), and Ratchet (r03).",
+        workflow: [
+          "Always shows live BPM (e.g. 134) at rest; temporarily shows exact parameter values (P01, L12, S54, r03) whenever you turn TEMPO, SWING, PROB, or PARAM.",
+          "Positioned at upper-right (above the Performance Wing, beside PARAM) so your hands never block the display while finger-drumming the 2×8 grid.",
+          "All 11 Eurorack jacks remain on the spacious 14.5 mm top row; MIDI IN (bottom-left) and MIDI OUT (bottom-right) stay clear of the controls.",
+          "Can be driven via a single cheap 74HC595 / TM1637 / MAX7219 driver or multiplexed on PY32 with zero OLED I2C noise or fragile glass."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 grid + 4 voice + 4 wing)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 wing)", 24],
+          ["3-Digit 0.36\" 7-Seg LED", "Common-Cathode Red/Amber (22.5 × 14.0 mm, Tayda)", 1],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, PROB/FILL)", 3],
+          ["11 mm Push-Encoder", "A-6331 (PATTERN / LEN / RATCHET)", 1],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (PERF / EDIT lock switch)", 1],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (Top row: 8× T/A + 3× Sync)", 11],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (Bottom-L IN, Bottom-R OUT)", 2],
+        ],
+        pros: [
+          "Unmistakable live BPM & pattern readout in a dark club — zero blink-code decoding.",
+          "Classic techno aesthetic (TR-909 / x0xb0x / Acidlab) and rugged solid-state LED (no OLED burn-in or RF noise).",
+          "Positioned upper-right next to PARAM — never obscured by playing hands."
+        ],
+        cons: [
+          "Requires a rectangular 22.8 × 14.3 mm routed cutout (or tinted acrylic window) in the FR4 panel.",
+          "Slightly tighter top-middle row: voice buttons at 11.5 mm pitch and pots at 17.5 mm pitch (still comfortable with 12.7 mm Davies knobs).",
+          "7-segment body (~7.0 mm high) needs a 3 mm header/riser to sit flush with the 10.0 mm datum."
+        ],
+        hint: "Interactive: Click steps in the 2×8 grid, switch voices (BD/SD/FM/HH), or click the 7-segment display to cycle preview readouts (134 BPM → P01 → L12 → S54)."
+      },
+      C2: {
+        key: "C2",
+        name: "2×8 Live Grid · Top-Right Patch Block + Bottom-Left MIDI",
+        shortLabel: "C2 (Top-Right Jack Block + Bottom-Left MIDI)",
+        summary: "Refined Variant C clustering all 11 Eurorack jacks in a tight 2-row block at the top-right (physically closest to the Konstruct-8 drum voices above and to the right), knobs/voices at top-left, and both TRS-A MIDI jacks paired at bottom-left.",
+        workflow: [
+          "Shortest possible patch cables: all 8 Voice TRIG/ACC + 3 Sync jacks sit in the top-right quadrant, right next to the drum voices.",
+          "Both TRS-A MIDI IN and OUT pair cleanly at the bottom-left edge to exit the left side of the case together.",
+          "Top-left places TEMPO / SWING / PROB / PARAM knobs and BD/SD/FM/HH voice keys directly above the 2×8 step matrix.",
+          "Right hand stays on the 4-key Performance Wing (PLAY / MUTE / ROLL / ACC) with zero cable interference."
+        ],
+        inventory: [
+          ["6×6 mm Tact + 7.4 mm Cap", "A-5146 + A-7596/A-7600 (16 grid + 4 voice + 4 wing)", 24],
+          ["3 mm Bi-Color LED (R/G)", "A-1076 (16 step + 4 voice + 4 wing)", 24],
+          ["9 mm Vertical Potentiometer", "A-5589 (TEMPO, SWING, PROB/FILL)", 3],
+          ["11 mm Push-Encoder", "A-6331 (PATTERN / LEN / RATCHET)", 1],
+          ["Sub-Mini Toggle (ON-ON)", "A-6087 (PERF / EDIT lock switch)", 1],
+          ["Display", "None — 16-step LEDs double as value bar", 0],
+          ["3.5 mm Mono TS Jack", "A-7896 + A-7899 (Top-right 6+5 block)", 11],
+          ["3.5 mm Stereo TRS MIDI Jack", "A-7897 + A-7899 (Bottom-left pair)", 2],
+        ],
+        pros: [
+          "Shortest cable runs to drum voices sitting above and to the right in the case.",
+          "MIDI IN + OUT paired at bottom-left keeps all external MIDI cabling in one corner.",
+          "Knobs and voice select keys sit directly above the 2×8 grid for compact left-hand travel."
+        ],
+        cons: [
+          "Top-right 2-row jack block (12.4 mm × 20 mm pitch) is denser than C1's single top row.",
+          "Top-left knob spacing (19.5 mm) is slightly tighter than C1's full-width middle row.",
+          "Alpha EC11 encoder (6.5 mm body) needs leg-lift/riser to match 10.0 mm datum."
+        ],
+        hint: "Interactive: Click steps in the 2×8 grid, switch voices (BD/SD/FM/HH), or toggle PLAY / MUTE / ROLL / ACC."
+      }
+    };
+
+    // =========================================================================
+    // SVG Drawing Helpers (1 unit = 1 mm)
+    // =========================================================================
+    function svgFrame(inner) {
+      // M3 mounting slots at y=3.0 and y=125.5, x=7.5 and x=165.22
+      const holes = [
+        [7.5, 3.0], [165.22, 3.0],
+        [7.5, 125.5], [165.22, 125.5]
+      ].map(([cx, cy]) => `
+        <rect x="${cx - 2.6}" y="${cy - 1.6}" width="5.2" height="3.2" rx="1.6" fill="#090b0e" stroke="#475569" stroke-width="0.35"/>
+      `).join("");
+
+      const keepoutOverlay = state.showKeepout ? `
+        <g opacity="0.85">
+          <rect x="0" y="0" width="${W}" height="11" fill="rgba(239,68,68,0.14)" stroke="#ef4444" stroke-dasharray="1.5,1" stroke-width="0.3"/>
+          <text x="${W/2}" y="7.5" text-anchor="middle" font-size="2.6" fill="#fca5a5" font-family="monospace">TOP EURORACK RAIL KEEPOUT (11.0 mm)</text>
+          <rect x="0" y="${H - 11}" width="${W}" height="11" fill="rgba(239,68,68,0.14)" stroke="#ef4444" stroke-dasharray="1.5,1" stroke-width="0.3"/>
+          <text x="${W/2}" y="${H - 5.2}" text-anchor="middle" font-size="2.6" fill="#fca5a5" font-family="monospace">BOTTOM EURORACK RAIL KEEPOUT (11.0 mm)</text>
+        </g>
+      ` : "";
+
+      return `
+        <svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"
+             style="${state.trueScale ? 'width:172.72mm;max-width:none;' : ''}">
+          <!-- Matte Black FR4 Panel Base -->
+          <rect x="0" y="0" width="${W}" height="${H}" rx="1.2" fill="#14161a" stroke="#334155" stroke-width="0.6"/>
+          <!-- Subtle ENIG Gold border rule -->
+          <rect x="2.2" y="10.2" width="${W - 4.4}" height="${H - 20.4}" rx="0.8" fill="none" stroke="#b48a3e" stroke-width="0.35" stroke-opacity="0.55"/>
+          ${holes}
+          ${inner}
+          ${keepoutOverlay}
+        </svg>
+      `;
+    }
+
+    function drawJack(x, y, label, opts = {}) {
+      const { isStereo = false, isOutput = false, isAccent = false, sub = "" } = opts;
+      const bodyW = isStereo ? 10.0 : 9.0;
+      const bodyH = isStereo ? 12.0 : 11.0;
+      const bgFill = isOutput ? (isAccent ? "#b48a3e" : "#d8dee9") : "none";
+      const textFill = isOutput ? "#111317" : "#d8dee9";
+      const keepout = state.showKeepout
+        ? `<rect x="${x - bodyW/2}" y="${y - bodyH/2}" width="${bodyW}" height="${bodyH}" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="0.25" stroke-dasharray="1,0.8"/>`
+        : "";
+      return `
+        <g>
+          ${keepout}
+          ${isOutput
+            ? `<rect x="${x - 5.4}" y="${y - 9.8}" width="10.8" height="3.6" rx="0.6" fill="${bgFill}"/>`
+            : `<rect x="${x - 5.4}" y="${y - 9.8}" width="10.8" height="3.6" rx="0.6" fill="none" stroke="#64748b" stroke-width="0.3"/>`
+          }
+          <text x="${x}" y="${y - 7.1}" text-anchor="middle" font-size="2.35" font-weight="700" fill="${textFill}" font-family="monospace">${label}</text>
+          ${sub ? `<text x="${x}" y="${y + 7.2}" text-anchor="middle" font-size="2.0" fill="#94a3b8" font-family="monospace">${sub}</text>` : ""}
+          <!-- M6x0.5 Hex/Knurled Nut (OD 7.8 mm) -->
+          <circle cx="${x}" cy="${y}" r="4.1" fill="#2a303a" stroke="${isStereo ? '#34d399' : '#94a3b8'}" stroke-width="0.45"/>
+          <circle cx="${x}" cy="${y}" r="3.1" fill="#181b20" stroke="#cbd5e1" stroke-width="0.35"/>
+          <circle cx="${x}" cy="${y}" r="1.85" fill="#050608"/>
+        </g>
+      `;
+    }
+
+    function drawPot(x, y, label, opts = {}) {
+      const { knobD = 12.7, isEncoder = false, angle = -35 } = opts;
+      const r = knobD / 2;
+      const rad = (angle - 90) * Math.PI / 180;
+      const px = x + Math.cos(rad) * (r - 1.2);
+      const py = y + Math.sin(rad) * (r - 1.2);
+      const bodyW = isEncoder ? 11.7 : 9.5;
+      const bodyH = isEncoder ? 12.0 : 11.5;
+      const keepout = state.showKeepout
+        ? `<rect x="${x - bodyW/2}" y="${y - bodyH/2}" width="${bodyW}" height="${bodyH}" fill="rgba(167,139,250,0.18)" stroke="#a78bfa" stroke-width="0.25" stroke-dasharray="1,0.8"/>`
+        : "";
+      // Tick arc
+      return `
+        <g>
+          ${keepout}
+          <circle cx="${x}" cy="${y}" r="${r + 1.8}" fill="none" stroke="#475569" stroke-width="0.3" stroke-dasharray="0.9,1.2"/>
+          <circle cx="${x}" cy="${y}" r="${r}" fill="${isEncoder ? '#252b36' : '#1b1f26'}" stroke="${isEncoder ? '#f59e0b' : '#cbd5e1'}" stroke-width="0.55"/>
+          <circle cx="${x}" cy="${y}" r="${r - 2.0}" fill="#11141a" stroke="#475569" stroke-width="0.25"/>
+          ${isEncoder
+            ? `<circle cx="${x}" cy="${y}" r="1.4" fill="#f59e0b" opacity="0.8"/>`
+            : `<line x1="${x}" y1="${y}" x2="${px}" y2="${py}" stroke="#f8fafc" stroke-width="0.9" stroke-linecap="round"/>`
+          }
+          <text x="${x}" y="${y + r + 4.3}" text-anchor="middle" font-size="2.5" font-weight="700" fill="#e2e8f0" font-family="monospace">${label}</text>
+        </g>
+      `;
+    }
+
+    function drawToggle(x, y, label, stateVal = 0, isThreeWay = false, action = "") {
+      // Dailywell 2M sub-mini toggle: 8.1 x 5.1 mm body, 5.2 mm drill, 7 mm nut
+      const keepout = state.showKeepout
+        ? `<rect x="${x - 2.55}" y="${y - 4.05}" width="5.1" height="8.1" fill="rgba(245,158,11,0.18)" stroke="#f59e0b" stroke-width="0.25" stroke-dasharray="1,0.8"/>`
+        : "";
+      let batDy = 0;
+      if (isThreeWay) {
+        batDy = stateVal === 2 ? -2.2 : (stateVal === 0 ? 2.2 : 0);
+      } else {
+        batDy = stateVal ? 2.0 : -2.0;
+      }
+      return `
+        <g class="clickable" data-action="${action}">
+          ${keepout}
+          <circle class="hover-ring" cx="${x}" cy="${y}" r="4.2" fill="none" stroke="transparent" stroke-width="0.5"/>
+          <circle cx="${x}" cy="${y}" r="3.4" fill="#2c333f" stroke="#94a3b8" stroke-width="0.4"/>
+          <circle cx="${x}" cy="${y}" r="1.8" fill="#0f1216"/>
+          <circle cx="${x}" cy="${y + batDy}" r="1.45" fill="#e2e8f0" stroke="#64748b" stroke-width="0.25"/>
+          ${label ? `<text x="${x}" y="${y + 6.4}" text-anchor="middle" font-size="2.2" font-weight="700" fill="#cbd5e1" font-family="monospace">${label}</text>` : ""}
+        </g>
+      `;
+    }
+
+    function drawLed(x, y, colorState = "off", r = 1.6) {
+      // 3 mm LED = 1.5-1.6 mm radius (Ø 3.2 mm drill)
+      const fills = {
+        off: "#1e242c",
+        green: "#22c55e",
+        red: "#ef4444",
+        amber: "#f59e0b",
+        cyan: "#38bdf8",
+      };
+      const glow = colorState !== "off"
+        ? `<circle cx="${x}" cy="${y}" r="${r + 1.1}" fill="${fills[colorState]}" opacity="0.28"/>`
+        : "";
+      return `
+        <g>
+          ${glow}
+          <circle cx="${x}" cy="${y}" r="${r}" fill="${fills[colorState] || fills.off}" stroke="#64748b" stroke-width="0.3"/>
+        </g>
+      `;
+    }
+
+    function drawButton(x, y, label, opts = {}) {
+      // 6x6 mm tact switch + 7.4 mm round cap (A-7596/A-7600) -> radius 3.7 mm
+      const { ledState = null, ledOffsetY = -6.2, active = false, capColor = "#272d38", action = "", labelBelow = true } = opts;
+      const keepout = state.showKeepout
+        ? `<rect x="${x - 3.25}" y="${y - 3.25}" width="6.5" height="6.5" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="0.25" stroke-dasharray="1,0.8"/>`
+        : "";
+      return `
+        <g class="clickable" data-action="${action}">
+          ${keepout}
+          ${ledState !== null ? drawLed(x, y + ledOffsetY, ledState, 1.55) : ""}
+          <circle class="hover-ring" cx="${x}" cy="${y}" r="4.3" fill="none" stroke="${active ? '#f59e0b' : 'transparent'}" stroke-width="0.5"/>
+          <circle cx="${x}" cy="${y}" r="3.7" fill="${capColor}" stroke="${active ? '#f59e0b' : '#94a3b8'}" stroke-width="0.45"/>
+          <circle cx="${x}" cy="${y}" r="2.6" fill="#181c22" stroke="#475569" stroke-width="0.2"/>
+          ${label ? `<text x="${x}" y="${labelBelow ? y + 6.7 : y + 1.0}" text-anchor="middle" font-size="${labelBelow ? 2.25 : 2.1}" font-weight="700" fill="#e2e8f0" font-family="monospace">${label}</text>` : ""}
+        </g>
+      `;
+    }
+
+    function drawBottomPatchBay(y = 107.0) {
+      // 13 jacks evenly across X = 12..160.72 -> pitch = 12.39 mm
+      const specs = [
+        { label: "CLK I", isOutput: false },
+        { label: "RST I", isOutput: false },
+        { label: "CLK O", isOutput: true },
+        { label: "MID I", isOutput: false, isStereo: true, sub: "TRS-A" },
+        { label: "MID O", isOutput: true,  isStereo: true, sub: "TRS-A" },
+        { label: "BD T",  isOutput: true },
+        { label: "BD A",  isOutput: true, isAccent: true },
+        { label: "SD T",  isOutput: true },
+        { label: "SD A",  isOutput: true, isAccent: true },
+        { label: "FM T",  isOutput: true },
+        { label: "FM A",  isOutput: true, isAccent: true },
+        { label: "HH T",  isOutput: true },
+        { label: "HH A",  isOutput: true, isAccent: true },
+      ];
+      const startX = 11.8;
+      const pitch = 12.42;
+      let out = `<line x1="6" y1="${y - 12.2}" x2="${W - 6}" y2="${y - 12.2}" stroke="#334155" stroke-width="0.35"/>`;
+      specs.forEach((s, i) => {
+        out += drawJack(startX + i * pitch, y, s.label, s);
+      });
+      if (state.showKeepout) {
+        out += `<text x="${W/2}" y="${y + 9.2}" text-anchor="middle" font-size="2.3" fill="#38bdf8" font-family="monospace">13-JACK BAY: 12.42 mm pitch (Mono 9.0 mm / Stereo 10.0 mm body)</text>`;
+      }
+      return out;
+    }
+
+    // =========================================================================
+    // Variant A: TR-909 / Acid Performance Desk
+    // =========================================================================
+    function renderVariantA() {
+      let g = "";
+      // Header silk
+      g += `<text x="7" y="15.2" font-size="3.6" font-weight="800" fill="#e2e8f0" font-family="monospace" letter-spacing="0.4">PY32-SEQ // TR-DESK</text>`;
+      g += `<text x="${W - 7}" y="15.2" text-anchor="end" font-size="2.4" fill="#b48a3e" font-family="monospace">34 HP · 4× TRIG/ACC · TRS-A MIDI</text>`;
+
+      // Top Left: 4x 9mm Pots (20 mm pitch)
+      const potLabels = ["TEMPO", "SWING", "ACCENT", "PROB"];
+      const potAngles = [-20, -45, 35, -70];
+      potLabels.forEach((lbl, i) => {
+        g += drawPot(16 + i * 20, 27.5, lbl, { knobD: 12.7, angle: potAngles[i] });
+      });
+
+      // Top Center-Right: 4x Sub-Mini Hardware Mute Toggles
+      g += `<rect x="89" y="18.2" width="44" height="20.5" rx="1.2" fill="#181c22" stroke="#334155" stroke-width="0.35"/>`;
+      g += `<text x="111" y="21.0" text-anchor="middle" font-size="2.1" fill="#94a3b8" font-family="monospace">MUTE SWITCHES</text>`;
+      VOICE_SHORT.forEach((v, i) => {
+        const tx = 95.5 + i * 10.3;
+        g += drawLed(tx, 24.0, state.mutes[i] ? "red" : "green", 1.3);
+        g += drawToggle(tx, 30.2, v, state.mutes[i] ? 1 : 0, false, `mute:${i}`);
+      });
+
+      // Top Far Right: 0.96" OLED (27.3 x 15 mm viewing window)
+      g += `
+        <rect x="137" y="19.0" width="29" height="17.5" rx="1.2" fill="#05080d" stroke="#475569" stroke-width="0.5"/>
+        <text x="139.2" y="24.2" font-size="3.4" font-weight="700" fill="#38bdf8" font-family="monospace">134 BPM</text>
+        <text x="139.2" y="28.8" font-size="2.4" fill="#e2e8f0" font-family="monospace">PTN A1 · ${VOICES[state.selectedVoice]}</text>
+        <text x="139.2" y="33.2" font-size="2.2" fill="#f59e0b" font-family="monospace">LEN 16 · SWG 54%</text>
+      `;
+
+      // Middle Row: Voice Select + Transport/Performance buttons
+      g += `<text x="7" y="45.2" font-size="2.2" fill="#94a3b8" font-family="monospace">VOICE SELECT</text>`;
+      VOICE_SHORT.forEach((v, i) => {
+        const bx = 13 + i * 14;
+        const sel = state.selectedVoice === i;
+        g += drawButton(bx, 54.5, v, {
+          ledState: sel ? "amber" : (state.mutes[i] ? "red" : "off"),
+          active: sel,
+          capColor: sel ? "#3b3019" : "#272d38",
+          action: `selectVoice:${i}`
+        });
+      });
+
+      g += `<text x="78" y="45.2" font-size="2.2" fill="#94a3b8" font-family="monospace">LIVE PERFORMANCE &amp; TRANSPORT</text>`;
+      const perfBtns = [
+        { lbl: "PLAY", led: state.playing ? "green" : "off", action: "togglePlay" },
+        { lbl: "ROLL", led: "off", action: "noop" },
+        { lbl: "FILL", led: "off", action: "noop" },
+        { lbl: "PTN",  led: "off", action: "noop" },
+        { lbl: "LEN",  led: "off", action: "noop" },
+        { lbl: "SHFT", led: "off", action: "noop" },
+      ];
+      perfBtns.forEach((b, i) => {
+        g += drawButton(83 + i * 15.5, 54.5, b.lbl, { ledState: b.led, action: b.action });
+      });
+
+      // Main 16-Step Row (9.8 mm pitch, 4 groups of 4 with slight beat gap)
+      g += `<text x="7" y="69.5" font-size="2.2" fill="#b48a3e" font-family="monospace">16-STEP BAR (${VOICES[state.selectedVoice]} · GREEN=TRIG · RED=ACCENT)</text>`;
+      const pat = state.patterns[state.selectedVoice];
+      for (let i = 0; i < 16; i++) {
+        const groupGap = Math.floor(i / 4) * 2.2;
+        const sx = 9.2 + i * 9.8 + groupGap;
+        const val = pat[i];
+        const isHead = state.playing && state.playhead === i;
+        const led = isHead ? "amber" : (val === 2 ? "red" : (val === 1 ? "green" : "off"));
+        const cap = (i % 4 === 0) ? "#3b2c24" : "#272d38";
+        g += drawButton(sx, 81.2, String(i + 1), {
+          ledState: led,
+          ledOffsetY: -6.4,
+          capColor: cap,
+          action: `step:${i}`
+        });
+      }
+      if (state.showKeepout) {
+        g += `<text x="${W/2}" y="91.8" text-anchor="middle" font-size="2.3" fill="#22c55e" font-family="monospace">16-STEP PITCH: 9.8 mm (2.4 mm gap between 7.4 mm caps — tight!)</text>`;
+      }
+
+      g += drawBottomPatchBay(107.0);
+      return svgFrame(g);
+    }
+
+    // =========================================================================
+    // Variant B: 4-Lane Euclidean & Polymetric Jam Matrix
+    // =========================================================================
+    function renderVariantB() {
+      let g = "";
+      g += `<text x="7" y="15.2" font-size="3.6" font-weight="800" fill="#e2e8f0" font-family="monospace" letter-spacing="0.4">PY32-SEQ // 4-LANE EUCLID</text>`;
+      g += `<text x="${W - 7}" y="15.2" text-anchor="end" font-size="2.4" fill="#b48a3e" font-family="monospace">LED-ONLY · KNOB-PER-VOICE</text>`;
+
+      // 4 Vertical Channel Strips (each 31 mm wide, X = 6..130)
+      for (let v = 0; v < 4; v++) {
+        const x0 = 6.0 + v * 31.0;
+        const cx = x0 + 14.5;
+        const col = VOICE_COLORS[v];
+        const mode = state.bModes[v]; // 0=MUTE, 1=RUN, 2=ROLL
+
+        // Channel frame
+        g += `<rect x="${x0}" y="18.0" width="29.0" height="96.5" rx="1.4" fill="#181b21" stroke="#2c333f" stroke-width="0.4"/>`;
+        g += `<rect x="${x0}" y="18.0" width="29.0" height="5.2" rx="1.2" fill="${col}" fill-opacity="0.22"/>`;
+        g += `<text x="${cx}" y="21.6" text-anchor="middle" font-size="3.0" font-weight="800" fill="${col}" font-family="monospace">${VOICES[v]}</text>`;
+
+        // Pot 1: DENSITY (Euclidean Hits)
+        g += drawPot(cx, 33.0, "HITS", { knobD: 12.7, angle: [-10, -40, 15, 45][v] });
+        // Pot 2: ROTATE / ACCENT
+        g += drawPot(cx, 53.5, "ROT/ACC", { knobD: 12.7, angle: [-60, 20, -25, 50][v] });
+
+        // 4-LED step/density bar
+        for (let l = 0; l < 4; l++) {
+          const lx = cx - 9.0 + l * 6.0;
+          const activeStep = state.playing && ((state.playhead % 4) === l);
+          const lit = mode === 0 ? "off" : (activeStep ? "amber" : (l <= v ? "green" : "off"));
+          g += drawLed(lx, 67.2, lit, 1.35);
+        }
+
+        // 3-Way Sub-Mini Toggle (ROLL / RUN / MUTE) + Punch-In Button side-by-side
+        g += `<text x="${cx - 6.8}" y="72.4" text-anchor="middle" font-size="1.8" fill="#94a3b8" font-family="monospace">ROLL</text>`;
+        g += drawToggle(cx - 6.8, 79.0, "MUTE", mode, true, `bMode:${v}`);
+        g += drawButton(cx + 6.5, 79.0, "TAP", {
+          ledState: mode === 2 ? "red" : (mode === 1 ? "green" : "off"),
+          ledOffsetY: -6.0,
+          action: `bPunch:${v}`
+        });
+
+        // Voice-aligned Jacks directly below channel!
+        g += drawJack(cx - 6.8, 105.5, `${VOICE_SHORT[v]} T`, { isOutput: true });
+        g += drawJack(cx + 6.8, 105.5, `${VOICE_SHORT[v]} A`, { isOutput: true, isAccent: true });
+      }
+
+      // Right Master Column (X = 132..167)
+      const mx = 149.5;
+      g += `<rect x="132.5" y="18.0" width="34.5" height="96.5" rx="1.4" fill="#15181e" stroke="#b48a3e" stroke-opacity="0.45" stroke-width="0.4"/>`;
+      g += `<text x="${mx}" y="21.6" text-anchor="middle" font-size="2.8" font-weight="800" fill="#e2e8f0" font-family="monospace">MASTER</text>`;
+
+      // Push Encoder (TEMPO / LEN)
+      g += drawPot(mx, 33.0, "TEMPO/ENC", { knobD: 14.5, isEncoder: true });
+      // SWING & CHAOS/FILL pots
+      g += drawPot(mx - 8.2, 53.5, "SWING", { knobD: 11.5, angle: -40 });
+      g += drawPot(mx + 8.2, 53.5, "CHAOS", { knobD: 11.5, angle: -10 });
+
+      // 4 Master buttons (2x2)
+      g += drawButton(mx - 8.2, 70.5, "PLAY", { ledState: state.playing ? "green" : "off", ledOffsetY: -5.6, action: "togglePlay" });
+      g += drawButton(mx + 8.2, 70.5, "FILL", { ledState: "off", ledOffsetY: -5.6, action: "noop" });
+      g += drawButton(mx - 8.2, 83.5, "SYNC", { ledState: "off", ledOffsetY: -5.6, action: "noop" });
+      g += drawButton(mx + 8.2, 83.5, "BANK", { ledState: "off", ledOffsetY: -5.6, action: "noop" });
+
+      // Sync & MIDI Jacks (2 rows in master bay)
+      g += drawJack(mx - 10.5, 98.5, "CLK I", { isOutput: false });
+      g += drawJack(mx,        98.5, "RST I", { isOutput: false });
+      g += drawJack(mx + 10.5, 98.5, "CLK O", { isOutput: true });
+      g += drawJack(mx - 6.5, 111.0, "MID I", { isOutput: false, isStereo: true });
+      g += drawJack(mx + 6.5, 111.0, "MID O", { isOutput: true,  isStereo: true });
+
+      if (state.showKeepout) {
+        g += `<text x="68" y="92.0" text-anchor="middle" font-size="2.3" fill="#22c55e" font-family="monospace">LANE PITCH: 31.0 mm · KNOB-TO-KNOB: 20.5 mm (Very Spacious)</text>`;
+      }
+
+      return svgFrame(g);
+    }
+
+    // =========================================================================
+    // Variant C: Dual-Row 2×8 Live Grid + Right-Hand Performance Wing
+    // =========================================================================
+    function renderVariantC() {
+      let g = "";
+      g += `<text x="7" y="15.2" font-size="3.6" font-weight="800" fill="#e2e8f0" font-family="monospace" letter-spacing="0.4">PY32-SEQ // 2×8 LIVE GRID</text>`;
+      g += `<text x="${W - 7}" y="15.2" text-anchor="end" font-size="2.4" fill="#b48a3e" font-family="monospace">LED-ONLY · 14.5 mm STEP PITCH</text>`;
+
+      // Top Bar (Y = 27 mm): 4 Voice Select/Mute keys on left + 3 Pots + 1 Push-Encoder
+      VOICE_SHORT.forEach((v, i) => {
+        const bx = 13.0 + i * 13.5;
+        const sel = state.selectedVoice === i;
+        g += drawButton(bx, 28.5, v, {
+          ledState: state.mutes[i] ? "red" : (sel ? "amber" : "green"),
+          active: sel,
+          capColor: sel ? "#3b3019" : "#272d38",
+          action: `selectVoice:${i}`
+        });
+      });
+
+      g += drawPot(74.0, 27.5, "TEMPO", { knobD: 12.7, angle: -15 });
+      g += drawPot(94.0, 27.5, "SWING", { knobD: 12.7, angle: -45 });
+      g += drawPot(114.0, 27.5, "PROB", { knobD: 12.7, angle: -70 });
+      g += drawPot(136.0, 27.5, "PARAM", { knobD: 14.5, isEncoder: true });
+
+      // Mode Toggle (PERF / EDIT) top-right
+      g += drawToggle(157.5, 26.5, "EDIT", state.cPerfMode === "EDIT" ? 0 : 1, false, "cToggleEdit");
+      g += `<text x="157.5" y="19.8" text-anchor="middle" font-size="2.0" fill="#f59e0b" font-family="monospace">PERF</text>`;
+
+      // Left/Center Spacious 2×8 Step Grid (X = 13..115, pitch = 14.6 mm!)
+      g += `<rect x="6.5" y="40.5" width="121.0" height="51.5" rx="1.4" fill="#171b21" stroke="#2c333f" stroke-width="0.4"/>`;
+      g += `<text x="10.0" y="44.2" font-size="2.2" fill="#b48a3e" font-family="monospace">2×8 STEP MATRIX (${VOICES[state.selectedVoice]} · 14.6 mm PITCH · LED BAR METER)</text>`;
+
+      const pat = state.patterns[state.selectedVoice];
+      for (let i = 0; i < 16; i++) {
+        const row = Math.floor(i / 8);
+        const col = i % 8;
+        const sx = 15.0 + col * 14.6;
+        const sy = 56.5 + row * 22.0;
+        const val = pat[i];
+        const isHead = state.playing && state.playhead === i;
+        const led = isHead ? "amber" : (val === 2 ? "red" : (val === 1 ? "green" : "off"));
+        const cap = (col % 4 === 0) ? "#3b2c24" : "#272d38";
+        g += drawButton(sx, sy, String(i + 1), {
+          ledState: led,
+          ledOffsetY: -6.5,
+          capColor: cap,
+          action: `step:${i}`
+        });
+      }
+
+      // Right-Hand Performance Wing (X = 132..166)
+      g += `<rect x="131.5" y="40.5" width="35.0" height="51.5" rx="1.4" fill="#181c22" stroke="#b48a3e" stroke-opacity="0.5" stroke-width="0.45"/>`;
+      g += `<text x="149.0" y="44.2" text-anchor="middle" font-size="2.2" font-weight="700" fill="#f59e0b" font-family="monospace">PERF WING</text>`;
+
+      const wing = [
+        { lbl: "PLAY", x: 141.0, y: 56.5, led: state.playing ? "green" : "off", action: "togglePlay" },
+        { lbl: "MUTE", x: 157.0, y: 56.5, led: state.cPerfMode === "MUTE" ? "red" : "off", action: "cMode:MUTE" },
+        { lbl: "ROLL", x: 141.0, y: 78.5, led: state.cPerfMode === "ROLL" ? "amber" : "off", action: "cMode:ROLL" },
+        { lbl: "ACC",  x: 157.0, y: 78.5, led: state.cPerfMode === "ACC" ? "red" : "off", action: "cMode:ACC" },
+      ];
+      wing.forEach(w => {
+        g += drawButton(w.x, w.y, w.lbl, {
+          ledState: w.led,
+          ledOffsetY: -6.5,
+          active: state.cPerfMode === w.lbl,
+          capColor: "#2e3542",
+          action: w.action
+        });
+      });
+
+      if (state.showKeepout) {
+        g += `<text x="67" y="90.6" text-anchor="middle" font-size="2.3" fill="#22c55e" font-family="monospace">2×8 GRID PITCH: 14.6 mm × 22.0 mm (7.2 mm finger gap!)</text>`;
+      }
+
+      g += drawBottomPatchBay(107.0);
+      return svgFrame(g);
+    }
+
+    // =========================================================================
+    // Shared 2×8 Step Grid + Performance Wing Helper (for C1 & C2)
+    // =========================================================================
+    function drawCGridAndWing(topY = 58.0) {
+      let g = "";
+      const row1Y = topY + 12.0;
+      const row2Y = topY + 32.5;
+
+      // Left/Center Spacious 2×8 Step Grid
+      g += `<rect x="6.5" y="${topY}" width="121.0" height="44.5" rx="1.4" fill="#171b21" stroke="#2c333f" stroke-width="0.4"/>`;
+      g += `<text x="10.0" y="${topY + 3.6}" font-size="2.2" fill="#b48a3e" font-family="monospace">2×8 STEP MATRIX (${VOICES[state.selectedVoice]} · 14.6 mm PITCH · LED BAR METER)</text>`;
+
+      const pat = state.patterns[state.selectedVoice];
+      for (let i = 0; i < 16; i++) {
+        const row = Math.floor(i / 8);
+        const col = i % 8;
+        const sx = 15.0 + col * 14.6;
+        const sy = row === 0 ? row1Y : row2Y;
+        const val = pat[i];
+        const isHead = state.playing && state.playhead === i;
+        const led = isHead ? "amber" : (val === 2 ? "red" : (val === 1 ? "green" : "off"));
+        const cap = (col % 4 === 0) ? "#3b2c24" : "#272d38";
+        g += drawButton(sx, sy, String(i + 1), {
+          ledState: led,
+          ledOffsetY: -6.0,
+          capColor: cap,
+          action: `step:${i}`
+        });
+      }
+
+      // Right-Hand Performance Wing
+      g += `<rect x="131.5" y="${topY}" width="35.0" height="44.5" rx="1.4" fill="#181c22" stroke="#b48a3e" stroke-opacity="0.5" stroke-width="0.45"/>`;
+      g += `<text x="149.0" y="${topY + 3.6}" text-anchor="middle" font-size="2.2" font-weight="700" fill="#f59e0b" font-family="monospace">PERF WING</text>`;
+
+      const wing = [
+        { lbl: "PLAY", x: 141.0, y: row1Y, led: state.playing ? "green" : "off", action: "togglePlay" },
+        { lbl: "MUTE", x: 157.0, y: row1Y, led: state.cPerfMode === "MUTE" ? "red" : "off", action: "cMode:MUTE" },
+        { lbl: "ROLL", x: 141.0, y: row2Y, led: state.cPerfMode === "ROLL" ? "amber" : "off", action: "cMode:ROLL" },
+        { lbl: "ACC",  x: 157.0, y: row2Y, led: state.cPerfMode === "ACC" ? "red" : "off", action: "cMode:ACC" },
+      ];
+      wing.forEach(w => {
+        g += drawButton(w.x, w.y, w.lbl, {
+          ledState: w.led,
+          ledOffsetY: -6.0,
+          active: state.cPerfMode === w.lbl,
+          capColor: "#2e3542",
+          action: w.action
+        });
+      });
+      return g;
+    }
+
+    // =========================================================================
+    // Variant C1: 2×8 Live Grid · Top Eurorack Jack Row + Split Bottom MIDI
+    // =========================================================================
+    function renderVariantC1() {
+      let g = "";
+      // Top Eurorack Patch Bay (11 jacks across X = 13.8..158.8, pitch = 14.5 mm!)
+      const topJacks = [
+        { label: "CLK I", isOutput: false },
+        { label: "RST I", isOutput: false },
+        { label: "CLK O", isOutput: true },
+        { label: "BD T",  isOutput: true },
+        { label: "BD A",  isOutput: true, isAccent: true },
+        { label: "SD T",  isOutput: true },
+        { label: "SD A",  isOutput: true, isAccent: true },
+        { label: "FM T",  isOutput: true },
+        { label: "FM A",  isOutput: true, isAccent: true },
+        { label: "HH T",  isOutput: true },
+        { label: "HH A",  isOutput: true, isAccent: true },
+      ];
+      topJacks.forEach((s, i) => {
+        g += drawJack(13.86 + i * 14.5, 22.0, s.label, s);
+      });
+      g += `<line x1="6" y1="29.8" x2="${W - 6}" y2="29.8" stroke="#334155" stroke-width="0.35"/>`;
+
+      // Middle Control Bar (Y = 42 mm): 4 Voice Select/Mute + 3 Pots + 1 Push-Encoder + PERF/EDIT Toggle
+      VOICE_SHORT.forEach((v, i) => {
+        const bx = 13.0 + i * 13.5;
+        const sel = state.selectedVoice === i;
+        g += drawButton(bx, 43.0, v, {
+          ledState: state.mutes[i] ? "red" : (sel ? "amber" : "green"),
+          ledOffsetY: -6.0,
+          active: sel,
+          capColor: sel ? "#3b3019" : "#272d38",
+          action: `selectVoice:${i}`
+        });
+      });
+
+      g += drawPot(74.0, 42.0, "TEMPO", { knobD: 12.7, angle: -15 });
+      g += drawPot(94.0, 42.0, "SWING", { knobD: 12.7, angle: -45 });
+      g += drawPot(114.0, 42.0, "PROB", { knobD: 12.7, angle: -70 });
+      g += drawPot(136.0, 42.0, "PARAM", { knobD: 14.5, isEncoder: true });
+
+      g += `<text x="157.5" y="34.5" text-anchor="middle" font-size="2.0" fill="#f59e0b" font-family="monospace">PERF</text>`;
+      g += drawToggle(157.5, 41.2, "EDIT", state.cPerfMode === "EDIT" ? 0 : 1, false, "cToggleEdit");
+
+      // Lower 2×8 Step Grid + Performance Wing
+      g += drawCGridAndWing(56.5);
+
+      // Bottom Corners: Split TRS-A MIDI IN (bottom-left) & MIDI OUT (bottom-right)
+      g += drawJack(14.0, 110.5, "", { isOutput: false, isStereo: true });
+      g += `<text x="21.0" y="109.6" font-size="2.5" font-weight="700" fill="#34d399" font-family="monospace">MIDI IN</text>`;
+      g += `<text x="21.0" y="112.7" font-size="2.0" fill="#94a3b8" font-family="monospace">TRS-A</text>`;
+
+      g += `<text x="${W / 2}" y="111.5" text-anchor="middle" font-size="3.4" font-weight="800" fill="#e2e8f0" font-family="monospace" letter-spacing="0.6">PY32-SEQ // 34 HP</text>`;
+
+      g += drawJack(158.7, 110.5, "", { isOutput: true, isStereo: true });
+      g += `<text x="151.7" y="109.6" text-anchor="end" font-size="2.5" font-weight="700" fill="#34d399" font-family="monospace">MIDI OUT</text>`;
+      g += `<text x="151.7" y="112.7" text-anchor="end" font-size="2.0" fill="#94a3b8" font-family="monospace">TRS-A</text>`;
+
+      if (state.showKeepout) {
+        g += `<text x="${W/2}" y="29.0" text-anchor="middle" font-size="2.2" fill="#38bdf8" font-family="monospace">TOP BAY: 14.5 mm pitch · ZERO CABLE CROSSING</text>`;
+      }
+
+      return svgFrame(g);
+    }
+
+    // =========================================================================
+    // Variant C1-7SEG: C1 + 3-Digit 0.36" 7-Segment LED Display (22.5 × 14.0 mm)
+    // =========================================================================
+    function renderVariantC1_7Seg() {
+      let g = "";
+      // Top Eurorack Patch Bay (11 jacks across X = 13.86..158.86, pitch = 14.5 mm)
+      const topJacks = [
+        { label: "CLK I", isOutput: false },
+        { label: "RST I", isOutput: false },
+        { label: "CLK O", isOutput: true },
+        { label: "BD T",  isOutput: true },
+        { label: "BD A",  isOutput: true, isAccent: true },
+        { label: "SD T",  isOutput: true },
+        { label: "SD A",  isOutput: true, isAccent: true },
+        { label: "FM T",  isOutput: true },
+        { label: "FM A",  isOutput: true, isAccent: true },
+        { label: "HH T",  isOutput: true },
+        { label: "HH A",  isOutput: true, isAccent: true },
+      ];
+      topJacks.forEach((s, i) => {
+        g += drawJack(13.86 + i * 14.5, 22.0, s.label, s);
+      });
+      g += `<line x1="6" y1="29.8" x2="${W - 6}" y2="29.8" stroke="#334155" stroke-width="0.35"/>`;
+
+      // Middle Control Bar: 4 Voice keys (11.5 mm pitch) + PERF/EDIT toggle + 3 Pots (17.5 mm) + Encoder + 3-Digit 7-Seg
+      VOICE_SHORT.forEach((v, i) => {
+        const bx = 11.5 + i * 11.5;
+        const sel = state.selectedVoice === i;
+        g += drawButton(bx, 43.0, v, {
+          ledState: state.mutes[i] ? "red" : (sel ? "amber" : "green"),
+          ledOffsetY: -6.0,
+          active: sel,
+          capColor: sel ? "#3b3019" : "#272d38",
+          action: `selectVoice:${i}`
+        });
+      });
+
+      g += `<text x="57.5" y="35.2" text-anchor="middle" font-size="1.9" fill="#f59e0b" font-family="monospace">PERF</text>`;
+      g += drawToggle(57.5, 41.8, "EDIT", state.cPerfMode === "EDIT" ? 0 : 1, false, "cToggleEdit");
+
+      g += drawPot(72.5, 42.0, "TEMPO", { knobD: 12.7, angle: -15 });
+      g += drawPot(90.0, 42.0, "SWING", { knobD: 12.7, angle: -45 });
+      g += drawPot(107.5, 42.0, "PROB", { knobD: 12.7, angle: -70 });
+      g += drawPot(127.0, 42.0, "PARAM", { knobD: 14.5, isEncoder: true });
+
+      // 3-Digit 0.36" 7-Segment LED Display (22.5 mm × 14.0 mm) at X = 141.5..164.0, Y = 34.8..48.8
+      const seg = SEG_PREVIEWS[state.segPreviewIdx];
+      const segKeepout = state.showKeepout
+        ? `<rect x="141.2" y="34.5" width="23.1" height="14.6" fill="none" stroke="#ef4444" stroke-width="0.3" stroke-dasharray="1,0.8"/>`
+        : "";
+      g += `
+        <g class="clickable" data-action="cycleSeg">
+          ${segKeepout}
+          <!-- Tinted dark-red acrylic bezel / cutout -->
+          <rect x="141.5" y="34.8" width="22.5" height="14.0" rx="1.0" fill="#120607" stroke="#64748b" stroke-width="0.5"/>
+          <rect class="hover-ring" x="141.0" y="34.3" width="23.5" height="15.0" rx="1.2" fill="none" stroke="transparent" stroke-width="0.5"/>
+          <!-- Dim ghost segments (888) -->
+          <text x="152.75" y="45.2" text-anchor="middle" font-size="10.2" font-weight="700" fill="#3a0d10" font-family="ui-monospace, 'Courier New', monospace" letter-spacing="0.8">888</text>
+          <!-- Lit red LED digits -->
+          <text x="152.75" y="45.2" text-anchor="middle" font-size="10.2" font-weight="700" fill="#ff2e3b" font-family="ui-monospace, 'Courier New', monospace" letter-spacing="0.8">${seg.text}</text>
+          <text x="152.75" y="52.6" text-anchor="middle" font-size="2.2" font-weight="700" fill="#94a3b8" font-family="monospace">${seg.sub}</text>
+        </g>
+      `;
+
+      // Lower 2×8 Step Grid + Performance Wing
+      g += drawCGridAndWing(56.5);
+
+      // Bottom Corners: Split TRS-A MIDI IN (bottom-left) & MIDI OUT (bottom-right)
+      g += drawJack(14.0, 110.5, "", { isOutput: false, isStereo: true });
+      g += `<text x="21.0" y="109.6" font-size="2.5" font-weight="700" fill="#34d399" font-family="monospace">MIDI IN</text>`;
+      g += `<text x="21.0" y="112.7" font-size="2.0" fill="#94a3b8" font-family="monospace">TRS-A</text>`;
+
+      g += `<text x="${W / 2}" y="111.5" text-anchor="middle" font-size="3.4" font-weight="800" fill="#e2e8f0" font-family="monospace" letter-spacing="0.6">PY32-SEQ // 34 HP</text>`;
+
+      g += drawJack(158.7, 110.5, "", { isOutput: true, isStereo: true });
+      g += `<text x="151.7" y="109.6" text-anchor="end" font-size="2.5" font-weight="700" fill="#34d399" font-family="monospace">MIDI OUT</text>`;
+      g += `<text x="151.7" y="112.7" text-anchor="end" font-size="2.0" fill="#94a3b8" font-family="monospace">TRS-A</text>`;
+
+      if (state.showKeepout) {
+        g += `<text x="90" y="54.5" text-anchor="middle" font-size="2.1" fill="#f59e0b" font-family="monospace">VOICES: 11.5 mm · POTS: 17.5 mm · 7-SEG: 22.5×14.0 mm cutout</text>`;
+      }
+
+      return svgFrame(g);
+    }
+
+    // =========================================================================
+    // Variant C2: 2×8 Live Grid · Top-Right Patch Block + Bottom-Left MIDI
+    // =========================================================================
+    function renderVariantC2() {
+      let g = "";
+      // Top-Left Control Zone (X = 6.5..91.5, Y = 13..54)
+      g += drawPot(15.5, 22.0, "TEMPO", { knobD: 12.7, angle: -15 });
+      g += drawPot(35.0, 22.0, "SWING", { knobD: 12.7, angle: -45 });
+      g += drawPot(54.5, 22.0, "PROB",  { knobD: 12.7, angle: -70 });
+      g += drawPot(76.5, 22.0, "PARAM", { knobD: 14.5, isEncoder: true });
+
+      // Voice Select/Mute + PERF/EDIT toggle below knobs
+      VOICE_SHORT.forEach((v, i) => {
+        const bx = 14.5 + i * 16.0;
+        const sel = state.selectedVoice === i;
+        g += drawButton(bx, 45.8, v, {
+          ledState: state.mutes[i] ? "red" : (sel ? "amber" : "green"),
+          ledOffsetY: -5.8,
+          active: sel,
+          capColor: sel ? "#3b3019" : "#272d38",
+          action: `selectVoice:${i}`
+        });
+      });
+      g += `<text x="80.5" y="38.2" text-anchor="middle" font-size="2.0" fill="#f59e0b" font-family="monospace">PERF</text>`;
+      g += drawToggle(80.5, 44.8, "EDIT", state.cPerfMode === "EDIT" ? 0 : 1, false, "cToggleEdit");
+
+      // Top-Right Eurorack Patch Block (2 rows: 6 on top, 5 on bottom)
+      g += `<rect x="92.0" y="12.5" width="75.0" height="41.5" rx="1.4" fill="#15181e" stroke="#334155" stroke-width="0.4"/>`;
+      const rowA = [
+        { label: "BD T", isOutput: true },
+        { label: "BD A", isOutput: true, isAccent: true },
+        { label: "SD T", isOutput: true },
+        { label: "SD A", isOutput: true, isAccent: true },
+        { label: "FM T", isOutput: true },
+        { label: "FM A", isOutput: true, isAccent: true },
+      ];
+      rowA.forEach((s, i) => {
+        g += drawJack(98.5 + i * 12.4, 23.8, s.label, s);
+      });
+      const rowB = [
+        { label: "HH T",  isOutput: true },
+        { label: "HH A",  isOutput: true, isAccent: true },
+        { label: "CLK I", isOutput: false },
+        { label: "RST I", isOutput: false },
+        { label: "CLK O", isOutput: true },
+      ];
+      rowB.forEach((s, i) => {
+        g += drawJack(104.7 + i * 12.4, 44.5, s.label, s);
+      });
+
+      // Lower 2×8 Step Grid + Performance Wing
+      g += drawCGridAndWing(56.5);
+
+      // Bottom-Left Paired TRS-A MIDI IN + OUT
+      g += drawJack(14.0, 110.5, "", { isOutput: false, isStereo: true });
+      g += `<text x="14.0" y="105.0" text-anchor="middle" font-size="2.1" font-weight="700" fill="#34d399" font-family="monospace">MIDI IN</text>`;
+      g += drawJack(29.0, 110.5, "", { isOutput: true, isStereo: true });
+      g += `<text x="29.0" y="105.0" text-anchor="middle" font-size="2.1" font-weight="700" fill="#34d399" font-family="monospace">MIDI OUT</text>`;
+      g += `<text x="38.5" y="111.5" font-size="2.1" fill="#94a3b8" font-family="monospace">TRS TYPE A</text>`;
+
+      // Bottom-Right Title Branding
+      g += `<text x="165.5" y="111.5" text-anchor="end" font-size="3.4" font-weight="800" fill="#e2e8f0" font-family="monospace" letter-spacing="0.5">PY32-SEQ // 34 HP</text>`;
+
+      if (state.showKeepout) {
+        g += `<text x="129.5" y="52.8" text-anchor="middle" font-size="2.1" fill="#38bdf8" font-family="monospace">TOP-RIGHT BLOCK: 12.4 × 20.7 mm</text>`;
+      }
+
+      return svgFrame(g);
+    }
+
+    // =========================================================================
+    // Rendering & Wiring
+    // =========================================================================
+    const ORDER = ["C1-7SEG", "C1", "C2", "C", "A", "B"];
+
+    function getVariantFromURL() {
+      const p = new URLSearchParams(window.location.search).get("variant");
+      return ORDER.includes(p) ? p : "C1-7SEG";
+    }
+
+    function setVariant(v) {
+      state.variant = v;
+      const url = new URL(window.location.href);
+      url.searchParams.set("variant", v);
+      window.history.replaceState({}, "", url);
+      render();
+    }
+
+    function render() {
+      const v = VARIANTS[state.variant];
+      document.getElementById("variantTitle").textContent = `Variant ${v.key}: ${v.name}`;
+      document.getElementById("switcherLabel").innerHTML = `${v.shortLabel}<small>Use ← / → keys or click arrows</small>`;
+      document.getElementById("variantSummary").textContent = v.summary;
+      document.getElementById("interactiveHint").textContent = v.hint;
+
+      document.getElementById("variantWorkflow").innerHTML =
+        v.workflow.map(w => `<li>${w}</li>`).join("");
+
+      document.getElementById("inventoryBody").innerHTML =
+        v.inventory.map(([name, spec, qty]) =>
+          `<tr><td>${name}</td><td style="color:var(--muted)">${spec}</td><td class="num">${qty}</td></tr>`
+        ).join("");
+
+      document.getElementById("prosList").innerHTML =
+        v.pros.map(p => `<li>${p}</li>`).join("");
+      document.getElementById("consList").innerHTML =
+        v.cons.map(c => `<li>${c}</li>`).join("");
+
+      const svgWrap = document.getElementById("svgWrap");
+      if (state.variant === "A") svgWrap.innerHTML = renderVariantA();
+      if (state.variant === "B") svgWrap.innerHTML = renderVariantB();
+      if (state.variant === "C") svgWrap.innerHTML = renderVariantC();
+      if (state.variant === "C1") svgWrap.innerHTML = renderVariantC1();
+      if (state.variant === "C1-7SEG") svgWrap.innerHTML = renderVariantC1_7Seg();
+      if (state.variant === "C2") svgWrap.innerHTML = renderVariantC2();
+
+      // State strip
+      const activeMutes = VOICES.filter((_, i) => state.mutes[i]).join(", ") || "None";
+      const bSummary = VOICES.map((n, i) => `${VOICE_SHORT[i]}:${["MUTE","RUN","ROLL"][state.bModes[i]]}`).join(" ");
+      document.getElementById("stateStrip").innerHTML = state.variant === "B"
+        ? `<span><b>Variant:</b> B</span><span><b>Channels:</b> ${bSummary}</span><span><b>Transport:</b> ${state.playing ? `RUNNING (step ${state.playhead + 1})` : "STOPPED"}</span>`
+        : `<span><b>Variant:</b> ${state.variant}</span><span><b>Selected Voice:</b> ${VOICES[state.selectedVoice]}</span><span><b>Muted:</b> ${activeMutes}</span><span><b>Mode:</b> ${state.variant.startsWith("C") ? state.cPerfMode : "STEP EDIT"}</span><span><b>Transport:</b> ${state.playing ? `RUNNING (step ${state.playhead + 1})` : "STOPPED"}</span>`;
+
+      // Bind SVG interactive clicks
+      svgWrap.querySelectorAll("[data-action]").forEach(el => {
+        el.addEventListener("click", () => handleAction(el.getAttribute("data-action")));
+      });
+    }
+
+    function handleAction(action) {
+      if (!action || action === "noop") return;
+      const [cmd, arg] = action.split(":");
+      if (cmd === "step") {
+        const idx = Number(arg);
+        const pat = state.patterns[state.selectedVoice];
+        pat[idx] = (pat[idx] + 1) % 3;
+      } else if (cmd === "selectVoice") {
+        const v = Number(arg);
+        if (state.variant.startsWith("C") && state.cPerfMode === "MUTE") {
+          state.mutes[v] = !state.mutes[v];
+        } else {
+          state.selectedVoice = v;
+        }
+      } else if (cmd === "mute") {
+        const v = Number(arg);
+        state.mutes[v] = !state.mutes[v];
+      } else if (cmd === "bMode") {
+        const v = Number(arg);
+        state.bModes[v] = (state.bModes[v] + 1) % 3;
+      } else if (cmd === "bPunch") {
+        const v = Number(arg);
+        state.bModes[v] = state.bModes[v] === 0 ? 1 : state.bModes[v];
+      } else if (cmd === "cMode") {
+        state.cPerfMode = state.cPerfMode === arg ? "EDIT" : arg;
+      } else if (cmd === "cToggleEdit") {
+        state.cPerfMode = state.cPerfMode === "EDIT" ? "PERF" : "EDIT";
+      } else if (cmd === "cycleSeg") {
+        state.segPreviewIdx = (state.segPreviewIdx + 1) % SEG_PREVIEWS.length;
+      } else if (cmd === "togglePlay") {
+        togglePlay();
+        return;
+      }
+      render();
+    }
+
+    let playTimer = null;
+    function togglePlay() {
+      state.playing = !state.playing;
+      const btn = document.getElementById("togglePlay");
+      btn.textContent = state.playing ? "■ Stop Playhead" : "▶ Preview Playhead";
+      btn.classList.toggle("active", state.playing);
+      if (state.playing) {
+        playTimer = setInterval(() => {
+          state.playhead = (state.playhead + 1) % 16;
+          render();
+        }, 125); // ~120 BPM 16th notes
+      } else {
+        clearInterval(playTimer);
+        playTimer = null;
+      }
+      render();
+    }
+
+    document.getElementById("prevBtn").addEventListener("click", () => {
+      const idx = (ORDER.indexOf(state.variant) + ORDER.length - 1) % ORDER.length;
+      setVariant(ORDER[idx]);
+    });
+    document.getElementById("nextBtn").addEventListener("click", () => {
+      const idx = (ORDER.indexOf(state.variant) + 1) % ORDER.length;
+      setVariant(ORDER[idx]);
+    });
+    document.getElementById("toggleKeepout").addEventListener("click", (e) => {
+      state.showKeepout = !state.showKeepout;
+      e.target.classList.toggle("active", state.showKeepout);
+      render();
+    });
+    document.getElementById("toggleScale").addEventListener("click", (e) => {
+      state.trueScale = !state.trueScale;
+      e.target.textContent = state.trueScale ? "Scale: 1:1 (172.72 mm)" : "Scale: Fit";
+      e.target.classList.toggle("active", state.trueScale);
+      render();
+    });
+    document.getElementById("togglePlay").addEventListener("click", togglePlay);
+
+    window.addEventListener("keydown", (e) => {
+      if (e.target.closest("input, textarea, [contenteditable]")) return;
+      if (e.key === "ArrowLeft") {
+        const idx = (ORDER.indexOf(state.variant) + ORDER.length - 1) % ORDER.length;
+        setVariant(ORDER[idx]);
+      } else if (e.key === "ArrowRight") {
+        const idx = (ORDER.indexOf(state.variant) + 1) % ORDER.length;
+        setVariant(ORDER[idx]);
+      }
+    });
+
+    state.variant = getVariantFromURL();
+    render();
+  </script>
+</body>
+</html>
