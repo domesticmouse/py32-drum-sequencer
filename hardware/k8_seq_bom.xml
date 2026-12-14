@@ -1,0 +1,4331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="D">
+  <design>
+    <source>/Users/brett/Documents/GitHub/py32-drum-sequencer/hardware/k8_seq.py</source>
+    <date>12/14/2026 08:52 PM</date>
+    <tool>SKiDL (3.0.0)</tool>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>"EURORACK_10P"</value>
+      <footprint>Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-2939")
+        (field (name "MPN") "BHD10PHZT")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "PWR -12V")
+      </fields>
+      <libsource lib="Connector_Generic" part=""Conn_02x05_Odd_Even""/>
+    </comp>
+    <comp ref="D1">
+      <value>"1N5819WS"</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        (field (name "LCSC") "C191023")
+        (field (name "MPN") "1N5819WS")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""D_Schottky""/>
+    </comp>
+    <comp ref="D2">
+      <value>"1N5819WS"</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        (field (name "LCSC") "C191023")
+        (field (name "MPN") "1N5819WS")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""D_Schottky""/>
+    </comp>
+    <comp ref="C1">
+      <value>"47uF_35V"</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-6764")
+        (field (name "MPN") "A-6764")
+        (field (name "JLCPCB_Class") "Manual THT")
+      </fields>
+      <libsource lib="Device" part=""C_Polarized""/>
+    </comp>
+    <comp ref="C2">
+      <value>"47uF_35V"</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-6764")
+        (field (name "MPN") "A-6764")
+        (field (name "JLCPCB_Class") "Manual THT")
+      </fields>
+      <libsource lib="Device" part=""C_Polarized""/>
+    </comp>
+    <comp ref="FB1">
+      <value>"BLM18PG121SN1D"</value>
+      <footprint>Inductor_SMD:L_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14709")
+        (field (name "MPN") "BLM18PG121SN1D")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""FerriteBead""/>
+    </comp>
+    <comp ref="FB2">
+      <value>"BLM18PG121SN1D"</value>
+      <footprint>Inductor_SMD:L_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14709")
+        (field (name "MPN") "BLM18PG121SN1D")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""FerriteBead""/>
+    </comp>
+    <comp ref="FB3">
+      <value>"BLM18PG121SN1D"</value>
+      <footprint>Inductor_SMD:L_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14709")
+        (field (name "MPN") "BLM18PG121SN1D")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""FerriteBead""/>
+    </comp>
+    <comp ref="C3">
+      <value>"10uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15850")
+        (field (name "MPN") "CL21A106KAYNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C4">
+      <value>"10uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15850")
+        (field (name "MPN") "CL21A106KAYNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U1">
+      <value>"TPS54302DDCR"</value>
+      <footprint>Package_TO_SOT_SMD:TSOT-23-6</footprint>
+      <fields>
+        (field (name "LCSC") "C311983")
+        (field (name "MPN") "TPS54302DDCR")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Regulator_Switching" part=""TPS54302""/>
+    </comp>
+    <comp ref="L1">
+      <value>"10uH"</value>
+      <footprint>K8_SEQ:K8_Inductor_FXL0530</footprint>
+      <fields>
+        (field (name "LCSC") "C177248")
+        (field (name "MPN") "FXL0530-100-M")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Device" part=""L""/>
+    </comp>
+    <comp ref="C5">
+      <value>"10uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15850")
+        (field (name "MPN") "CL21A106KAYNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C6">
+      <value>"10uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15850")
+        (field (name "MPN") "CL21A106KAYNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C7">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C8">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C9">
+      <value>"22uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C45783")
+        (field (name "MPN") "CL21A226MAQNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C10">
+      <value>"22uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C45783")
+        (field (name "MPN") "CL21A226MAQNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C11">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R1">
+      <value>"75K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23242")
+        (field (name "MPN") "0603WAF7502T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R2">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="F1">
+      <value>"500mA"</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C720075")
+        (field (name "MPN") "JK-nSMD050-30")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Device" part=""Polyfuse""/>
+    </comp>
+    <comp ref="D3">
+      <value>"1N5819WS"</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        (field (name "LCSC") "C191023")
+        (field (name "MPN") "1N5819WS")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""D_Schottky""/>
+    </comp>
+    <comp ref="D4">
+      <value>"1N5819WS"</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        (field (name "LCSC") "C191023")
+        (field (name "MPN") "1N5819WS")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""D_Schottky""/>
+    </comp>
+    <comp ref="U2">
+      <value>"ME6211C33M5G-N"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        (field (name "LCSC") "C82942")
+        (field (name "MPN") "ME6211C33M5G-N")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Regulator_Linear" part=""ME6211C33M5""/>
+    </comp>
+    <comp ref="C12">
+      <value>"1uF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15849")
+        (field (name "MPN") "CL10A105KB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C13">
+      <value>"1uF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15849")
+        (field (name "MPN") "CL10A105KB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C14">
+      <value>"10uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15850")
+        (field (name "MPN") "CL21A106KAYNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C15">
+      <value>"10uF"</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15850")
+        (field (name "MPN") "CL21A106KAYNNNE")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="J2">
+      <value>"TYPE-C-31-M-12"</value>
+      <footprint>Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12</footprint>
+      <fields>
+        (field (name "LCSC") "C165948")
+        (field (name "MPN") "TYPE-C-31-M-12")
+        (field (name "JLCPCB_Class") "Extended")
+        (field (name "Silkscreen") "USB-C")
+      </fields>
+      <libsource lib="Connector" part=""USB_C_Receptacle_USB2.0_16P""/>
+    </comp>
+    <comp ref="R3">
+      <value>"5K1"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23186")
+        (field (name "MPN") "0603WAF5101T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R4">
+      <value>"5K1"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23186")
+        (field (name "MPN") "0603WAF5101T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R5">
+      <value>"1M"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22935")
+        (field (name "MPN") "0603WAF1004T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C16">
+      <value>"10nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C57112")
+        (field (name "MPN") "0603B103K500NT")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R6">
+      <value>"0R_DNP"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="U3">
+      <value>"USBLC6-2SC6"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        (field (name "LCSC") "C2827654")
+        (field (name "MPN") "USBLC6-2SC6")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Power_Protection" part=""USBLC6-2SC6""/>
+    </comp>
+    <comp ref="U4">
+      <value>"CH340X"</value>
+      <footprint>Package_SO:MSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        (field (name "LCSC") "C3035748")
+        (field (name "MPN") "CH340X")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Interface_USB" part=""CH340X""/>
+    </comp>
+    <comp ref="C17">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R7">
+      <value>"1K5"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22843")
+        (field (name "MPN") "0603WAF1501T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R8">
+      <value>"4K7"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23162")
+        (field (name "MPN") "0603WAF4701T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J3">
+      <value>"SWD_5P_RA"</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Horizontal</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-199")
+        (field (name "MPN") "A-199")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "SWD")
+      </fields>
+      <libsource lib="Connector_Generic" part=""Conn_01x05""/>
+    </comp>
+    <comp ref="SW1">
+      <value>"TS-1187A-B-A-B"</value>
+      <footprint>K8_SEQ:K8_SW_Tact_SMD_TS1187A_5.1x5.1mm</footprint>
+      <fields>
+        (field (name "LCSC") "C318884")
+        (field (name "MPN") "TS-1187A-B-A-B")
+        (field (name "JLCPCB_Class") "Basic")
+        (field (name "Silkscreen") "RST")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="SW2">
+      <value>"TS-1187A-B-A-B"</value>
+      <footprint>K8_SEQ:K8_SW_Tact_SMD_TS1187A_5.1x5.1mm</footprint>
+      <fields>
+        (field (name "LCSC") "C318884")
+        (field (name "MPN") "TS-1187A-B-A-B")
+        (field (name "JLCPCB_Class") "Basic")
+        (field (name "Silkscreen") "BOOT0")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="U5">
+      <value>"TL074HIPWR"</value>
+      <footprint>Package_SO:TSSOP-14_4.4x5mm_P0.65mm</footprint>
+      <fields>
+        (field (name "LCSC") "C4370424")
+        (field (name "MPN") "TL074HIPWR")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Amplifier_Operational" part=""TL074""/>
+    </comp>
+    <comp ref="C18">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C19">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U6">
+      <value>"TL074HIPWR"</value>
+      <footprint>Package_SO:TSSOP-14_4.4x5mm_P0.65mm</footprint>
+      <fields>
+        (field (name "LCSC") "C4370424")
+        (field (name "MPN") "TL074HIPWR")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Amplifier_Operational" part=""TL074""/>
+    </comp>
+    <comp ref="C20">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C21">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U7">
+      <value>"TL074HIPWR"</value>
+      <footprint>Package_SO:TSSOP-14_4.4x5mm_P0.65mm</footprint>
+      <fields>
+        (field (name "LCSC") "C4370424")
+        (field (name "MPN") "TL074HIPWR")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Amplifier_Operational" part=""TL074""/>
+    </comp>
+    <comp ref="C22">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C23">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R9">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R10">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R11">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J4">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "BD_TRIG")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R12">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R13">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R14">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J5">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "SD_TRIG")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R15">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R16">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R17">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J6">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "FM_TRIG")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R18">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R19">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R20">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J7">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "HH_TRIG")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R21">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R22">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R23">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J8">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "CLK_OUT")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R24">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C24">
+      <value>"10nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C57112")
+        (field (name "MPN") "0603B103K500NT")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R25">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C25">
+      <value>"1nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C1588")
+        (field (name "MPN") "CL10B102KB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R26">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R27">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R28">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J9">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "BD_ACC")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R29">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C26">
+      <value>"10nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C57112")
+        (field (name "MPN") "0603B103K500NT")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R30">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C27">
+      <value>"1nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C1588")
+        (field (name "MPN") "CL10B102KB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R31">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R32">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R33">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J10">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "SD_ACC")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R34">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C28">
+      <value>"10nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C57112")
+        (field (name "MPN") "0603B103K500NT")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R35">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C29">
+      <value>"1nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C1588")
+        (field (name "MPN") "CL10B102KB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R36">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R37">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R38">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J11">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "FM_ACC")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R39">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C30">
+      <value>"10nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C57112")
+        (field (name "MPN") "0603B103K500NT")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R40">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C31">
+      <value>"1nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C1588")
+        (field (name "MPN") "CL10B102KB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R41">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R42">
+      <value>"22K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C31850")
+        (field (name "MPN") "0603WAF2202T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R43">
+      <value>"1K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C21190")
+        (field (name "MPN") "0603WAF1001T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J12">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "HH_ACC")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="J13">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "CV_IN")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R44">
+      <value>"39K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23153")
+        (field (name "MPN") "0603WAF3902T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R45">
+      <value>"68K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23231")
+        (field (name "MPN") "0603WAF6802T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R46">
+      <value>"2K2"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C4190")
+        (field (name "MPN") "0603WAF2201T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D5">
+      <value>"BAT54S"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        (field (name "LCSC") "C408389")
+        (field (name "MPN") "BAT54S")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Diode" part=""BAT54S""/>
+    </comp>
+    <comp ref="C32">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U8">
+      <value>"74HC14D"</value>
+      <footprint>Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5605")
+        (field (name "MPN") "74HC14D,653")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC14""/>
+    </comp>
+    <comp ref="C33">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="J14">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "CLK_IN")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R47">
+      <value>"100K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25803")
+        (field (name "MPN") "0603WAF1003T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R48">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D6">
+      <value>"BAT54S"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        (field (name "LCSC") "C408389")
+        (field (name "MPN") "BAT54S")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Diode" part=""BAT54S""/>
+    </comp>
+    <comp ref="J15">
+      <value>"WQP-PJ398SM"</value>
+      <footprint>Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7896")
+        (field (name "MPN") "WQP518MA")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "RST_IN")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack2_SwitchT""/>
+    </comp>
+    <comp ref="R49">
+      <value>"100K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25803")
+        (field (name "MPN") "0603WAF1003T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R50">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D7">
+      <value>"BAT54S"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        (field (name "LCSC") "C408389")
+        (field (name "MPN") "BAT54S")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Diode" part=""BAT54S""/>
+    </comp>
+    <comp ref="J16">
+      <value>"WQP419GR"</value>
+      <footprint>K8_SEQ:K8_Jack_3.5mm_QingPu_WQP419GR_Vertical</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7897")
+        (field (name "MPN") "WQP419GR")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "MIDI_OUT")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack3_SwitchTR""/>
+    </comp>
+    <comp ref="R51">
+      <value>"10R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22859")
+        (field (name "MPN") "0603WAF100JT5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R52">
+      <value>"33R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23140")
+        (field (name "MPN") "0603WAF330JT5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="J17">
+      <value>"WQP419GR"</value>
+      <footprint>K8_SEQ:K8_Jack_3.5mm_QingPu_WQP419GR_Vertical</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-7897")
+        (field (name "MPN") "WQP419GR")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "MIDI_IN")
+        (field (name "Notes") "Sleeve isolated/floating per MIDI 1.0 (NPTH panel hole)")
+      </fields>
+      <libsource lib="Connector_Audio" part=""AudioJack3_SwitchTR""/>
+    </comp>
+    <comp ref="U9">
+      <value>"TLP2361"</value>
+      <footprint>Package_SO:SO-5-6_4.55x3.7mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C107626")
+        (field (name "MPN") "TLP2361(TPL,E")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="Isolator" part=""TLP2310""/>
+    </comp>
+    <comp ref="D8">
+      <value>"1N4148WS"</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        (field (name "LCSC") "C2128")
+        (field (name "MPN") "1N4148WS")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""D""/>
+    </comp>
+    <comp ref="R53">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C34">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U10">
+      <value>"74HC595D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5947")
+        (field (name "MPN") "74HC595D,118")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC595""/>
+    </comp>
+    <comp ref="C35">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U11">
+      <value>"74HC595D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5947")
+        (field (name "MPN") "74HC595D,118")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC595""/>
+    </comp>
+    <comp ref="C36">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U12">
+      <value>"74HC595D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5947")
+        (field (name "MPN") "74HC595D,118")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC595""/>
+    </comp>
+    <comp ref="C37">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U13">
+      <value>"74HC595D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5947")
+        (field (name "MPN") "74HC595D,118")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC595""/>
+    </comp>
+    <comp ref="C38">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U14">
+      <value>"74HC595D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5947")
+        (field (name "MPN") "74HC595D,118")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC595""/>
+    </comp>
+    <comp ref="C39">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U15">
+      <value>"74HC595D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5947")
+        (field (name "MPN") "74HC595D,118")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC595""/>
+    </comp>
+    <comp ref="C40">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U16">
+      <value>"74HC595D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5947")
+        (field (name "MPN") "74HC595D,118")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="74xx" part=""74HC595""/>
+    </comp>
+    <comp ref="C41">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R54">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D9">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_BD")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R55">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D10">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_SD")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R56">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D11">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_FM")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R57">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D12">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_HH")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R58">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D13">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S01")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R59">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D14">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S02")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R60">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D15">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S03")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R61">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D16">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S04")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R62">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D17">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S05")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R63">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D18">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S06")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R64">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D19">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S07")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R65">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D20">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S08")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R66">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D21">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S09")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R67">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D22">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S10")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R68">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D23">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S11")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R69">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D24">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S12")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R70">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D25">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S13")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R71">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D26">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S14")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R72">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D27">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S15")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R73">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D28">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_S16")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R74">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D29">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_PLAY")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R75">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D30">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_MUTE")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R76">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D31">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_ROLL")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="R77">
+      <value>"300R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C23025")
+        (field (name "MPN") "0603WAF3000T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="D32">
+      <value>"A-1076_RG"</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-1076")
+        (field (name "MPN") "3ARG4HWC")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "2-pin anti-parallel Red/Green bi-color LED")
+        (field (name "Silkscreen") "LED_ACC")
+      </fields>
+      <libsource lib="Device" part=""LED""/>
+    </comp>
+    <comp ref="DS1">
+      <value>"ESD-036UR3BW-CCS1"</value>
+      <footprint>K8_SEQ:K8_Display_7Seg_3Digit_0.36in_A376</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-376")
+        (field (name "MPN") "ESD-036UR3BW-CCS1")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "Mount in 2x6-pin A-1605 machined SIP socket (~4.2mm)")
+      </fields>
+      <libsource lib="NO_LIB" part=""ESD-036UR3BW-CCS1""/>
+    </comp>
+    <comp ref="R78">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R79">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R80">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R81">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R82">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R83">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R84">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R85">
+      <value>"220R"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C22962")
+        (field (name "MPN") "0603WAF2200T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="Q1">
+      <value>"MMBT3904"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        (field (name "LCSC") "C20526")
+        (field (name "MPN") "MMBT3904")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Transistor_BJT" part=""MMBT3904""/>
+    </comp>
+    <comp ref="R86">
+      <value>"2K2"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C4190")
+        (field (name "MPN") "0603WAF2201T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="Q2">
+      <value>"MMBT3904"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        (field (name "LCSC") "C20526")
+        (field (name "MPN") "MMBT3904")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Transistor_BJT" part=""MMBT3904""/>
+    </comp>
+    <comp ref="R87">
+      <value>"2K2"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C4190")
+        (field (name "MPN") "0603WAF2201T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="Q3">
+      <value>"MMBT3904"</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        (field (name "LCSC") "C20526")
+        (field (name "MPN") "MMBT3904")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Transistor_BJT" part=""MMBT3904""/>
+    </comp>
+    <comp ref="R88">
+      <value>"2K2"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C4190")
+        (field (name "MPN") "0603WAF2201T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="U17">
+      <value>"74HC165D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5613")
+        (field (name "MPN") "74HC165D,653")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="74xx" part=""74HC165""/>
+    </comp>
+    <comp ref="C42">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U18">
+      <value>"74HC165D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5613")
+        (field (name "MPN") "74HC165D,653")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="74xx" part=""74HC165""/>
+    </comp>
+    <comp ref="C43">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U19">
+      <value>"74HC165D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5613")
+        (field (name "MPN") "74HC165D,653")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="74xx" part=""74HC165""/>
+    </comp>
+    <comp ref="C44">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U20">
+      <value>"74HC165D"</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        (field (name "LCSC") "C5613")
+        (field (name "MPN") "74HC165D,653")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="74xx" part=""74HC165""/>
+    </comp>
+    <comp ref="C45">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="R89">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW3">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "BD")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R90">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW4">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "SD")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R91">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW5">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "FM")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R92">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW6">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "HH")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R93">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW7">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S01")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R94">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW8">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S02")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R95">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW9">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S03")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R96">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW10">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S04")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R97">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW11">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S05")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R98">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW12">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S06")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R99">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW13">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S07")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R100">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW14">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S08")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R101">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW15">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S09")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R102">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW16">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S10")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R103">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW17">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S11")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R104">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW18">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S12")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R105">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW19">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S13")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R106">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW20">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S14")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R107">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW21">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S15")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R108">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW22">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "S16")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R109">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW23">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "PLAY")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R110">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW24">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "MUTE")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R111">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW25">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "ROLL")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R112">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW26">
+      <value>"TACT_6x6_9.5mm"</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5146")
+        (field (name "MPN") "A-5146")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "ACC")
+      </fields>
+      <libsource lib="Switch" part=""SW_Push""/>
+    </comp>
+    <comp ref="R113">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R114">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="SW27">
+      <value>"A-6087_SPDT"</value>
+      <footprint>K8_SEQ:K8_SW_Toggle_SPDT_Dailywell_2M_SubMini</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-6087")
+        (field (name "MPN") "2MS1T1B1M2QES")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "PERF/EDIT")
+      </fields>
+      <libsource lib="Switch" part=""SW_SPDT""/>
+    </comp>
+    <comp ref="SW28">
+      <value>"EC11_A6331"</value>
+      <footprint>Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-6331")
+        (field (name "MPN") "RE111F-41B3-15F-20P")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "PARAM")
+      </fields>
+      <libsource lib="Device" part=""RotaryEncoder_Switch""/>
+    </comp>
+    <comp ref="R115">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="R116">
+      <value>"10K"</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C25804")
+        (field (name "MPN") "0603WAF1002T5E")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""R""/>
+    </comp>
+    <comp ref="C46">
+      <value>"10nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C57112")
+        (field (name "MPN") "0603B103K500NT")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C47">
+      <value>"10nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C57112")
+        (field (name "MPN") "0603B103K500NT")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="RV1">
+      <value>"10K_B"</value>
+      <footprint>Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5589")
+        (field (name "MPN") "RD901F-40-15F-B10K")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "TEMPO")
+      </fields>
+      <libsource lib="Device" part=""R_Potentiometer""/>
+    </comp>
+    <comp ref="C48">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="RV2">
+      <value>"10K_B"</value>
+      <footprint>Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5589")
+        (field (name "MPN") "RD901F-40-15F-B10K")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "SWING")
+      </fields>
+      <libsource lib="Device" part=""R_Potentiometer""/>
+    </comp>
+    <comp ref="C49">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="RV3">
+      <value>"10K_B"</value>
+      <footprint>Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_CircularHoles</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-5589")
+        (field (name "MPN") "RD901F-40-15F-B10K")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Silkscreen") "PROB")
+      </fields>
+      <libsource lib="Device" part=""R_Potentiometer""/>
+    </comp>
+    <comp ref="C50">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="U21">
+      <value>"PY32F040C1BT6"</value>
+      <footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <fields>
+        (field (name "LCSC") "C42442610")
+        (field (name "MPN") "PY32F040C1BT6")
+        (field (name "JLCPCB_Class") "Extended")
+      </fields>
+      <libsource lib="NO_LIB" part=""PY32F040C1BT6""/>
+    </comp>
+    <comp ref="C51">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C52">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C53">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C54">
+      <value>"1uF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C15849")
+        (field (name "MPN") "CL10A105KB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C55">
+      <value>"100nF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C14663")
+        (field (name "MPN") "CC0603KRX7R9BB104")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="Y1">
+      <value>"8MHz"</value>
+      <footprint>Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm</footprint>
+      <fields>
+        (field (name "LCSC") "C115962")
+        (field (name "MPN") "X50328MSB2GI")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""Crystal""/>
+    </comp>
+    <comp ref="C56">
+      <value>"33pF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C1663")
+        (field (name "MPN") "CL10C330JB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="C57">
+      <value>"33pF"</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        (field (name "LCSC") "C1663")
+        (field (name "MPN") "CL10C330JB8NNNC")
+        (field (name "JLCPCB_Class") "Basic")
+      </fields>
+      <libsource lib="Device" part=""C""/>
+    </comp>
+    <comp ref="H1">
+      <value>"M3_BUMPER"</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-6594")
+        (field (name "MPN") "A-6594")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "10.0mm nylon standoff internal rear bumper under 2x8 grid")
+      </fields>
+      <libsource lib="Mechanical" part=""MountingHole""/>
+    </comp>
+    <comp ref="H2">
+      <value>"M3_BUMPER"</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        (field (name "Tayda_SKU") "A-6594")
+        (field (name "MPN") "A-6594")
+        (field (name "JLCPCB_Class") "Manual THT")
+        (field (name "Notes") "10.0mm nylon standoff internal rear bumper under 2x8 grid")
+      </fields>
+      <libsource lib="Mechanical" part=""MountingHole""/>
+    </comp>
+  </components>
+  <nets>
+    <net code="0" name="GND">
+      <node ref="J9" pin="S"/>
+      <node ref="J4" pin="TN"/>
+      <node ref="C29" pin="2"/>
+      <node ref="J7" pin="S"/>
+      <node ref="R5" pin="2"/>
+      <node ref="J12" pin="TN"/>
+      <node ref="C34" pin="2"/>
+      <node ref="C35" pin="2"/>
+      <node ref="SW20" pin="2"/>
+      <node ref="R8" pin="2"/>
+      <node ref="J13" pin="S"/>
+      <node ref="U8" pin="7"/>
+      <node ref="J16" pin="S"/>
+      <node ref="U16" pin="13"/>
+      <node ref="U20" pin="10"/>
+      <node ref="C7" pin="2"/>
+      <node ref="J9" pin="TN"/>
+      <node ref="Q3" pin="2"/>
+      <node ref="C20" pin="2"/>
+      <node ref="J7" pin="TN"/>
+      <node ref="C37" pin="2"/>
+      <node ref="C49" pin="2"/>
+      <node ref="C16" pin="2"/>
+      <node ref="J13" pin="TN"/>
+      <node ref="SW7" pin="2"/>
+      <node ref="RV3" pin="1"/>
+      <node ref="C33" pin="2"/>
+      <node ref="C39" pin="2"/>
+      <node ref="C21" pin="2"/>
+      <node ref="U18" pin="15"/>
+      <node ref="SW14" pin="2"/>
+      <node ref="U20" pin="13"/>
+      <node ref="R6" pin="2"/>
+      <node ref="C9" pin="2"/>
+      <node ref="R12" pin="2"/>
+      <node ref="R36" pin="2"/>
+      <node ref="J14" pin="S"/>
+      <node ref="SW21" pin="2"/>
+      <node ref="U20" pin="14"/>
+      <node ref="C41" pin="2"/>
+      <node ref="U20" pin="15"/>
+      <node ref="J2" pin="A1"/>
+      <node ref="J14" pin="TN"/>
+      <node ref="R21" pin="2"/>
+      <node ref="C43" pin="2"/>
+      <node ref="SW27" pin="2"/>
+      <node ref="C50" pin="2"/>
+      <node ref="C56" pin="2"/>
+      <node ref="C10" pin="2"/>
+      <node ref="C3" pin="2"/>
+      <node ref="U11" pin="8"/>
+      <node ref="SW8" pin="2"/>
+      <node ref="C26" pin="2"/>
+      <node ref="J1" pin="3"/>
+      <node ref="C57" pin="2"/>
+      <node ref="C11" pin="2"/>
+      <node ref="J1" pin="4"/>
+      <node ref="C45" pin="2"/>
+      <node ref="SW15" pin="2"/>
+      <node ref="C4" pin="2"/>
+      <node ref="J5" pin="S"/>
+      <node ref="J1" pin="5"/>
+      <node ref="J11" pin="S"/>
+      <node ref="R45" pin="2"/>
+      <node ref="U13" pin="8"/>
+      <node ref="SW22" pin="2"/>
+      <node ref="J1" pin="6"/>
+      <node ref="J3" pin="5"/>
+      <node ref="J5" pin="TN"/>
+      <node ref="J1" pin="7"/>
+      <node ref="J8" pin="S"/>
+      <node ref="C27" pin="2"/>
+      <node ref="J11" pin="TN"/>
+      <node ref="R47" pin="2"/>
+      <node ref="U15" pin="8"/>
+      <node ref="D5" pin="1"/>
+      <node ref="U11" pin="13"/>
+      <node ref="J1" pin="8"/>
+      <node ref="U7" pin="10"/>
+      <node ref="U17" pin="8"/>
+      <node ref="SW9" pin="2"/>
+      <node ref="J2" pin="A12"/>
+      <node ref="SW1" pin="2"/>
+      <node ref="J8" pin="TN"/>
+      <node ref="U7" pin="12"/>
+      <node ref="SW16" pin="2"/>
+      <node ref="J2" pin="B1"/>
+      <node ref="D6" pin="1"/>
+      <node ref="U13" pin="13"/>
+      <node ref="U19" pin="8"/>
+      <node ref="SW23" pin="2"/>
+      <node ref="U21" pin="8"/>
+      <node ref="SW28" pin="C"/>
+      <node ref="R2" pin="2"/>
+      <node ref="U3" pin="2"/>
+      <node ref="U1" pin="1"/>
+      <node ref="R15" pin="2"/>
+      <node ref="R31" pin="2"/>
+      <node ref="C32" pin="2"/>
+      <node ref="U15" pin="13"/>
+      <node ref="SW3" pin="2"/>
+      <node ref="C18" pin="2"/>
+      <node ref="J15" pin="S"/>
+      <node ref="C30" pin="2"/>
+      <node ref="C36" pin="2"/>
+      <node ref="SW10" pin="2"/>
+      <node ref="SW28" pin="S2"/>
+      <node ref="SW17" pin="2"/>
+      <node ref="C19" pin="2"/>
+      <node ref="J15" pin="TN"/>
+      <node ref="C22" pin="2"/>
+      <node ref="C24" pin="2"/>
+      <node ref="C38" pin="2"/>
+      <node ref="U17" pin="15"/>
+      <node ref="SW24" pin="2"/>
+      <node ref="U21" pin="47"/>
+      <node ref="U2" pin="2"/>
+      <node ref="U9" pin="4"/>
+      <node ref="J2" pin="B12"/>
+      <node ref="J6" pin="S"/>
+      <node ref="U4" pin="3"/>
+      <node ref="C23" pin="2"/>
+      <node ref="J10" pin="S"/>
+      <node ref="C31" pin="2"/>
+      <node ref="C40" pin="2"/>
+      <node ref="Q1" pin="2"/>
+      <node ref="U19" pin="15"/>
+      <node ref="SW4" pin="2"/>
+      <node ref="SW11" pin="2"/>
+      <node ref="C42" pin="2"/>
+      <node ref="C51" pin="2"/>
+      <node ref="J6" pin="TN"/>
+      <node ref="J10" pin="TN"/>
+      <node ref="U4" pin="5"/>
+      <node ref="C25" pin="2"/>
+      <node ref="U10" pin="8"/>
+      <node ref="SW18" pin="2"/>
+      <node ref="C46" pin="2"/>
+      <node ref="R49" pin="2"/>
+      <node ref="C44" pin="2"/>
+      <node ref="SW25" pin="2"/>
+      <node ref="C52" pin="2"/>
+      <node ref="C12" pin="2"/>
+      <node ref="U12" pin="8"/>
+      <node ref="C47" pin="2"/>
+      <node ref="R9" pin="2"/>
+      <node ref="R41" pin="2"/>
+      <node ref="SW5" pin="2"/>
+      <node ref="RV1" pin="1"/>
+      <node ref="C53" pin="2"/>
+      <node ref="C13" pin="2"/>
+      <node ref="R3" pin="2"/>
+      <node ref="D7" pin="1"/>
+      <node ref="U14" pin="8"/>
+      <node ref="SW12" pin="2"/>
+      <node ref="U20" pin="3"/>
+      <node ref="R18" pin="2"/>
+      <node ref="U20" pin="4"/>
+      <node ref="R26" pin="2"/>
+      <node ref="U10" pin="13"/>
+      <node ref="Q2" pin="2"/>
+      <node ref="SW19" pin="2"/>
+      <node ref="C54" pin="2"/>
+      <node ref="R4" pin="2"/>
+      <node ref="C28" pin="2"/>
+      <node ref="U16" pin="8"/>
+      <node ref="SW26" pin="2"/>
+      <node ref="U20" pin="5"/>
+      <node ref="U21" pin="23"/>
+      <node ref="C14" pin="2"/>
+      <node ref="U12" pin="13"/>
+      <node ref="U20" pin="6"/>
+      <node ref="C5" pin="2"/>
+      <node ref="C17" pin="2"/>
+      <node ref="U18" pin="8"/>
+      <node ref="C48" pin="2"/>
+      <node ref="C55" pin="2"/>
+      <node ref="C15" pin="2"/>
+      <node ref="C1" pin="2"/>
+      <node ref="J4" pin="S"/>
+      <node ref="J12" pin="S"/>
+      <node ref="SW6" pin="2"/>
+      <node ref="RV2" pin="1"/>
+      <node ref="U20" pin="8"/>
+      <node ref="SW13" pin="2"/>
+      <node ref="C2" pin="1"/>
+      <node ref="U14" pin="13"/>
+      <node ref="C6" pin="2"/>
+    </net>
+    <net code="1" name="+12V_ANA">
+      <node ref="FB1" pin="2"/>
+      <node ref="C18" pin="1"/>
+      <node ref="C22" pin="1"/>
+      <node ref="U5" pin="4"/>
+      <node ref="U7" pin="4"/>
+      <node ref="C3" pin="1"/>
+      <node ref="U6" pin="4"/>
+      <node ref="C20" pin="1"/>
+    </net>
+    <net code="2" name="-12V_ANA">
+      <node ref="C19" pin="1"/>
+      <node ref="C23" pin="1"/>
+      <node ref="U6" pin="11"/>
+      <node ref="C4" pin="1"/>
+      <node ref="C21" pin="1"/>
+      <node ref="U5" pin="11"/>
+      <node ref="U7" pin="11"/>
+      <node ref="FB3" pin="2"/>
+    </net>
+    <net code="3" name="VDD_3V3">
+      <node ref="RV2" pin="3"/>
+      <node ref="R93" pin="1"/>
+      <node ref="U12" pin="16"/>
+      <node ref="C37" pin="1"/>
+      <node ref="R100" pin="1"/>
+      <node ref="R114" pin="1"/>
+      <node ref="U8" pin="14"/>
+      <node ref="U14" pin="16"/>
+      <node ref="R107" pin="1"/>
+      <node ref="C33" pin="1"/>
+      <node ref="C39" pin="1"/>
+      <node ref="R51" pin="1"/>
+      <node ref="U16" pin="16"/>
+      <node ref="U18" pin="16"/>
+      <node ref="R94" pin="1"/>
+      <node ref="C41" pin="1"/>
+      <node ref="RV3" pin="3"/>
+      <node ref="C43" pin="1"/>
+      <node ref="R101" pin="1"/>
+      <node ref="R108" pin="1"/>
+      <node ref="U20" pin="16"/>
+      <node ref="J3" pin="1"/>
+      <node ref="C45" pin="1"/>
+      <node ref="U11" pin="10"/>
+      <node ref="R95" pin="1"/>
+      <node ref="R102" pin="1"/>
+      <node ref="R109" pin="1"/>
+      <node ref="U13" pin="10"/>
+      <node ref="D5" pin="2"/>
+      <node ref="U15" pin="10"/>
+      <node ref="R89" pin="1"/>
+      <node ref="SW2" pin="1"/>
+      <node ref="R96" pin="1"/>
+      <node ref="D6" pin="2"/>
+      <node ref="U11" pin="16"/>
+      <node ref="R103" pin="1"/>
+      <node ref="U21" pin="9"/>
+      <node ref="C36" pin="1"/>
+      <node ref="R110" pin="1"/>
+      <node ref="U13" pin="16"/>
+      <node ref="C38" pin="1"/>
+      <node ref="R90" pin="1"/>
+      <node ref="R115" pin="1"/>
+      <node ref="U15" pin="16"/>
+      <node ref="R97" pin="1"/>
+      <node ref="C40" pin="1"/>
+      <node ref="U17" pin="16"/>
+      <node ref="R104" pin="1"/>
+      <node ref="R116" pin="1"/>
+      <node ref="U21" pin="48"/>
+      <node ref="R111" pin="1"/>
+      <node ref="C42" pin="1"/>
+      <node ref="C51" pin="1"/>
+      <node ref="U9" pin="6"/>
+      <node ref="U19" pin="16"/>
+      <node ref="U2" pin="5"/>
+      <node ref="C44" pin="1"/>
+      <node ref="R91" pin="1"/>
+      <node ref="C52" pin="1"/>
+      <node ref="R98" pin="1"/>
+      <node ref="U4" pin="7"/>
+      <node ref="U10" pin="10"/>
+      <node ref="R105" pin="1"/>
+      <node ref="C53" pin="1"/>
+      <node ref="C13" pin="1"/>
+      <node ref="R112" pin="1"/>
+      <node ref="U12" pin="10"/>
+      <node ref="C54" pin="1"/>
+      <node ref="D7" pin="2"/>
+      <node ref="C14" pin="1"/>
+      <node ref="U4" pin="10"/>
+      <node ref="R92" pin="1"/>
+      <node ref="RV1" pin="3"/>
+      <node ref="R99" pin="1"/>
+      <node ref="C17" pin="1"/>
+      <node ref="U14" pin="10"/>
+      <node ref="U21" pin="24"/>
+      <node ref="C15" pin="1"/>
+      <node ref="R106" pin="1"/>
+      <node ref="U16" pin="10"/>
+      <node ref="R113" pin="1"/>
+      <node ref="U10" pin="16"/>
+      <node ref="C34" pin="1"/>
+      <node ref="C35" pin="1"/>
+    </net>
+    <net code="4" name="VBUS_RAW">
+      <node ref="J2" pin="A9"/>
+      <node ref="U3" pin="5"/>
+      <node ref="F1" pin="1"/>
+      <node ref="J2" pin="B4"/>
+      <node ref="J2" pin="A4"/>
+      <node ref="J2" pin="B9"/>
+    </net>
+    <net code="5" name="USART1_TX">
+      <node ref="U4" pin="9"/>
+      <node ref="U21" pin="30"/>
+    </net>
+    <net code="6" name="USART1_RX">
+      <node ref="U21" pin="31"/>
+      <node ref="U4" pin="8"/>
+    </net>
+    <net code="7" name="MIDI_TX">
+      <node ref="U21" pin="12"/>
+      <node ref="U8" pin="11"/>
+    </net>
+    <net code="8" name="MIDI_RX">
+      <node ref="U9" pin="5"/>
+      <node ref="U21" pin="13"/>
+    </net>
+    <net code="9" name="NRST">
+      <node ref="SW1" pin="1"/>
+      <node ref="C55" pin="1"/>
+      <node ref="J3" pin="4"/>
+      <node ref="R7" pin="2"/>
+      <node ref="U21" pin="7"/>
+    </net>
+    <net code="10" name="BOOT0">
+      <node ref="R8" pin="1"/>
+      <node ref="U4" pin="6"/>
+      <node ref="U21" pin="44"/>
+      <node ref="SW2" pin="2"/>
+    </net>
+    <net code="11" name="SWDIO">
+      <node ref="J3" pin="2"/>
+      <node ref="U21" pin="34"/>
+    </net>
+    <net code="12" name="SWCLK">
+      <node ref="J3" pin="3"/>
+      <node ref="U21" pin="37"/>
+    </net>
+    <net code="13" name="SPI1_SCK">
+      <node ref="U15" pin="11"/>
+      <node ref="U11" pin="11"/>
+      <node ref="U13" pin="11"/>
+      <node ref="U19" pin="2"/>
+      <node ref="U17" pin="2"/>
+      <node ref="U16" pin="11"/>
+      <node ref="U14" pin="11"/>
+      <node ref="U12" pin="11"/>
+      <node ref="U20" pin="2"/>
+      <node ref="U21" pin="39"/>
+      <node ref="U10" pin="11"/>
+      <node ref="U18" pin="2"/>
+    </net>
+    <net code="14" name="SPI1_MISO">
+      <node ref="U21" pin="40"/>
+      <node ref="U17" pin="9"/>
+    </net>
+    <net code="15" name="SPI1_MOSI">
+      <node ref="U10" pin="14"/>
+      <node ref="U21" pin="41"/>
+    </net>
+    <net code="16" name="LED_LATCH">
+      <node ref="U12" pin="12"/>
+      <node ref="U16" pin="12"/>
+      <node ref="U14" pin="12"/>
+      <node ref="U21" pin="42"/>
+      <node ref="U10" pin="12"/>
+      <node ref="U15" pin="12"/>
+      <node ref="U11" pin="12"/>
+      <node ref="U13" pin="12"/>
+    </net>
+    <net code="17" name="BTN_LOAD">
+      <node ref="U20" pin="1"/>
+      <node ref="U18" pin="1"/>
+      <node ref="U21" pin="43"/>
+      <node ref="U19" pin="1"/>
+      <node ref="U17" pin="1"/>
+    </net>
+    <net code="18" name="CLK_IN_MCU">
+      <node ref="U21" pin="20"/>
+      <node ref="U8" pin="4"/>
+    </net>
+    <net code="19" name="RST_IN_MCU">
+      <node ref="U8" pin="8"/>
+      <node ref="U21" pin="21"/>
+    </net>
+    <net code="20" name="CLK_OUT_MCU">
+      <node ref="U21" pin="29"/>
+      <node ref="U6" pin="3"/>
+    </net>
+    <net code="21" name="ENC_A">
+      <node ref="U21" pin="32"/>
+      <node ref="R115" pin="2"/>
+      <node ref="C46" pin="1"/>
+      <node ref="SW28" pin="A"/>
+    </net>
+    <net code="22" name="ENC_B">
+      <node ref="R116" pin="2"/>
+      <node ref="C47" pin="1"/>
+      <node ref="SW28" pin="B"/>
+      <node ref="U21" pin="33"/>
+    </net>
+    <net code="23" name="CV_IN_ADC">
+      <node ref="C32" pin="1"/>
+      <node ref="D5" pin="3"/>
+      <node ref="U21" pin="15"/>
+      <node ref="R46" pin="2"/>
+    </net>
+    <net code="24" name="BD_TRIG_MCU">
+      <node ref="U21" pin="25"/>
+      <node ref="U5" pin="3"/>
+    </net>
+    <net code="25" name="SD_TRIG_MCU">
+      <node ref="U21" pin="26"/>
+      <node ref="U5" pin="5"/>
+    </net>
+    <net code="26" name="FM_TRIG_MCU">
+      <node ref="U5" pin="10"/>
+      <node ref="U21" pin="27"/>
+    </net>
+    <net code="27" name="HH_TRIG_MCU">
+      <node ref="U21" pin="28"/>
+      <node ref="U5" pin="12"/>
+    </net>
+    <net code="28" name="BD_ACC_PWM">
+      <node ref="R24" pin="1"/>
+      <node ref="U21" pin="16"/>
+    </net>
+    <net code="29" name="SD_ACC_PWM">
+      <node ref="U21" pin="17"/>
+      <node ref="R29" pin="1"/>
+    </net>
+    <net code="30" name="FM_ACC_PWM">
+      <node ref="R34" pin="1"/>
+      <node ref="U21" pin="18"/>
+    </net>
+    <net code="31" name="HH_ACC_PWM">
+      <node ref="U21" pin="19"/>
+      <node ref="R39" pin="1"/>
+    </net>
+    <net code="32" name="DIG1_EN">
+      <node ref="U21" pin="45"/>
+      <node ref="R86" pin="1"/>
+    </net>
+    <net code="33" name="DIG2_EN">
+      <node ref="U21" pin="46"/>
+      <node ref="R87" pin="1"/>
+    </net>
+    <net code="34" name="DIG3_EN">
+      <node ref="U21" pin="38"/>
+      <node ref="R88" pin="1"/>
+    </net>
+    <net code="35" name="POT_TEMPO_ADC">
+      <node ref="RV1" pin="2"/>
+      <node ref="U21" pin="10"/>
+      <node ref="C48" pin="1"/>
+    </net>
+    <net code="36" name="POT_SWING_ADC">
+      <node ref="U21" pin="11"/>
+      <node ref="C49" pin="1"/>
+      <node ref="RV2" pin="2"/>
+    </net>
+    <net code="37" name="POT_PROB_ADC">
+      <node ref="C50" pin="1"/>
+      <node ref="U21" pin="14"/>
+      <node ref="RV3" pin="2"/>
+    </net>
+    <net code="38" name="+12V_RAW">
+      <node ref="D1" pin="2"/>
+      <node ref="J1" pin="10"/>
+      <node ref="J1" pin="9"/>
+    </net>
+    <net code="39" name="-12V_RAW">
+      <node ref="D2" pin="1"/>
+      <node ref="J1" pin="2"/>
+      <node ref="J1" pin="1"/>
+    </net>
+    <net code="40" name="+12V_PROT">
+      <node ref="FB2" pin="1"/>
+      <node ref="FB1" pin="1"/>
+      <node ref="D1" pin="1"/>
+      <node ref="C1" pin="1"/>
+    </net>
+    <net code="41" name="-12V_PROT">
+      <node ref="D2" pin="2"/>
+      <node ref="C2" pin="2"/>
+      <node ref="FB3" pin="1"/>
+    </net>
+    <net code="42" name="+12V_DIG">
+      <node ref="U1" pin="5"/>
+      <node ref="U1" pin="3"/>
+      <node ref="C7" pin="1"/>
+      <node ref="C6" pin="1"/>
+      <node ref="C5" pin="1"/>
+      <node ref="FB2" pin="2"/>
+    </net>
+    <net code="43" name="+5V_BUCK">
+      <node ref="L1" pin="2"/>
+      <node ref="R1" pin="1"/>
+      <node ref="C11" pin="1"/>
+      <node ref="D3" pin="2"/>
+      <node ref="C10" pin="1"/>
+      <node ref="C9" pin="1"/>
+    </net>
+    <net code="44" name="VBUS_FUSED">
+      <node ref="D4" pin="2"/>
+      <node ref="F1" pin="2"/>
+    </net>
+    <net code="45" name="+5V_OR">
+      <node ref="D4" pin="1"/>
+      <node ref="D3" pin="1"/>
+      <node ref="U2" pin="3"/>
+      <node ref="U2" pin="1"/>
+      <node ref="C12" pin="1"/>
+    </net>
+    <net code="46" name="BUCK_SW">
+      <node ref="C8" pin="1"/>
+      <node ref="U1" pin="2"/>
+      <node ref="L1" pin="1"/>
+    </net>
+    <net code="47" name="BUCK_BOOT">
+      <node ref="C8" pin="2"/>
+      <node ref="U1" pin="6"/>
+    </net>
+    <net code="48" name="BUCK_FB">
+      <node ref="U1" pin="4"/>
+      <node ref="R2" pin="1"/>
+      <node ref="R1" pin="2"/>
+    </net>
+    <net code="49" name="USB_DP">
+      <node ref="J2" pin="B6"/>
+      <node ref="U4" pin="1"/>
+      <node ref="U3" pin="1"/>
+      <node ref="J2" pin="A6"/>
+      <node ref="U3" pin="6"/>
+    </net>
+    <net code="50" name="USB_DN">
+      <node ref="J2" pin="B7"/>
+      <node ref="U3" pin="4"/>
+      <node ref="U4" pin="2"/>
+      <node ref="J2" pin="A7"/>
+      <node ref="U3" pin="3"/>
+    </net>
+    <net code="51" name="USB_SHIELD">
+      <node ref="R5" pin="1"/>
+      <node ref="R6" pin="1"/>
+      <node ref="C16" pin="1"/>
+      <node ref="J2" pin="SH"/>
+    </net>
+    <net code="52" name="N$7">
+      <node ref="R3" pin="1"/>
+      <node ref="J2" pin="A5"/>
+    </net>
+    <net code="53" name="N$8">
+      <node ref="J2" pin="B5"/>
+      <node ref="R4" pin="1"/>
+    </net>
+    <net code="54" name="N$11">
+      <node ref="R7" pin="1"/>
+      <node ref="U4" pin="4"/>
+    </net>
+    <net code="55" name="BD_TRIG_OP">
+      <node ref="U5" pin="1"/>
+      <node ref="R10" pin="1"/>
+      <node ref="R11" pin="1"/>
+    </net>
+    <net code="56" name="BD_TRIG_FB">
+      <node ref="R10" pin="2"/>
+      <node ref="R9" pin="1"/>
+      <node ref="U5" pin="2"/>
+    </net>
+    <net code="57" name="BD_TRIG">
+      <node ref="J4" pin="T"/>
+      <node ref="R11" pin="2"/>
+    </net>
+    <net code="58" name="SD_TRIG_OP">
+      <node ref="U5" pin="7"/>
+      <node ref="R14" pin="1"/>
+      <node ref="R13" pin="1"/>
+    </net>
+    <net code="59" name="SD_TRIG_FB">
+      <node ref="U5" pin="6"/>
+      <node ref="R13" pin="2"/>
+      <node ref="R12" pin="1"/>
+    </net>
+    <net code="60" name="SD_TRIG">
+      <node ref="J5" pin="T"/>
+      <node ref="R14" pin="2"/>
+    </net>
+    <net code="61" name="FM_TRIG_OP">
+      <node ref="R16" pin="1"/>
+      <node ref="U5" pin="8"/>
+      <node ref="R17" pin="1"/>
+    </net>
+    <net code="62" name="FM_TRIG_FB">
+      <node ref="R16" pin="2"/>
+      <node ref="U5" pin="9"/>
+      <node ref="R15" pin="1"/>
+    </net>
+    <net code="63" name="FM_TRIG">
+      <node ref="J6" pin="T"/>
+      <node ref="R17" pin="2"/>
+    </net>
+    <net code="64" name="HH_TRIG_OP">
+      <node ref="U5" pin="14"/>
+      <node ref="R20" pin="1"/>
+      <node ref="R19" pin="1"/>
+    </net>
+    <net code="65" name="HH_TRIG_FB">
+      <node ref="R19" pin="2"/>
+      <node ref="U5" pin="13"/>
+      <node ref="R18" pin="1"/>
+    </net>
+    <net code="66" name="HH_TRIG">
+      <node ref="R20" pin="2"/>
+      <node ref="J7" pin="T"/>
+    </net>
+    <net code="67" name="CLK_OUT_OP">
+      <node ref="R23" pin="1"/>
+      <node ref="R22" pin="1"/>
+      <node ref="U6" pin="1"/>
+    </net>
+    <net code="68" name="CLK_OUT_FB">
+      <node ref="R22" pin="2"/>
+      <node ref="U6" pin="2"/>
+      <node ref="R21" pin="1"/>
+    </net>
+    <net code="69" name="CLK_OUT">
+      <node ref="J8" pin="T"/>
+      <node ref="R23" pin="2"/>
+    </net>
+    <net code="70" name="BD_ACC_RC1">
+      <node ref="R25" pin="1"/>
+      <node ref="C24" pin="1"/>
+      <node ref="R24" pin="2"/>
+    </net>
+    <net code="71" name="BD_ACC_FILT">
+      <node ref="U6" pin="5"/>
+      <node ref="C25" pin="1"/>
+      <node ref="R25" pin="2"/>
+    </net>
+    <net code="72" name="BD_ACC_OP">
+      <node ref="U6" pin="7"/>
+      <node ref="R28" pin="1"/>
+      <node ref="R27" pin="1"/>
+    </net>
+    <net code="73" name="BD_ACC_FB">
+      <node ref="R26" pin="1"/>
+      <node ref="U6" pin="6"/>
+      <node ref="R27" pin="2"/>
+    </net>
+    <net code="74" name="BD_ACC">
+      <node ref="J9" pin="T"/>
+      <node ref="R28" pin="2"/>
+    </net>
+    <net code="75" name="SD_ACC_RC1">
+      <node ref="R30" pin="1"/>
+      <node ref="C26" pin="1"/>
+      <node ref="R29" pin="2"/>
+    </net>
+    <net code="76" name="SD_ACC_FILT">
+      <node ref="C27" pin="1"/>
+      <node ref="R30" pin="2"/>
+      <node ref="U6" pin="10"/>
+    </net>
+    <net code="77" name="SD_ACC_OP">
+      <node ref="U6" pin="8"/>
+      <node ref="R32" pin="1"/>
+      <node ref="R33" pin="1"/>
+    </net>
+    <net code="78" name="SD_ACC_FB">
+      <node ref="R32" pin="2"/>
+      <node ref="R31" pin="1"/>
+      <node ref="U6" pin="9"/>
+    </net>
+    <net code="79" name="SD_ACC">
+      <node ref="J10" pin="T"/>
+      <node ref="R33" pin="2"/>
+    </net>
+    <net code="80" name="FM_ACC_RC1">
+      <node ref="R35" pin="1"/>
+      <node ref="C28" pin="1"/>
+      <node ref="R34" pin="2"/>
+    </net>
+    <net code="81" name="FM_ACC_FILT">
+      <node ref="C29" pin="1"/>
+      <node ref="R35" pin="2"/>
+      <node ref="U6" pin="12"/>
+    </net>
+    <net code="82" name="FM_ACC_OP">
+      <node ref="U6" pin="14"/>
+      <node ref="R38" pin="1"/>
+      <node ref="R37" pin="1"/>
+    </net>
+    <net code="83" name="FM_ACC_FB">
+      <node ref="R36" pin="1"/>
+      <node ref="U6" pin="13"/>
+      <node ref="R37" pin="2"/>
+    </net>
+    <net code="84" name="FM_ACC">
+      <node ref="J11" pin="T"/>
+      <node ref="R38" pin="2"/>
+    </net>
+    <net code="85" name="HH_ACC_RC1">
+      <node ref="R40" pin="1"/>
+      <node ref="C30" pin="1"/>
+      <node ref="R39" pin="2"/>
+    </net>
+    <net code="86" name="HH_ACC_FILT">
+      <node ref="C31" pin="1"/>
+      <node ref="R40" pin="2"/>
+      <node ref="U7" pin="3"/>
+    </net>
+    <net code="87" name="HH_ACC_OP">
+      <node ref="U7" pin="1"/>
+      <node ref="R42" pin="1"/>
+      <node ref="R43" pin="1"/>
+    </net>
+    <net code="88" name="HH_ACC_FB">
+      <node ref="R42" pin="2"/>
+      <node ref="R41" pin="1"/>
+      <node ref="U7" pin="2"/>
+    </net>
+    <net code="89" name="HH_ACC">
+      <node ref="J12" pin="T"/>
+      <node ref="R43" pin="2"/>
+    </net>
+    <net code="90" name="CV_IN_RAW">
+      <node ref="J13" pin="T"/>
+      <node ref="R44" pin="1"/>
+    </net>
+    <net code="91" name="CV_IN_DIV">
+      <node ref="R45" pin="1"/>
+      <node ref="R44" pin="2"/>
+      <node ref="U7" pin="5"/>
+    </net>
+    <net code="92" name="CV_IN_BUF">
+      <node ref="R46" pin="1"/>
+      <node ref="U7" pin="7"/>
+      <node ref="U7" pin="6"/>
+    </net>
+    <net code="93" name="TL074_SPARE_10">
+      <node ref="U7" pin="9"/>
+      <node ref="U7" pin="8"/>
+    </net>
+    <net code="94" name="TL074_SPARE_11">
+      <node ref="U7" pin="14"/>
+      <node ref="U7" pin="13"/>
+    </net>
+    <net code="95" name="CLK_IN_RAW">
+      <node ref="R47" pin="1"/>
+      <node ref="J14" pin="T"/>
+      <node ref="R48" pin="1"/>
+    </net>
+    <net code="96" name="CLK_IN_CLAMP">
+      <node ref="D6" pin="3"/>
+      <node ref="R48" pin="2"/>
+      <node ref="U8" pin="1"/>
+    </net>
+    <net code="97" name="CLK_IN_INV">
+      <node ref="U8" pin="3"/>
+      <node ref="U8" pin="2"/>
+    </net>
+    <net code="98" name="RST_IN_RAW">
+      <node ref="J15" pin="T"/>
+      <node ref="R50" pin="1"/>
+      <node ref="R49" pin="1"/>
+    </net>
+    <net code="99" name="RST_IN_CLAMP">
+      <node ref="R50" pin="2"/>
+      <node ref="U8" pin="5"/>
+      <node ref="D7" pin="3"/>
+    </net>
+    <net code="100" name="RST_IN_INV">
+      <node ref="U8" pin="6"/>
+      <node ref="U8" pin="9"/>
+    </net>
+    <net code="101" name="MIDI_TX_INV">
+      <node ref="U8" pin="13"/>
+      <node ref="U8" pin="10"/>
+    </net>
+    <net code="102" name="MIDI_TX_BUF">
+      <node ref="U8" pin="12"/>
+      <node ref="R52" pin="1"/>
+    </net>
+    <net code="103" name="N$12">
+      <node ref="R51" pin="2"/>
+      <node ref="J16" pin="R"/>
+    </net>
+    <net code="104" name="N$13">
+      <node ref="J16" pin="T"/>
+      <node ref="R52" pin="2"/>
+    </net>
+    <net code="105" name="MIDI_IN_OPTO_A">
+      <node ref="U9" pin="1"/>
+      <node ref="D8" pin="1"/>
+      <node ref="R53" pin="2"/>
+    </net>
+    <net code="106" name="MIDI_IN_OPTO_K">
+      <node ref="J17" pin="T"/>
+      <node ref="D8" pin="2"/>
+      <node ref="U9" pin="3"/>
+    </net>
+    <net code="107" name="N$14">
+      <node ref="J17" pin="R"/>
+      <node ref="R53" pin="1"/>
+    </net>
+    <net code="108" name="SR595_CHAIN_1_2">
+      <node ref="U10" pin="9"/>
+      <node ref="U11" pin="14"/>
+    </net>
+    <net code="109" name="SR595_CHAIN_2_3">
+      <node ref="U11" pin="9"/>
+      <node ref="U12" pin="14"/>
+    </net>
+    <net code="110" name="SR595_CHAIN_3_4">
+      <node ref="U12" pin="9"/>
+      <node ref="U13" pin="14"/>
+    </net>
+    <net code="111" name="SR595_CHAIN_4_5">
+      <node ref="U13" pin="9"/>
+      <node ref="U14" pin="14"/>
+    </net>
+    <net code="112" name="SR595_CHAIN_5_6">
+      <node ref="U14" pin="9"/>
+      <node ref="U15" pin="14"/>
+    </net>
+    <net code="113" name="SR595_CHAIN_6_7">
+      <node ref="U16" pin="14"/>
+      <node ref="U15" pin="9"/>
+    </net>
+    <net code="114" name="N$15">
+      <node ref="R54" pin="1"/>
+      <node ref="U10" pin="15"/>
+    </net>
+    <net code="115" name="N$16">
+      <node ref="D9" pin="1"/>
+      <node ref="R54" pin="2"/>
+    </net>
+    <net code="116" name="N$17">
+      <node ref="U10" pin="1"/>
+      <node ref="D9" pin="2"/>
+    </net>
+    <net code="117" name="N$18">
+      <node ref="R55" pin="1"/>
+      <node ref="U10" pin="2"/>
+    </net>
+    <net code="118" name="N$19">
+      <node ref="R55" pin="2"/>
+      <node ref="D10" pin="1"/>
+    </net>
+    <net code="119" name="N$20">
+      <node ref="U10" pin="3"/>
+      <node ref="D10" pin="2"/>
+    </net>
+    <net code="120" name="N$21">
+      <node ref="U10" pin="4"/>
+      <node ref="R56" pin="1"/>
+    </net>
+    <net code="121" name="N$22">
+      <node ref="D11" pin="1"/>
+      <node ref="R56" pin="2"/>
+    </net>
+    <net code="122" name="N$23">
+      <node ref="U10" pin="5"/>
+      <node ref="D11" pin="2"/>
+    </net>
+    <net code="123" name="N$24">
+      <node ref="R57" pin="1"/>
+      <node ref="U10" pin="6"/>
+    </net>
+    <net code="124" name="N$25">
+      <node ref="D12" pin="1"/>
+      <node ref="R57" pin="2"/>
+    </net>
+    <net code="125" name="N$26">
+      <node ref="D12" pin="2"/>
+      <node ref="U10" pin="7"/>
+    </net>
+    <net code="126" name="N$27">
+      <node ref="U11" pin="15"/>
+      <node ref="R58" pin="1"/>
+    </net>
+    <net code="127" name="N$28">
+      <node ref="D13" pin="1"/>
+      <node ref="R58" pin="2"/>
+    </net>
+    <net code="128" name="N$29">
+      <node ref="D13" pin="2"/>
+      <node ref="U11" pin="1"/>
+    </net>
+    <net code="129" name="N$30">
+      <node ref="U11" pin="2"/>
+      <node ref="R59" pin="1"/>
+    </net>
+    <net code="130" name="N$31">
+      <node ref="D14" pin="1"/>
+      <node ref="R59" pin="2"/>
+    </net>
+    <net code="131" name="N$32">
+      <node ref="U11" pin="3"/>
+      <node ref="D14" pin="2"/>
+    </net>
+    <net code="132" name="N$33">
+      <node ref="R60" pin="1"/>
+      <node ref="U11" pin="4"/>
+    </net>
+    <net code="133" name="N$34">
+      <node ref="D15" pin="1"/>
+      <node ref="R60" pin="2"/>
+    </net>
+    <net code="134" name="N$35">
+      <node ref="D15" pin="2"/>
+      <node ref="U11" pin="5"/>
+    </net>
+    <net code="135" name="N$36">
+      <node ref="U11" pin="6"/>
+      <node ref="R61" pin="1"/>
+    </net>
+    <net code="136" name="N$37">
+      <node ref="D16" pin="1"/>
+      <node ref="R61" pin="2"/>
+    </net>
+    <net code="137" name="N$38">
+      <node ref="D16" pin="2"/>
+      <node ref="U11" pin="7"/>
+    </net>
+    <net code="138" name="N$39">
+      <node ref="U12" pin="15"/>
+      <node ref="R62" pin="1"/>
+    </net>
+    <net code="139" name="N$40">
+      <node ref="D17" pin="1"/>
+      <node ref="R62" pin="2"/>
+    </net>
+    <net code="140" name="N$41">
+      <node ref="U12" pin="1"/>
+      <node ref="D17" pin="2"/>
+    </net>
+    <net code="141" name="N$42">
+      <node ref="R63" pin="1"/>
+      <node ref="U12" pin="2"/>
+    </net>
+    <net code="142" name="N$43">
+      <node ref="D18" pin="1"/>
+      <node ref="R63" pin="2"/>
+    </net>
+    <net code="143" name="N$44">
+      <node ref="D18" pin="2"/>
+      <node ref="U12" pin="3"/>
+    </net>
+    <net code="144" name="N$45">
+      <node ref="U12" pin="4"/>
+      <node ref="R64" pin="1"/>
+    </net>
+    <net code="145" name="N$46">
+      <node ref="D19" pin="1"/>
+      <node ref="R64" pin="2"/>
+    </net>
+    <net code="146" name="N$47">
+      <node ref="D19" pin="2"/>
+      <node ref="U12" pin="5"/>
+    </net>
+    <net code="147" name="N$48">
+      <node ref="U12" pin="6"/>
+      <node ref="R65" pin="1"/>
+    </net>
+    <net code="148" name="N$49">
+      <node ref="D20" pin="1"/>
+      <node ref="R65" pin="2"/>
+    </net>
+    <net code="149" name="N$50">
+      <node ref="U12" pin="7"/>
+      <node ref="D20" pin="2"/>
+    </net>
+    <net code="150" name="N$51">
+      <node ref="R66" pin="1"/>
+      <node ref="U13" pin="15"/>
+    </net>
+    <net code="151" name="N$52">
+      <node ref="D21" pin="1"/>
+      <node ref="R66" pin="2"/>
+    </net>
+    <net code="152" name="N$53">
+      <node ref="U13" pin="1"/>
+      <node ref="D21" pin="2"/>
+    </net>
+    <net code="153" name="N$54">
+      <node ref="U13" pin="2"/>
+      <node ref="R67" pin="1"/>
+    </net>
+    <net code="154" name="N$55">
+      <node ref="R67" pin="2"/>
+      <node ref="D22" pin="1"/>
+    </net>
+    <net code="155" name="N$56">
+      <node ref="U13" pin="3"/>
+      <node ref="D22" pin="2"/>
+    </net>
+    <net code="156" name="N$57">
+      <node ref="R68" pin="1"/>
+      <node ref="U13" pin="4"/>
+    </net>
+    <net code="157" name="N$58">
+      <node ref="D23" pin="1"/>
+      <node ref="R68" pin="2"/>
+    </net>
+    <net code="158" name="N$59">
+      <node ref="U13" pin="5"/>
+      <node ref="D23" pin="2"/>
+    </net>
+    <net code="159" name="N$60">
+      <node ref="R69" pin="1"/>
+      <node ref="U13" pin="6"/>
+    </net>
+    <net code="160" name="N$61">
+      <node ref="D24" pin="1"/>
+      <node ref="R69" pin="2"/>
+    </net>
+    <net code="161" name="N$62">
+      <node ref="D24" pin="2"/>
+      <node ref="U13" pin="7"/>
+    </net>
+    <net code="162" name="N$63">
+      <node ref="U14" pin="15"/>
+      <node ref="R70" pin="1"/>
+    </net>
+    <net code="163" name="N$64">
+      <node ref="D25" pin="1"/>
+      <node ref="R70" pin="2"/>
+    </net>
+    <net code="164" name="N$65">
+      <node ref="U14" pin="1"/>
+      <node ref="D25" pin="2"/>
+    </net>
+    <net code="165" name="N$66">
+      <node ref="R71" pin="1"/>
+      <node ref="U14" pin="2"/>
+    </net>
+    <net code="166" name="N$67">
+      <node ref="D26" pin="1"/>
+      <node ref="R71" pin="2"/>
+    </net>
+    <net code="167" name="N$68">
+      <node ref="D26" pin="2"/>
+      <node ref="U14" pin="3"/>
+    </net>
+    <net code="168" name="N$69">
+      <node ref="R72" pin="1"/>
+      <node ref="U14" pin="4"/>
+    </net>
+    <net code="169" name="N$70">
+      <node ref="D27" pin="1"/>
+      <node ref="R72" pin="2"/>
+    </net>
+    <net code="170" name="N$71">
+      <node ref="U14" pin="5"/>
+      <node ref="D27" pin="2"/>
+    </net>
+    <net code="171" name="N$72">
+      <node ref="U14" pin="6"/>
+      <node ref="R73" pin="1"/>
+    </net>
+    <net code="172" name="N$73">
+      <node ref="D28" pin="1"/>
+      <node ref="R73" pin="2"/>
+    </net>
+    <net code="173" name="N$74">
+      <node ref="D28" pin="2"/>
+      <node ref="U14" pin="7"/>
+    </net>
+    <net code="174" name="N$75">
+      <node ref="U15" pin="15"/>
+      <node ref="R74" pin="1"/>
+    </net>
+    <net code="175" name="N$76">
+      <node ref="D29" pin="1"/>
+      <node ref="R74" pin="2"/>
+    </net>
+    <net code="176" name="N$77">
+      <node ref="D29" pin="2"/>
+      <node ref="U15" pin="1"/>
+    </net>
+    <net code="177" name="N$78">
+      <node ref="U15" pin="2"/>
+      <node ref="R75" pin="1"/>
+    </net>
+    <net code="178" name="N$79">
+      <node ref="D30" pin="1"/>
+      <node ref="R75" pin="2"/>
+    </net>
+    <net code="179" name="N$80">
+      <node ref="D30" pin="2"/>
+      <node ref="U15" pin="3"/>
+    </net>
+    <net code="180" name="N$81">
+      <node ref="U15" pin="4"/>
+      <node ref="R76" pin="1"/>
+    </net>
+    <net code="181" name="N$82">
+      <node ref="D31" pin="1"/>
+      <node ref="R76" pin="2"/>
+    </net>
+    <net code="182" name="N$83">
+      <node ref="U15" pin="5"/>
+      <node ref="D31" pin="2"/>
+    </net>
+    <net code="183" name="N$84">
+      <node ref="U15" pin="6"/>
+      <node ref="R77" pin="1"/>
+    </net>
+    <net code="184" name="N$85">
+      <node ref="D32" pin="1"/>
+      <node ref="R77" pin="2"/>
+    </net>
+    <net code="185" name="N$86">
+      <node ref="U15" pin="7"/>
+      <node ref="D32" pin="2"/>
+    </net>
+    <net code="186" name="N$87">
+      <node ref="U16" pin="15"/>
+      <node ref="R78" pin="1"/>
+    </net>
+    <net code="187" name="N$88">
+      <node ref="R78" pin="2"/>
+      <node ref="DS1" pin="11"/>
+    </net>
+    <net code="188" name="N$89">
+      <node ref="R79" pin="1"/>
+      <node ref="U16" pin="1"/>
+    </net>
+    <net code="189" name="N$90">
+      <node ref="DS1" pin="7"/>
+      <node ref="R79" pin="2"/>
+    </net>
+    <net code="190" name="N$91">
+      <node ref="U16" pin="2"/>
+      <node ref="R80" pin="1"/>
+    </net>
+    <net code="191" name="N$92">
+      <node ref="R80" pin="2"/>
+      <node ref="DS1" pin="4"/>
+    </net>
+    <net code="192" name="N$93">
+      <node ref="U16" pin="3"/>
+      <node ref="R81" pin="1"/>
+    </net>
+    <net code="193" name="N$94">
+      <node ref="R81" pin="2"/>
+      <node ref="DS1" pin="2"/>
+    </net>
+    <net code="194" name="N$95">
+      <node ref="R82" pin="1"/>
+      <node ref="U16" pin="4"/>
+    </net>
+    <net code="195" name="N$96">
+      <node ref="DS1" pin="1"/>
+      <node ref="R82" pin="2"/>
+    </net>
+    <net code="196" name="N$97">
+      <node ref="U16" pin="5"/>
+      <node ref="R83" pin="1"/>
+    </net>
+    <net code="197" name="N$98">
+      <node ref="R83" pin="2"/>
+      <node ref="DS1" pin="10"/>
+    </net>
+    <net code="198" name="N$99">
+      <node ref="R84" pin="1"/>
+      <node ref="U16" pin="6"/>
+    </net>
+    <net code="199" name="N$100">
+      <node ref="DS1" pin="5"/>
+      <node ref="R84" pin="2"/>
+    </net>
+    <net code="200" name="N$101">
+      <node ref="R85" pin="1"/>
+      <node ref="U16" pin="7"/>
+    </net>
+    <net code="201" name="N$102">
+      <node ref="R85" pin="2"/>
+      <node ref="DS1" pin="3"/>
+    </net>
+    <net code="202" name="N$103">
+      <node ref="Q1" pin="1"/>
+      <node ref="R86" pin="2"/>
+    </net>
+    <net code="203" name="N$104">
+      <node ref="DS1" pin="12"/>
+      <node ref="Q1" pin="3"/>
+    </net>
+    <net code="204" name="N$105">
+      <node ref="Q2" pin="1"/>
+      <node ref="R87" pin="2"/>
+    </net>
+    <net code="205" name="N$106">
+      <node ref="DS1" pin="9"/>
+      <node ref="Q2" pin="3"/>
+    </net>
+    <net code="206" name="N$107">
+      <node ref="Q3" pin="1"/>
+      <node ref="R88" pin="2"/>
+    </net>
+    <net code="207" name="N$108">
+      <node ref="Q3" pin="3"/>
+      <node ref="DS1" pin="8"/>
+    </net>
+    <net code="208" name="SR165_CHAIN_4_3">
+      <node ref="U19" pin="10"/>
+      <node ref="U20" pin="9"/>
+    </net>
+    <net code="209" name="SR165_CHAIN_3_2">
+      <node ref="U19" pin="9"/>
+      <node ref="U18" pin="10"/>
+    </net>
+    <net code="210" name="SR165_CHAIN_2_1">
+      <node ref="U18" pin="9"/>
+      <node ref="U17" pin="10"/>
+    </net>
+    <net code="211" name="SW_BD">
+      <node ref="SW3" pin="1"/>
+      <node ref="U17" pin="11"/>
+      <node ref="R89" pin="2"/>
+    </net>
+    <net code="212" name="SW_SD">
+      <node ref="SW4" pin="1"/>
+      <node ref="R90" pin="2"/>
+      <node ref="U17" pin="12"/>
+    </net>
+    <net code="213" name="SW_FM">
+      <node ref="R91" pin="2"/>
+      <node ref="U17" pin="13"/>
+      <node ref="SW5" pin="1"/>
+    </net>
+    <net code="214" name="SW_HH">
+      <node ref="U17" pin="14"/>
+      <node ref="SW6" pin="1"/>
+      <node ref="R92" pin="2"/>
+    </net>
+    <net code="215" name="SW_S01">
+      <node ref="SW7" pin="1"/>
+      <node ref="R93" pin="2"/>
+      <node ref="U17" pin="3"/>
+    </net>
+    <net code="216" name="SW_S02">
+      <node ref="SW8" pin="1"/>
+      <node ref="U17" pin="4"/>
+      <node ref="R94" pin="2"/>
+    </net>
+    <net code="217" name="SW_S03">
+      <node ref="R95" pin="2"/>
+      <node ref="U17" pin="5"/>
+      <node ref="SW9" pin="1"/>
+    </net>
+    <net code="218" name="SW_S04">
+      <node ref="U17" pin="6"/>
+      <node ref="SW10" pin="1"/>
+      <node ref="R96" pin="2"/>
+    </net>
+    <net code="219" name="SW_S05">
+      <node ref="U18" pin="11"/>
+      <node ref="SW11" pin="1"/>
+      <node ref="R97" pin="2"/>
+    </net>
+    <net code="220" name="SW_S06">
+      <node ref="SW12" pin="1"/>
+      <node ref="R98" pin="2"/>
+      <node ref="U18" pin="12"/>
+    </net>
+    <net code="221" name="SW_S07">
+      <node ref="U18" pin="13"/>
+      <node ref="SW13" pin="1"/>
+      <node ref="R99" pin="2"/>
+    </net>
+    <net code="222" name="SW_S08">
+      <node ref="U18" pin="14"/>
+      <node ref="SW14" pin="1"/>
+      <node ref="R100" pin="2"/>
+    </net>
+    <net code="223" name="SW_S09">
+      <node ref="U18" pin="3"/>
+      <node ref="SW15" pin="1"/>
+      <node ref="R101" pin="2"/>
+    </net>
+    <net code="224" name="SW_S10">
+      <node ref="SW16" pin="1"/>
+      <node ref="R102" pin="2"/>
+      <node ref="U18" pin="4"/>
+    </net>
+    <net code="225" name="SW_S11">
+      <node ref="U18" pin="5"/>
+      <node ref="SW17" pin="1"/>
+      <node ref="R103" pin="2"/>
+    </net>
+    <net code="226" name="SW_S12">
+      <node ref="U18" pin="6"/>
+      <node ref="SW18" pin="1"/>
+      <node ref="R104" pin="2"/>
+    </net>
+    <net code="227" name="SW_S13">
+      <node ref="SW19" pin="1"/>
+      <node ref="R105" pin="2"/>
+      <node ref="U19" pin="11"/>
+    </net>
+    <net code="228" name="SW_S14">
+      <node ref="U19" pin="12"/>
+      <node ref="SW20" pin="1"/>
+      <node ref="R106" pin="2"/>
+    </net>
+    <net code="229" name="SW_S15">
+      <node ref="R107" pin="2"/>
+      <node ref="SW21" pin="1"/>
+      <node ref="U19" pin="13"/>
+    </net>
+    <net code="230" name="SW_S16">
+      <node ref="SW22" pin="1"/>
+      <node ref="R108" pin="2"/>
+      <node ref="U19" pin="14"/>
+    </net>
+    <net code="231" name="SW_PLAY">
+      <node ref="U19" pin="3"/>
+      <node ref="SW23" pin="1"/>
+      <node ref="R109" pin="2"/>
+    </net>
+    <net code="232" name="SW_MUTE">
+      <node ref="SW24" pin="1"/>
+      <node ref="R110" pin="2"/>
+      <node ref="U19" pin="4"/>
+    </net>
+    <net code="233" name="SW_ROLL">
+      <node ref="SW25" pin="1"/>
+      <node ref="R111" pin="2"/>
+      <node ref="U19" pin="5"/>
+    </net>
+    <net code="234" name="SW_ACC">
+      <node ref="SW26" pin="1"/>
+      <node ref="U19" pin="6"/>
+      <node ref="R112" pin="2"/>
+    </net>
+    <net code="235" name="SW_ENC">
+      <node ref="R113" pin="2"/>
+      <node ref="U20" pin="11"/>
+      <node ref="SW28" pin="S1"/>
+    </net>
+    <net code="236" name="SW_EDIT_PERF">
+      <node ref="U20" pin="12"/>
+      <node ref="R114" pin="2"/>
+      <node ref="SW27" pin="1"/>
+    </net>
+    <net code="237" name="HSE_IN">
+      <node ref="Y1" pin="1"/>
+      <node ref="C56" pin="1"/>
+      <node ref="U21" pin="5"/>
+    </net>
+    <net code="238" name="HSE_OUT">
+      <node ref="Y1" pin="2"/>
+      <node ref="C57" pin="1"/>
+      <node ref="U21" pin="6"/>
+    </net>
+  </nets>
+</export>
