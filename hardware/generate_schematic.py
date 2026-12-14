@@ -1987,6 +1987,30 @@ def build_schematic() -> None:
         b, rem_3v3_caps[8:], 22.86, 179.07, 5.08, pin_to_net, "VDD_3V3"
     )
 
+    # 18x DNP Bring-Up Test Points (TP1..TP18) arranged neatly in 2 rows of 9
+    tp_refs = sorted(
+        (r for r in meta if r.startswith("TP")),
+        key=lambda r: int(r[2:]) if r[2:].isdigit() else 999,
+    )
+    for idx, tp_ref in enumerate(tp_refs):
+        mark(tp_ref)
+        col = idx % 9
+        row = idx // 9
+        tx = 22.86 + col * 10.16
+        ty = 266.70 + row * 10.16
+        b.place(
+            tp_ref,
+            tx,
+            ty,
+            ref_offset=(0.0, -3.175),
+            val_offset=(0.0, 2.54),
+            ref_justify="center",
+            val_justify="center",
+            ref_size=0.75,
+            val_size=0.65,
+        )
+        _wire_pin_auto(b, tp_ref, "1", pin_to_net, "down", length=1.27)
+
     # Sanity check: every single component from k8_seq.net must be placed!
     missing = sorted(set(meta.keys()) - placed_refs)
     if missing:

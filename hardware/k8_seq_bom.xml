@@ -2,7 +2,7 @@
 <export version="D">
   <design>
     <source>/Users/brett/Documents/GitHub/py32-drum-sequencer/hardware/k8_seq.py</source>
-    <date>12/14/2026 09:39 PM</date>
+    <date>12/14/2026 10:19 PM</date>
     <tool>SKiDL (3.0.0)</tool>
   </design>
   <components>
@@ -2964,14 +2964,194 @@
       </fields>
       <libsource lib="Mechanical" part=""MountingHole""/>
     </comp>
+    <comp ref="TP1">
+      <value>"+12V_ANA"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "+12VA")
+        (field (name "Notes") "DNP bring-up test pad (+12V_ANA)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP2">
+      <value>"-12V_ANA"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "-12VA")
+        (field (name "Notes") "DNP bring-up test pad (-12V_ANA)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP3">
+      <value>"+12V_DIG"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "+12VD")
+        (field (name "Notes") "DNP bring-up test pad (+12V_DIG)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP4">
+      <value>"+5V_BUCK"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "+5V_BK")
+        (field (name "Notes") "DNP bring-up test pad (+5V_BUCK)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP5">
+      <value>"+5V_OR"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "+5V_OR")
+        (field (name "Notes") "DNP bring-up test pad (+5V_OR)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP6">
+      <value>"VDD_3V3"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "3V3")
+        (field (name "Notes") "DNP bring-up test pad (VDD_3V3)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP7">
+      <value>"GND"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "GND_P")
+        (field (name "Notes") "DNP bring-up test pad (GND)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP8">
+      <value>"GND"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "GND_A")
+        (field (name "Notes") "DNP bring-up test pad (GND)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP9">
+      <value>"NRST"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "NRST")
+        (field (name "Notes") "DNP bring-up test pad (NRST)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP10">
+      <value>"SPI1_SCK"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "SCK")
+        (field (name "Notes") "DNP bring-up test pad (SPI1_SCK)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP11">
+      <value>"SPI1_MOSI"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "MOSI")
+        (field (name "Notes") "DNP bring-up test pad (SPI1_MOSI)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP12">
+      <value>"SPI1_MISO"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "MISO")
+        (field (name "Notes") "DNP bring-up test pad (SPI1_MISO)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP13">
+      <value>"LED_LATCH"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "LATCH")
+        (field (name "Notes") "DNP bring-up test pad (LED_LATCH)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP14">
+      <value>"BTN_LOAD"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "LOAD")
+        (field (name "Notes") "DNP bring-up test pad (BTN_LOAD)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP15">
+      <value>"CV_IN_ADC"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "CV")
+        (field (name "Notes") "DNP bring-up test pad (CV_IN_ADC)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP16">
+      <value>"CLK_IN_MCU"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "CLK")
+        (field (name "Notes") "DNP bring-up test pad (CLK_IN_MCU)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP17">
+      <value>"MIDI_RX"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "M_RX")
+        (field (name "Notes") "DNP bring-up test pad (MIDI_RX)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
+    <comp ref="TP18">
+      <value>"MIDI_TX"</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        (field (name "JLCPCB_Class") "DNP")
+        (field (name "Silkscreen") "M_TX")
+        (field (name "Notes") "DNP bring-up test pad (MIDI_TX)")
+      </fields>
+      <libsource lib="Connector" part=""TestPoint""/>
+    </comp>
   </components>
   <nets>
     <net code="0" name="GND">
       <node ref="J10" pin="S"/>
       <node ref="J6" pin="S"/>
-      <node ref="C23" pin="2"/>
       <node ref="U4" pin="3"/>
       <node ref="R5" pin="2"/>
+      <node ref="C23" pin="2"/>
       <node ref="C31" pin="2"/>
       <node ref="C40" pin="2"/>
       <node ref="SW22" pin="2"/>
@@ -2999,7 +3179,6 @@
       <node ref="D7" pin="1"/>
       <node ref="U14" pin="8"/>
       <node ref="SW28" pin="C"/>
-      <node ref="U19" pin="15"/>
       <node ref="J2" pin="A1"/>
       <node ref="R18" pin="2"/>
       <node ref="R26" pin="2"/>
@@ -3028,6 +3207,7 @@
       <node ref="C56" pin="2"/>
       <node ref="J7" pin="S"/>
       <node ref="C29" pin="2"/>
+      <node ref="SW4" pin="2"/>
       <node ref="J1" pin="7"/>
       <node ref="J4" pin="TN"/>
       <node ref="J9" pin="S"/>
@@ -3035,7 +3215,6 @@
       <node ref="C34" pin="2"/>
       <node ref="C35" pin="2"/>
       <node ref="Q1" pin="2"/>
-      <node ref="SW4" pin="2"/>
       <node ref="J16" pin="S"/>
       <node ref="U16" pin="13"/>
       <node ref="J1" pin="8"/>
@@ -3056,6 +3235,7 @@
       <node ref="C44" pin="2"/>
       <node ref="J13" pin="TN"/>
       <node ref="SW25" pin="2"/>
+      <node ref="U19" pin="15"/>
       <node ref="C21" pin="2"/>
       <node ref="C33" pin="2"/>
       <node ref="C39" pin="2"/>
@@ -3091,8 +3271,10 @@
       <node ref="U13" pin="8"/>
       <node ref="SW6" pin="2"/>
       <node ref="RV2" pin="1"/>
+      <node ref="TP7" pin="1"/>
       <node ref="U20" pin="8"/>
       <node ref="SW13" pin="2"/>
+      <node ref="TP8" pin="1"/>
       <node ref="J8" pin="S"/>
       <node ref="J11" pin="TN"/>
       <node ref="J3" pin="5"/>
@@ -3162,6 +3344,7 @@
       <node ref="U6" pin="4"/>
       <node ref="C3" pin="1"/>
       <node ref="C22" pin="1"/>
+      <node ref="TP1" pin="1"/>
       <node ref="U7" pin="4"/>
       <node ref="C18" pin="1"/>
       <node ref="U5" pin="4"/>
@@ -3169,6 +3352,7 @@
     <net code="2" name="-12V_ANA">
       <node ref="C21" pin="1"/>
       <node ref="U7" pin="11"/>
+      <node ref="TP2" pin="1"/>
       <node ref="U5" pin="11"/>
       <node ref="C4" pin="1"/>
       <node ref="C23" pin="1"/>
@@ -3227,14 +3411,15 @@
       <node ref="R99" pin="1"/>
       <node ref="J3" pin="1"/>
       <node ref="R106" pin="1"/>
+      <node ref="TP6" pin="1"/>
       <node ref="R113" pin="1"/>
       <node ref="U11" pin="10"/>
       <node ref="U2" pin="5"/>
       <node ref="U13" pin="10"/>
       <node ref="R93" pin="1"/>
       <node ref="RV2" pin="3"/>
-      <node ref="R100" pin="1"/>
       <node ref="R114" pin="1"/>
+      <node ref="R100" pin="1"/>
       <node ref="C51" pin="1"/>
       <node ref="D5" pin="2"/>
       <node ref="U15" pin="10"/>
@@ -3280,16 +3465,19 @@
     </net>
     <net code="7" name="MIDI_TX">
       <node ref="U8" pin="11"/>
+      <node ref="TP18" pin="1"/>
       <node ref="U21" pin="12"/>
     </net>
     <net code="8" name="MIDI_RX">
       <node ref="U9" pin="5"/>
       <node ref="U21" pin="13"/>
+      <node ref="TP17" pin="1"/>
     </net>
     <net code="9" name="NRST">
       <node ref="U21" pin="7"/>
       <node ref="C55" pin="1"/>
       <node ref="R7" pin="2"/>
+      <node ref="TP9" pin="1"/>
       <node ref="SW1" pin="1"/>
       <node ref="J3" pin="4"/>
     </net>
@@ -3319,19 +3507,23 @@
       <node ref="U17" pin="2"/>
       <node ref="U19" pin="2"/>
       <node ref="U15" pin="11"/>
+      <node ref="TP10" pin="1"/>
       <node ref="U13" pin="11"/>
     </net>
     <net code="14" name="SPI1_MISO">
       <node ref="U17" pin="9"/>
+      <node ref="TP12" pin="1"/>
       <node ref="U21" pin="40"/>
     </net>
     <net code="15" name="SPI1_MOSI">
+      <node ref="TP11" pin="1"/>
       <node ref="U10" pin="14"/>
       <node ref="U21" pin="41"/>
     </net>
     <net code="16" name="LED_LATCH">
       <node ref="U13" pin="12"/>
       <node ref="U15" pin="12"/>
+      <node ref="TP13" pin="1"/>
       <node ref="U11" pin="12"/>
       <node ref="U12" pin="12"/>
       <node ref="U21" pin="42"/>
@@ -3345,10 +3537,12 @@
       <node ref="U19" pin="1"/>
       <node ref="U20" pin="1"/>
       <node ref="U18" pin="1"/>
+      <node ref="TP14" pin="1"/>
     </net>
     <net code="18" name="CLK_IN_MCU">
       <node ref="U21" pin="20"/>
       <node ref="U8" pin="4"/>
+      <node ref="TP16" pin="1"/>
     </net>
     <net code="19" name="RST_IN_MCU">
       <node ref="U8" pin="8"/>
@@ -3371,10 +3565,11 @@
       <node ref="C47" pin="1"/>
     </net>
     <net code="23" name="CV_IN_ADC">
+      <node ref="TP15" pin="1"/>
       <node ref="C32" pin="1"/>
-      <node ref="D5" pin="3"/>
       <node ref="U21" pin="15"/>
       <node ref="R46" pin="2"/>
+      <node ref="D5" pin="3"/>
     </net>
     <net code="24" name="BD_TRIG_MCU">
       <node ref="U5" pin="3"/>
@@ -3462,9 +3657,11 @@
       <node ref="C7" pin="1"/>
       <node ref="C6" pin="1"/>
       <node ref="C5" pin="1"/>
+      <node ref="TP3" pin="1"/>
       <node ref="FB2" pin="2"/>
     </net>
     <net code="43" name="+5V_BUCK">
+      <node ref="TP4" pin="1"/>
       <node ref="L1" pin="2"/>
       <node ref="R1" pin="1"/>
       <node ref="C11" pin="1"/>
@@ -3481,6 +3678,7 @@
       <node ref="D3" pin="1"/>
       <node ref="U2" pin="3"/>
       <node ref="U2" pin="1"/>
+      <node ref="TP5" pin="1"/>
       <node ref="C12" pin="1"/>
     </net>
     <net code="46" name="BUCK_SW">
@@ -3573,8 +3771,8 @@
     </net>
     <net code="64" name="HH_TRIG_OP">
       <node ref="R20" pin="1"/>
-      <node ref="U5" pin="14"/>
       <node ref="R19" pin="1"/>
+      <node ref="U5" pin="14"/>
     </net>
     <net code="65" name="HH_TRIG_FB">
       <node ref="R19" pin="2"/>
@@ -3916,8 +4114,8 @@
       <node ref="R63" pin="2"/>
     </net>
     <net code="143" name="N$44">
-      <node ref="U12" pin="3"/>
       <node ref="D18" pin="2"/>
+      <node ref="U12" pin="3"/>
     </net>
     <net code="144" name="N$45">
       <node ref="R64" pin="1"/>
@@ -4269,8 +4467,8 @@
     </net>
     <net code="227" name="SW_S13">
       <node ref="SW19" pin="1"/>
-      <node ref="R105" pin="2"/>
       <node ref="U19" pin="11"/>
+      <node ref="R105" pin="2"/>
     </net>
     <net code="228" name="SW_S14">
       <node ref="U19" pin="12"/>

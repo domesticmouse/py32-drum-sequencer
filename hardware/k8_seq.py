@@ -1210,6 +1210,43 @@ def build_circuit() -> None:
         mh.fields["JLCPCB_Class"] = "Manual THT"
         mh.fields["Notes"] = "10.0mm nylon standoff internal rear bumper under 2x8 grid"
 
+    # 18x DNP B.Cu SMD test pads (1.5 mm) for board bring-up probing (zero BOM/CPL cost).
+    tp_specs = [
+        ("TP_+12VA", "+12V_ANA", v12p_ana),
+        ("TP_-12VA", "-12V_ANA", v12m_ana),
+        ("TP_+12VD", "+12V_DIG", Net.get("+12V_DIG")),
+        ("TP_+5V_BK", "+5V_BUCK", Net.get("+5V_BUCK")),
+        ("TP_+5V_OR", "+5V_OR", Net.get("+5V_OR")),
+        ("TP_3V3", "VDD_3V3", vdd_3v3),
+        ("TP_GND_P", "GND", gnd),
+        ("TP_GND_A", "GND", gnd),
+        ("TP_NRST", "NRST", nrst),
+        ("TP_SCK", "SPI1_SCK", spi_sck),
+        ("TP_MOSI", "SPI1_MOSI", spi_mosi),
+        ("TP_MISO", "SPI1_MISO", spi_miso),
+        ("TP_LATCH", "LED_LATCH", led_latch),
+        ("TP_LOAD", "BTN_LOAD", btn_load),
+        ("TP_CV", "CV_IN_ADC", cv_adc),
+        ("TP_CLK", "CLK_IN_MCU", clk_in),
+        ("TP_M_RX", "MIDI_RX", midi_rx),
+        ("TP_M_TX", "MIDI_TX", midi_tx),
+    ]
+    for tp_idx, (silk_lbl, val_lbl, tp_net) in enumerate(tp_specs, start=1):
+        tp = Part(
+            "Connector",
+            "TestPoint",
+            value=val_lbl,
+            footprint="TestPoint:TestPoint_Pad_D1.5mm",
+            tag=f"tp_bringup_{tp_idx}",
+        )
+        tp.fields["JLCPCB_Class"] = "DNP"
+        tp.fields["Silkscreen"] = silk_lbl.replace("TP_", "")
+        tp.fields["Notes"] = f"DNP bring-up test pad ({val_lbl})"
+        tp.dnp = True
+        tp.exclude_from_bom = True
+        tp.exclude_from_pos_files = True
+        tp[1] += tp_net
+
     # Key ERC sanity assertions.
     erc_assert("len(vdd_3v3) >= 20", "VDD_3V3 rail unexpectedly unloaded!")
     erc_assert("len(gnd) >= 50", "GND rail unexpectedly disconnected!")

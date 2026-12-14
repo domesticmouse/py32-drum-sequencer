@@ -110,7 +110,7 @@ k8_seq = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='13',name='-',func=pin_types.INPUT,unit=4),
             Pin(num='14',func=pin_types.OUTPUT,unit=4),
             Pin(num='4',name='V+',func=pin_types.PWRIN,unit=5),
-            Pin(num='11',name='V-',func=pin_types.PWRIN,unit=5)], 'unit_defs':[{'label': 'uA', 'num': 1, 'pin_nums': ['3', '2', '1']},{'label': 'uB', 'num': 2, 'pin_nums': ['7', '6', '5']},{'label': 'uC', 'num': 3, 'pin_nums': ['8', '10', '9']},{'label': 'uD', 'num': 4, 'pin_nums': ['14', '13', '12']},{'label': 'uE', 'num': 5, 'pin_nums': ['11', '4']}] }),
+            Pin(num='11',name='V-',func=pin_types.PWRIN,unit=5)], 'unit_defs':[{'label': 'uA', 'num': 1, 'pin_nums': ['3', '2', '1']},{'label': 'uB', 'num': 2, 'pin_nums': ['5', '7', '6']},{'label': 'uC', 'num': 3, 'pin_nums': ['10', '9', '8']},{'label': 'uD', 'num': 4, 'pin_nums': ['14', '13', '12']},{'label': 'uE', 'num': 5, 'pin_nums': ['11', '4']}] }),
         Part(**{ 'name':'AudioJack2_SwitchT', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'AudioJack2_SwitchT'}), 'ref_prefix':'J', 'fplist':[''], 'footprint':'Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles', 'keywords':'audio jack receptacle mono headphones phone TS connector', 'description':'Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)', 'datasheet':'', 'pins':[
             Pin(num='S',func=pin_types.PASSIVE,unit=1),
             Pin(num='T',func=pin_types.PASSIVE,unit=1),
@@ -133,7 +133,7 @@ k8_seq = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='12',func=pin_types.OUTPUT,unit=6),
             Pin(num='13',func=pin_types.INPUT,unit=6),
             Pin(num='7',name='GND',func=pin_types.PWRIN,unit=7),
-            Pin(num='14',name='VCC',func=pin_types.PWRIN,unit=7)], 'unit_defs':[{'label': 'uA', 'num': 1, 'pin_nums': ['2', '1']},{'label': 'uB', 'num': 2, 'pin_nums': ['3', '4']},{'label': 'uC', 'num': 3, 'pin_nums': ['6', '5']},{'label': 'uD', 'num': 4, 'pin_nums': ['9', '8']},{'label': 'uE', 'num': 5, 'pin_nums': ['11', '10']},{'label': 'uF', 'num': 6, 'pin_nums': ['12', '13']},{'label': 'uG', 'num': 7, 'pin_nums': ['14', '7']}] }),
+            Pin(num='14',name='VCC',func=pin_types.PWRIN,unit=7)], 'unit_defs':[{'label': 'uA', 'num': 1, 'pin_nums': ['2', '1']},{'label': 'uB', 'num': 2, 'pin_nums': ['4', '3']},{'label': 'uC', 'num': 3, 'pin_nums': ['6', '5']},{'label': 'uD', 'num': 4, 'pin_nums': ['9', '8']},{'label': 'uE', 'num': 5, 'pin_nums': ['11', '10']},{'label': 'uF', 'num': 6, 'pin_nums': ['13', '12']},{'label': 'uG', 'num': 7, 'pin_nums': ['14', '7']}] }),
         Part(**{ 'name':'AudioJack3_SwitchTR', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'AudioJack3_SwitchTR'}), 'ref_prefix':'J', 'fplist':[''], 'footprint':'K8_SEQ:K8_Jack_3.5mm_QingPu_WQP419GR_Vertical', 'keywords':'audio jack receptacle stereo headphones phones TRS connector', 'description':'Audio Jack, 3 Poles (Stereo / TRS), Switched TR Poles (Normalling)', 'datasheet':'', 'pins':[
             Pin(num='R',func=pin_types.PASSIVE,unit=1),
             Pin(num='RN',func=pin_types.PASSIVE,unit=1),
@@ -269,4 +269,6 @@ k8_seq = SchLib(tool=SKIDL).add_parts(*[
         Part(**{ 'name':'Crystal', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'Crystal'}), 'ref_prefix':'Y', 'fplist':[''], 'footprint':'Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm', 'keywords':'quartz ceramic resonator oscillator', 'description':'Two pin crystal', 'datasheet':'', 'pins':[
             Pin(num='1',name='1',func=pin_types.PASSIVE,unit=1),
             Pin(num='2',name='2',func=pin_types.PASSIVE,unit=1)], 'unit_defs':[] }),
-        Part(**{ 'name':'MountingHole', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'MountingHole'}), 'ref_prefix':'H', 'fplist':[''], 'footprint':'MountingHole:MountingHole_3.2mm_M3', 'keywords':'mounting hole', 'description':'Mounting Hole without connection', 'datasheet':'' })])
+        Part(**{ 'name':'MountingHole', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'MountingHole'}), 'ref_prefix':'H', 'fplist':[''], 'footprint':'MountingHole:MountingHole_3.2mm_M3', 'keywords':'mounting hole', 'description':'Mounting Hole without connection', 'datasheet':'' }),
+        Part(**{ 'name':'TestPoint', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TestPoint'}), 'ref_prefix':'TP', 'fplist':[''], 'footprint':'TestPoint:TestPoint_Pad_D1.5mm', 'keywords':'test point tp', 'description':'test point', 'datasheet':'', 'pins':[
+            Pin(num='1',name='1',func=pin_types.PASSIVE,unit=1)], 'unit_defs':[] })])
