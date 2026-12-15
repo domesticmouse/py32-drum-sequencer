@@ -8,6 +8,9 @@ using `SchematicBuilder` (`.agents/skills/kicad-schematic-layout/scripts/sch_bui
 
 from __future__ import annotations
 
+import argparse
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -28,6 +31,8 @@ from sch_builder import (
 
 NET_PATH = SCRIPT_DIR / "k8_seq.net"
 SCH_PATH = SCRIPT_DIR / "k8_seq.kicad_sch"
+PDF_PATH = SCRIPT_DIR / "k8_seq.pdf"
+KICAD_CLI_FALLBACK = Path("/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli")
 
 
 # ---------------------------------------------------------------------------
@@ -2020,5 +2025,46 @@ def build_schematic() -> None:
     print(f"Wrote {SCH_PATH} ({len(placed_refs)} components placed).")
 
 
-if __name__ == "__main__":
+def _find_kicad_cli() -> str:
+    """Return the path to `kicad-cli`, checking PATH then the macOS KiCad app bundle."""
+    found = shutil.which("kicad-cli")
+    if found:
+        return found
+    if KICAD_CLI_FALLBACK.exists():
+        return str(KICAD_CLI_FALLBACK)
+    raise FileNotFoundError(
+        f"kicad-cli not found on PATH or at {KICAD_CLI_FALLBACK}"
+    )
+
+
+def export_schematic_pdf(
+    sch_path: Path = SCH_PATH,
+    pdf_path: Path = PDF_PATH,
+) -> None:
+    """Export the KiCad schematic to PDF via `kicad-cli`."""
+    kicad_cli = _find_kicad_cli()
+    subprocess.run(
+        [kicad_cli, "sch", "export", "pdf", "--output", str(pdf_path), str(sch_path)],
+        check=True,
+    )
+    print(f"Exported {pdf_path}")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Generate K8-SEQ single-sheet A3 KiCad 10 schematic and PDF."
+    )
+    parser.add_argument(
+        "--no-pdf",
+        action="store_true",
+        help="Skip exporting hardware/k8_seq.pdf via kicad-cli.",
+    )
+    args = parser.parse_args()
+
     build_schematic()
+    if not args.no_pdf:
+        export_schematic_pdf()
+
+
+if __name__ == "__main__":
+    main()
