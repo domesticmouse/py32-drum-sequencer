@@ -1710,7 +1710,7 @@ def route_and_pour_4layer(
                 stitch_count += 1
     print(f"Added {stitch_count} board-wide GND stitching vias")
 
-    # 6) Pour In1.Cu solid unbroken GND plane + F.Cu GND shield pour (stitches all GND vias on 2 layers!)
+    # 6) Pour In1.Cu solid unbroken GND plane + F.Cu & B.Cu outer-layer GND pours (copper balance & reflow stability)
     m = 0.45
     gnd_poly = [
         (m, m),
@@ -1736,6 +1736,39 @@ def route_and_pour_4layer(
     board.Add(qr_ko)
     f_gnd = _add_zone_poly(board, pcbnew.F_Cu, gnd_ni, gnd_poly, priority=0, clearance=0.25)
     f_gnd.SetPadConnection(pcbnew.ZONE_CONNECTION_FULL)
+
+    # B.Cu GND pour for outer-layer copper symmetry / PCBA reflow flatness.
+    # Keep optical fiducials (FID1..FID3) clear of copper for pick-and-place vision contrast,
+    # and keep ZONE_CONNECTION_THERMAL (default) on B.Cu to prevent 0603 tombstoning in reflow.
+    for fp in board.GetFootprints():
+        if fp.GetReference().startswith("FID"):
+            fpos = fp.GetPosition()
+            fx, fy = pcbnew.ToMM(fpos.x), pcbnew.ToMM(fpos.y)
+            fid_ko = pcbnew.ZONE(board)
+            fid_ko.SetLayer(pcbnew.B_Cu)
+            fid_ko.SetIsRuleArea(True)
+            fid_ko.SetDoNotAllowZoneFills(True)
+            fid_ko.SetDoNotAllowTracks(False)
+            fid_ko.SetDoNotAllowVias(True)
+            fol = fid_ko.Outline()
+            fol.NewOutline()
+            for k in range(16):
+                ang = 2.0 * math.pi * k / 16.0
+                fol.Append(
+                    pcbnew.FromMM(fx + 1.6 * math.cos(ang)),
+                    pcbnew.FromMM(fy + 1.6 * math.sin(ang)),
+                )
+            board.Add(fid_ko)
+    _add_zone_poly(
+        board,
+        pcbnew.B_Cu,
+        gnd_ni,
+        gnd_poly,
+        priority=0,
+        clearance=0.20,
+        thermal_gap=0.20,
+        thermal_bridge=0.20,
+    )
 
     # 7) Pour In2.Cu power zones
     for pname, (rx0, ry0, rx1, ry1) in pwr_rects.items():
