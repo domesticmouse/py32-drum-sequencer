@@ -1,0 +1,45 @@
+title: K8-SEQ — PY32 Drum Sequencer
+description: Building a 4-layer 34 HP Eurorack drum sequencer in code with AI
+baseurl: /py32-drum-sequencer
+url: https://domesticmouse.github.io
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+
+relative_links:
+  enabled: true
+  collections: true
+
+optional_front_matter:
+  enabled: true
+
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - .agents/
+  - .venv/
+  - .ruff_cache/
+  - skidl_REPL.erc
+  - skidl_REPL.log
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock

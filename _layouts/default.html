@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="mobile-header">
+    <a class="site-brand" href="{{ '/' | relative_url }}">K8-SEQ Docs</a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" onclick="document.body.classList.toggle('nav-open'); this.setAttribute('aria-expanded', document.body.classList.contains('nav-open'));">
+      Menu
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Documentation navigation">
+      <div class="sidebar-header">
+        <a class="site-brand" href="{{ '/' | relative_url }}">K8-SEQ</a>
+        <p class="site-tagline">34 HP Eurorack Drum Sequencer</p>
+      </div>
+
+      <nav class="nav">
+        <div class="nav-group">
+          <div class="nav-heading">Overview</div>
+          <a class="nav-link{% if page.url == '/' or page.url == '/index.html' %} active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+          <a class="nav-link{% if page.url contains '/docs/tutorial/outline' %} active{% endif %}" href="{{ '/docs/tutorial/outline.html' | relative_url }}">Tutorial Outline</a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-heading">Tutorial</div>
+          <a class="nav-link{% if page.url contains '01-equipping-the-agent' %} active{% endif %}" href="{{ '/docs/tutorial/01-equipping-the-agent.html' | relative_url }}">1. Equipping the Agent</a>
+          <a class="nav-link{% if page.url contains '02-charting-and-research' %} active{% endif %}" href="{{ '/docs/tutorial/02-charting-and-research.html' | relative_url }}">2. Charting &amp; Research</a>
+          <a class="nav-link{% if page.url contains '03-iterative-architecture' %} active{% endif %}" href="{{ '/docs/tutorial/03-iterative-architecture.html' | relative_url }}">3. Iterative Architecture</a>
+          <a class="nav-link{% if page.url contains '04-bom-skidl-and-schematic' %} active{% endif %}" href="{{ '/docs/tutorial/04-bom-skidl-and-schematic.html' | relative_url }}">4. BOM, SKiDL &amp; Schematic</a>
+          <a class="nav-link{% if page.url contains '05-pcb-layout-and-verification' %} active{% endif %}" href="{{ '/docs/tutorial/05-pcb-layout-and-verification.html' | relative_url }}">5. PCB Layout &amp; DRC</a>
+          <a class="nav-link{% if page.url contains '06-retrospective-and-playbook' %} active{% endif %}" href="{{ '/docs/tutorial/06-retrospective-and-playbook.html' | relative_url }}">6. Retrospective &amp; Playbook</a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-heading">Prototype</div>
+          <a class="nav-link" href="{{ '/docs/prototypes/prototype-panel-ux.html' | relative_url }}">34 HP Panel UX Prototype ↗</a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-heading">Research Reports</div>
+          <a class="nav-link{% if page.url contains 'konstruct-8-drum-voices' %} active{% endif %}" href="{{ '/docs/research/konstruct-8-drum-voices.html' | relative_url }}">Konstruct-8 Drum Voices</a>
+          <a class="nav-link{% if page.url contains 'py32-mcus-usbc' %} active{% endif %}" href="{{ '/docs/research/py32-mcus-usbc.html' | relative_url }}">PY32 MCUs &amp; USB-C</a>
+          <a class="nav-link{% if page.url contains 'tayda-tht-controls' %} active{% endif %}" href="{{ '/docs/research/tayda-tht-controls.html' | relative_url }}">Tayda THT Controls</a>
+          <a class="nav-link{% if page.url contains 'bom-lock-and-footprints' %} active{% endif %}" href="{{ '/docs/research/bom-lock-and-footprints.html' | relative_url }}">BOM Lock &amp; Footprints</a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-heading">Reference &amp; Traces</div>
+          <a class="nav-link{% if page.url contains '/GLOSSARY' %} active{% endif %}" href="{{ '/GLOSSARY.html' | relative_url }}">Glossary</a>
+          <a class="nav-link{% if page.url contains '/traces/' %} active{% endif %}" href="{{ '/traces/' | relative_url }}">Session Traces (14)</a>
+          <a class="nav-link{% if page.url contains '/AGENTS' %} active{% endif %}" href="{{ '/AGENTS.html' | relative_url }}">Agent Setup</a>
+          <a class="nav-link" href="https://github.com/domesticmouse/py32-drum-sequencer">GitHub Repository ↗</a>
+        </div>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <article class="markdown-body">
+        {{ content }}
+      </article>
+
+      {% assign parts = "/docs/tutorial/01-equipping-the-agent.html|/docs/tutorial/02-charting-and-research.html|/docs/tutorial/03-iterative-architecture.html|/docs/tutorial/04-bom-skidl-and-schematic.html|/docs/tutorial/05-pcb-layout-and-verification.html|/docs/tutorial/06-retrospective-and-playbook.html" | split: "|" %}
+      {% assign part_titles = "Part 1: Equipping the Agent|Part 2: Charting & Research|Part 3: Iterative Architecture|Part 4: BOM, SKiDL & Schematic|Part 5: PCB Layout & DRC|Part 6: Retrospective & Playbook" | split: "|" %}
+      {% assign current_idx = -1 %}
+      {% for p in parts %}
+        {% if page.url == p %}
+          {% assign current_idx = forloop.index0 %}
+        {% endif %}
+      {% endfor %}
+
+      {% if current_idx >= 0 %}
+      <nav class="pager" aria-label="Tutorial pagination">
+        {% if current_idx > 0 %}
+          {% assign prev_idx = current_idx | minus: 1 %}
+          <a class="pager-link prev" href="{{ parts[prev_idx] | relative_url }}">
+            <span class="pager-label">← Previous</span>
+            <span class="pager-title">{{ part_titles[prev_idx] }}</span>
+          </a>
+        {% else %}
+          <a class="pager-link prev" href="{{ '/docs/tutorial/outline.html' | relative_url }}">
+            <span class="pager-label">← Overview</span>
+            <span class="pager-title">Tutorial Outline</span>
+          </a>
+        {% endif %}
+
+        {% if current_idx < 5 %}
+          {% assign next_idx = current_idx | plus: 1 %}
+          <a class="pager-link next" href="{{ parts[next_idx] | relative_url }}">
+            <span class="pager-label">Next →</span>
+            <span class="pager-title">{{ part_titles[next_idx] }}</span>
+          </a>
+        {% endif %}
+      </nav>
+      {% endif %}
+
+      <footer class="site-footer">
+        <a href="https://github.com/domesticmouse/py32-drum-sequencer">domesticmouse/py32-drum-sequencer</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
